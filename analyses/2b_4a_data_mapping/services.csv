@@ -1,0 +1,81 @@
+service_id,service_description
+5490-F7B7-8DF6,Cloud Logging
+24E6-581D-38E5,BigQuery
+58CD-E7C3-72CA,Cloud Monitoring
+6F81-5844-456A,Compute Engine
+95FF-2EF5-5EA1,Cloud Storage
+E505-1604-58F8,Networking
+FA26-5236-B8B5,Cloud DNS
+F17B-412E-CB64,App Engine
+152E-C115-5142,Cloud Run
+1F14-4801-0E16,Cloud Scheduler
+EE82-7A5E-871C,Secret Manager
+1992-3666-B975,Cloud Composer
+A1E8-BE35-7EBC,Cloud Pub/Sub
+29E7-DA93-CA13,Cloud Functions
+57D6-8E6B-2DE0,Cloud Dataflow
+9662-B51E-5089,Cloud SQL
+E722-8436-A7EB,Workflows
+8B5D-EF7D-EB12,Cloud Build
+7929-AEC3-626F,Backup for GKE
+CCD8-9BF1-090E,Kubernetes Engine
+D97E-AB26-5D95,Cloud Filestore
+C7E2-9256-1C43,Vertex AI
+D73B-5EEA-8215,Notebooks
+DCC9-8DB9-673F,BigQuery Storage API
+EE2F-D110-890C,Cloud Key Management Service (KMS)
+9186-F79E-3871,GKE Enterprise / GDC
+F3A6-D7B7-9BDA,Cloud Tasks
+E19D-14A9-5725,Cloud Machine Learning Engine
+C49F-B7F2-7416,AlloyDB
+5AF5-2C11-D467,Cloud Memorystore for Redis
+C08E-37B9-80D3,Cloud Vision API
+7C52-19D8-71EE,Cloud Healthcare
+FBC0-AA4A-C89A,Cloud Dialogflow API
+1DB1-3CD3-35A3,Translate
+DC5D-D207-FD2F,Identity Platform
+63DE-82AB-F564,Cloud Speech API
+D870-408D-92A6,Cloud Document AI API
+2662-232A-AC11,Firebase Hosting
+D64E-AF12-1813,Cloud Data Loss Prevention
+04C4-B046-D8B2,Cloud Natural Language
+C7DA-6CFA-DF6E,Google Service Control
+1C58-CF90-9614,Firebase Realtime Database
+CC63-0873-48FD,Cloud Spanner
+C3BE-24A5-0975,Cloud Bigtable
+01BA-36F6-AA33,Web Risk
+3A1B-66C4-2BAE,Pub/Sub Lite
+65DF-8A98-0834,Confidential Computing
+0D19-EC86-35B0,Cloud Data Fusion
+6FFB-B71E-5A0F,Integration Connectors
+E9B8-9B71-6774,Looker Studio
+29E7-DA93-CA13,Cloud Run Functions
+1B17-0E4A-E355,reCAPTCHA Enterprise
+36A9-155B-23F0,API Gateway
+8735-FD22-0718,Firebase Test Lab
+9C2E-5AAC-D058,Cloud Memorystore for Memcached
+74B1-77CF-C302,Vertex AI Search
+AEFD-7695-64FA,Gemini API
+3BE5-FBA4-1B83,Application Integration
+4550-691F-6425,Custom Search
+3DAD-299B-0D94,Backup and DR Service
+02DA-B362-D983,Cloud Text-to-Speech API
+8534-F08B-BEBD,Cloud Domains
+9B82-7513-9D1C,Cloud Trace
+BAE4-9668-BD24,Certificate Authority Service
+16B8-3DDA-9F10,BigQuery Reservation API
+152E-C115-5143,Cloud Run
+1F14-4801-0E17,Cloud Scheduler
+8B5D-EF7D-EB13,Cloud Build
+E000-3F24-B8AA,Cloud TPU
+7EC6-CE53-9E39,Datastream
+5490-F7B7-8DF7,Cloud Logging
+ADD4-3782-815A,Secure Source Manager
+24E6-581D-38E6,BigQuery
+95FF-2EF5-5EA2,Cloud Storage
+D73B-5EEA-8216,Notebooks
+C7E2-9256-1C44,Vertex AI
+F17B-412E-CB65,App Engine
+650B-3C82-34DB,BigQuery BI Engine
+31B7-A308-38F7,Anthos Policy Controller
+A2B5-E0F1-B0F3,Cloud Memorystore

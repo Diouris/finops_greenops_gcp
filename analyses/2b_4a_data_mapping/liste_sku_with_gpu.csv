@@ -1,0 +1,2041 @@
+sku_description,Utilisation_GPU,Niveau_Certitude
+Log Storage cost,NON,5
+Download Worldwide Destinations (excluding Asia & Australia),NON,5
+Standard Storage Belgium,NON,5
+Log Retention cost,NON,5
+Tax,NON,5
+Artifact Registry Network Intra Region Egress,NON,5
+Artifact Registry Storage,NON,5
+Artifact Registry Network Internet Egress Europe to Europe,NON,5
+Long Term Logical Storage (europe-west1),NON,5
+Long Term Logical Storage,NON,5
+Jobs,NON,3
+Regional Standard Class A Operations,NON,5
+Regional Standard Class B Operations,NON,5
+Standard Storage Europe Multi-region,NON,5
+Storage PD Snapshot,NON,5
+VM state: preserved local SSD in EMEA,NON,5
+Storage PD Capacity,NON,5
+Dataplex Metadata Storage Belgium,NON,5
+Storage,NON,5
+Vertex AI: Online/Batch Prediction N1 Predefined Instance Core running in EMEA for AI Platform,NON,4
+Vertex AI: Online/Batch Prediction N1 Predefined Instance Ram running in EMEA for AI Platform,NON,4
+Metadata storage,NON,5
+Network Data Transfer GAE/Firebase Storage,NON,5
+Active HSM symmetric key versions,NON,5
+HSM symmetric cryptographic operations,NON,5
+Cloud Healthcare Network Internet Data Transfer Out Intercontinental (Excl Oceania and China),NON,5
+Standard Requests,NON,5
+Memory Allocation Time,NON,5
+Cloud Run Network Internet Data Transfer Out Europe to Europe,NON,5
+Cloud Run GOOGLE-API Data Transfer Out,NON,5
+Requests,NON,5
+CPU Allocation Time,NON,5
+"Api Usage (zero price, report only)",NON,5
+Api Usage,NON,5
+Networking Service Directory API Calls,NON,5
+Secret version replica storage,NON,5
+Secret access operations,NON,5
+Internal Steps,NON,5
+VM state: preserved local SSD in Frankfurt,NON,5
+Balanced PD Capacity in Frankfurt,NON,5
+Cloud Firestore Zonal Backup Storage Belgium,NON,5
+Cloud Firestore Storage Belgium,NON,5
+Cloud Firestore Read Ops Belgium,NON,5
+Metric Volume,NON,5
+Network Internet Data Transfer In from EMEA to EMEA,NON,5
+Network Internet Data Transfer Out from EMEA to EMEA,NON,5
+Networking Cloud Armor Requests,NON,5
+Global External Application Load Balancer Inbound Data Processing for Belgium (europe-west1),NON,5
+Networking Cloud Armor Policy,NON,5
+Global External Application Load Balancer Outbound Data Processing for Belgium (europe-west1),NON,5
+Networking Cloud Armor Rule,NON,5
+Cloud Load Balancer Forwarding Rule Minimum Global,NON,5
+Cloud Run Network HTTP Load Balancing Data Transfer Out to Load Balancer,NON,5
+Cloud Firestore Read Ops Frankfurt,NON,5
+Cloud Firestore Storage Frankfurt,NON,5
+Cloud Firestore Internet Data Transfer Out from Europe to Europe,NON,5
+Cloud Firestore Entity Deletes Frankfurt,NON,5
+Cloud Firestore Small Ops Frankfurt,NON,5
+Cloud Firestore Entity Writes Frankfurt,NON,5
+Analysis,NON,5
+Streaming Insert,NON,5
+Analysis (europe-west1),NON,5
+Active Logical Storage,NON,5
+DNS Query (port 53),NON,5
+ManagedZone,NON,5
+CPU Allocation Time (tier 2),NON,5
+Cloud Run Network Data Transfer Out via Carrier Peering Network - Europe Based,NON,5
+Idle Min-Instance CPU Allocation Time (tier 2),NON,5
+Idle Min-Instance Memory Allocation Time (tier 2),NON,5
+Memory Allocation Time (tier 2),NON,5
+Standard Storage Frankfurt,NON,5
+Licensing Fee for Container-Optimized OS - PCID Whitelisted (RAM cost),NON,5
+Network Data Transfer to Google Services from Frankfurt to Frankfurt,NON,5
+Commitment - dollar based v1: GCE for 3 years,NON,5
+Network HTTP Load Balancing Data Transfer Out to Load Balancer,NON,5
+Network Internet Data Transfer In from EMEA to Frankfurt,NON,5
+Network HTTP Load Balancing Data Transfer In from Load Balancer,NON,5
+Licensing Fee for Container-Optimized OS - PCID Whitelisted (CPU cost),NON,5
+Storage PD Capacity in Frankfurt,NON,5
+E2 Instance Ram running in Frankfurt,NON,5
+Network Data Transfer In from Google Services from Frankfurt to Frankfurt,NON,5
+Licensing Fee for Shielded COS (CPU cost),NON,5
+Licensing Fee for Shielded COS (RAM cost),NON,5
+E2 Instance Core running in Frankfurt,NON,5
+Licensing Fee for Container-Optimized OS from Google (GPU cost),OUI,5
+Network Internet Data Transfer Out from Frankfurt to EMEA,NON,5
+Licensing Fee for Container-Optimized OS from Google (CPU cost),NON,5
+Licensing Fee for Container-Optimized OS from Google (RAM cost),NON,5
+Commitment - dollar based v1: GCE for 1 year,NON,5
+Networking Service Directory Integrated Resource,NON,5
+Global External Application Load Balancer Outbound Data Processing for Frankfurt (europe-west3),NON,5
+Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),NON,5
+Network Intelligence Center Network Analyzer Resource Hours,NON,5
+Networking Private Service Connect Consumer End Point,NON,5
+Global External Application Load Balancer Inbound Data Processing for Frankfurt (europe-west3),NON,5
+Network Intelligence Center Internet to Google Cloud Performance Resource Hours,NON,5
+Network Intelligence Center Topology and Google Cloud Performance Resource Hours,NON,5
+CPU Allocation Time (Jobs) in europe-west3,NON,3
+Memory Allocation Time (Jobs) in europe-west3,NON,3
+Network Internet Data Transfer In from Americas to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to EMEA,NON,5
+Network Inter Region Data Transfer In from EMEA to Frankfurt,NON,5
+Network Internet Data Transfer Out from Frankfurt to Apac(Excluding Korea and Indonesia),NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Frankfurt,NON,5
+Network Internet Data Transfer Out from Frankfurt to Americas,NON,5
+Active Logical Storage (europe-west12),NON,5
+Active Logical Storage (europe-west10),NON,5
+Analysis (europe-west4),NON,5
+Analysis (europe-north1),NON,5
+Long Term Logical Storage (europe-west8),NON,5
+Active Logical Storage (europe-west2),NON,5
+Analysis (europe-southwest1),NON,5
+Active Logical Storage (europe-west9),NON,5
+Active Logical Storage (europe-north1),NON,5
+Long Term Logical Storage (europe-west12),NON,5
+Active Logical Storage (europe-west1),NON,5
+Active Logical Storage (europe-west8),NON,5
+Long Term Logical Storage (europe-west9),NON,5
+Long Term Logical Storage (europe-central2),NON,5
+Active Logical Storage (europe-southwest1),NON,5
+Active Logical Storage (europe-west4),NON,5
+Analysis (europe-west8),NON,5
+Analysis (europe-west3),NON,5
+Long Term Logical Storage (europe-southwest1),NON,5
+Analysis (europe-west2),NON,5
+Analysis (europe-west10),NON,5
+Long Term Logical Storage (europe-west6),NON,5
+Long Term Logical Storage (europe-north1),NON,5
+Long Term Logical Storage (europe-west2),NON,5
+Analysis (europe-west12),NON,5
+Analysis (europe-west9),NON,5
+Active Logical Storage (europe-west3),NON,5
+Active Logical Storage (europe-central2),NON,5
+Long Term Logical Storage (europe-west3),NON,5
+Active Logical Storage (europe-west6),NON,5
+Long Term Logical Storage (europe-west4),NON,5
+Long Term Logical Storage (europe-west10),NON,5
+Analysis (europe-west6),NON,5
+Analysis (europe-central2),NON,5
+Memory Allocation Time (Jobs) in europe-west1,NON,3
+CPU Allocation Time (Jobs) in europe-west1,NON,3
+Build time e2-standard-2,NON,5
+Cloud Run Functions Memory Allocation Time in europe-west9,NON,5
+Cloud Run Functions Network Internet Data Transfer Out Europe to Europe,NON,5
+Cloud Run Functions GOOGLE-API Data Transfer Out,NON,5
+Cloud Run Functions CPU Allocation Time in europe-west9,NON,5
+Cloud Run Functions Invocations,NON,5
+Cloud Run Functions Network Inter Region Data Transfer Out Europe to Europe,NON,5
+Standard Storage Paris,NON,5
+Multi-Region Standard Class B Operations,NON,5
+Multi-Region Standard Class A Operations,NON,5
+Network Data Transfer GCP Replication within Europe,NON,5
+Cloud Firestore Zonal Backup Storage Frankfurt,NON,5
+Spans ingested,NON,5
+Cloud Run Functions Memory Allocation Time in europe-west1,NON,5
+Cloud Run Functions CPU Allocation Time in europe-west1,NON,5
+Cloud Firestore Read Ops Paris,NON,5
+Cloud Firestore TTL Deletes Paris,NON,5
+Cloud Firestore Entity Writes Paris,NON,5
+Cloud Firestore Storage Paris,NON,5
+Streaming Insert (europe-west9),NON,5
+Message Delivery Basic,NON,5
+Intra-region data delivery,NON,5
+E2 Instance Core running in Paris,NON,5
+Network Intra Zone Data Transfer Out,NON,5
+Network Internet Data Transfer In from EMEA to Paris,NON,5
+Network Internet Data Transfer Out from Paris to EMEA,NON,5
+E2 Instance Ram running in Paris,NON,5
+Network Data Transfer to Google Services from Paris to Paris,NON,5
+Storage PD Capacity in Paris,NON,5
+Network Data Transfer In from Google Services from Paris to Paris,NON,5
+Networking Cloud Nat Data Processing,NON,5
+Networking Cloud Nat Gateway Uptime,NON,5
+Networking Cloud NAT IP Usage,NON,5
+Network Standard Data Transfer Out to Internet from Paris,NON,5
+Network Standard Internet Data Transfer In to Paris,NON,5
+BigQuery Storage API - Read Anonymous Bytes Scanned,NON,5
+Inter-region data delivery from Asia Pacific to EMEA,NON,5
+Inter-region data delivery from EMEA to EMEA,NON,5
+Inter-region data delivery from North America to EMEA,NON,5
+Topics message backlog,NON,5
+Storage PD Snapshot in Finland,NON,5
+Spot Preemptible E2 Instance Ram running in Madrid,NON,5
+Storage PD Snapshot in Warsaw,NON,5
+Network Data Transfer In from Google Services from Finland to Finland,NON,5
+Network Inter Region Data Transfer In from Frankfurt to Finland,NON,5
+Spot Preemptible E2 Instance Core running in Paris,NON,5
+Network Inter Region Data Transfer Out from Madrid to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Frankfurt to Paris,NON,5
+Network Data Transfer to Google Services from Madrid to Madrid,NON,5
+Regional Standard Snapshot Early Deletion in Eemshaven,NON,5
+Network Inter Region Data Transfer Out from Paris to Frankfurt,NON,5
+Spot Preemptible E2 Instance Ram running in EMEA,NON,5
+Network Data Transfer In from Google Services from Madrid to Madrid,NON,5
+Regional Standard Snapshot Early Deletion in Frankfurt,NON,5
+Network Inter Region Data Transfer In from Frankfurt to Netherlands,NON,5
+Storage PD Snapshot in Frankfurt,NON,5
+Spot Preemptible E2 Instance Ram running in Frankfurt,NON,5
+Storage PD Capacity in Warsaw,NON,5
+Balanced PD Capacity in Netherlands,NON,5
+Spot Preemptible E2 Instance Core running in EMEA,NON,5
+Network Inter Region Data Transfer Out from Finland to Frankfurt,NON,5
+Spot Preemptible E2 Instance Core running in Madrid,NON,5
+Balanced PD Capacity in Madrid,NON,5
+Network Data Transfer to Google Services from EMEA to EMEA,NON,5
+Balanced PD Capacity,NON,5
+Spot Preemptible E2 Instance Ram running in Netherlands,NON,5
+Network Data Transfer to Google Services from Finland to Finland,NON,5
+Spot Preemptible E2 Instance Core running in Finland,NON,5
+Balanced PD Capacity in Warsaw,NON,5
+Spot Preemptible E2 Instance Ram running in Paris,NON,5
+Regional Standard Snapshot Early Deletion in Hamina,NON,5
+Network Data Transfer to Google Services from Netherlands to Netherlands,NON,5
+Storage PD Snapshot in Netherlands,NON,5
+Storage PD Snapshot in Madrid,NON,5
+Regional Standard Snapshot Early Deletion in Madrid,NON,5
+Licensing Fee for CentOS Stream 9,NON,5
+Network Inter Region Data Transfer In from Frankfurt to Madrid,NON,5
+Network Internet Data Transfer Out from EMEA to Americas,NON,5
+Spot Preemptible E2 Instance Core running in Warsaw,NON,5
+Balanced PD Capacity in Finland,NON,5
+Spot Preemptible E2 Instance Ram running in Warsaw,NON,5
+Storage PD Capacity in Netherlands,NON,5
+Regional Standard Snapshot Early Deletion in Warsaw,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Frankfurt,NON,5
+Storage PD Snapshot in Paris,NON,5
+Spot Preemptible E2 Instance Ram running in Finland,NON,5
+Network Inter Region Data Transfer Out from EMEA to Frankfurt,NON,5
+Storage PD Capacity in Finland,NON,5
+Balanced PD Capacity in Paris,NON,5
+Network Inter Zone Data Transfer In,NON,5
+Spot Preemptible E2 Instance Core running in Frankfurt,NON,5
+Spot Preemptible E2 Instance Core running in Netherlands,NON,5
+Regional Standard Snapshot Early Deletion in St. Ghislain,NON,5
+Network Internet Data Transfer In from Americas to EMEA,NON,5
+Network Inter Zone Data Transfer Out,NON,5
+Storage PD Capacity in Madrid,NON,5
+Regional Standard Snapshot Early Deletion in Paris,NON,5
+Network Data Transfer In from Google Services from EMEA to EMEA,NON,5
+Network Data Transfer In from Google Services from Netherlands to Netherlands,NON,5
+Network Inter Region Data Transfer In from Frankfurt to EMEA,NON,5
+Network Data Transfer GCP Multi-region within Europe,NON,5
+Static Ip Charge,NON,5
+Cloud Firestore Storage London,NON,5
+Network Data Transfer GCP Inter Region within Europe,NON,5
+Standard Storage London,NON,5
+Cryptographic operations with a software symmetric key,NON,5
+Active software symmetric key versions,NON,5
+Certificates usage,NON,5
+Standard Storage Netherlands,NON,5
+Queries,NON,5
+Dataplex Metadata Storage Netherlands,NON,5
+Neural Translation Model Predictions,NON,5
+Vertex AI: Online/Batch Prediction G2 Predefined Instance Core running in Netherlands,NON,3
+Vertex AI: Online/Batch Prediction Nvidia L4 GPU running in Netherlands,OUI,5
+Vertex AI: Online/Batch Prediction G2 Predefined Instance Ram running in Netherlands,NON,3
+External IP Charge on a Flex Instance,NON,5
+Flex Instance RAM EMEA,NON,5
+Flex Instance Core Hours EMEA,NON,5
+Streaming Insert (europe-west1),NON,5
+vCPU Time Streaming Belgium,NON,5
+RAM Time Streaming Belgium,NON,5
+Local Disk Time PD Standard Belgium,NON,5
+Vended Logs Storage,NON,5
+Redis Capacity Basic M1 Belgium,NON,5
+Cloud Run Functions (1st Gen) Invocations,NON,5
+Cloud Run Functions (1st Gen) Network Data Transfer Out from europe-west1,NON,5
+Cloud Run Functions (1st Gen) CPU Time,NON,5
+Cloud Run Functions (1st Gen) Memory Time,NON,5
+Network Inter Region Data Transfer In from Japan to EMEA,NON,5
+Network Inter Region Data Transfer In from Mumbai to EMEA,NON,5
+Network Inter Region Data Transfer In from Americas to EMEA,NON,5
+Network Inter Region Data Transfer In from Madrid to EMEA,NON,5
+Network Inter Region Data Transfer In from Zurich to EMEA,NON,5
+Network Inter Region Data Transfer In from Dammam to EMEA,NON,5
+Network Inter Region Data Transfer In from Columbus to EMEA,NON,5
+Network Inter Region Data Transfer In from Johannesburg to EMEA,NON,5
+Network Inter Region Data Transfer In from Mexico to EMEA,NON,5
+Licensing Fee for Shielded COS on f1-micro,NON,5
+Network Inter Region Data Transfer In from Milan to EMEA,NON,5
+Network Inter Region Data Transfer In from Paris to EMEA,NON,5
+Micro Instance with burstable CPU running in EMEA,NON,5
+Network Inter Region Data Transfer In from Seoul to EMEA,NON,5
+Network Inter Region Data Transfer In from Singapore to EMEA,NON,5
+Network Internet Data Transfer In from Middle East to EMEA,NON,5
+Network Inter Region Data Transfer In from Israel to EMEA,NON,5
+Network Inter Region Data Transfer In from Osaka to EMEA,NON,5
+Network Inter Region Data Transfer In from Finland to EMEA,NON,5
+Network Inter Region Data Transfer In from Los Angeles to EMEA,NON,5
+Licensing Fee for Container-Optimized OS - PCID Whitelisted on f1-micro,NON,5
+Network Inter Region Data Transfer In from Berlin to EMEA,NON,5
+Network Inter Region Data Transfer In from Las Vegas to EMEA,NON,5
+Network Inter Region Data Transfer In from Salt Lake City to EMEA,NON,5
+Network Intra Zone Data Transfer In,NON,5
+Network Inter Region Data Transfer In from Delhi to EMEA,NON,5
+Network Inter Region Data Transfer In from Dallas to EMEA,NON,5
+Network Internet Data Transfer In from Australia to EMEA,NON,5
+Network Inter Region Data Transfer In from Virginia to EMEA,NON,5
+Network Inter Region Data Transfer In from Jakarta to EMEA,NON,5
+Licensing Fee for Container-Optimized OS from Google on f1-micro,NON,5
+Network Inter Region Data Transfer In from Doha to EMEA,NON,5
+Network Inter Region Data Transfer In from Netherlands to EMEA,NON,5
+Network Inter Region Data Transfer In from Sao Paulo to EMEA,NON,5
+Network Data Transfer In via Carrier Peering Network - EMEA Based,NON,5
+Network Inter Region Data Transfer In from Santiago to EMEA,NON,5
+Network Inter Region Data Transfer In from London to EMEA,NON,5
+Network Internet Data Transfer In from Africa to EMEA,NON,5
+Network Inter Region Data Transfer In from APAC to EMEA,NON,5
+Network Inter Region Data Transfer In from Hong Kong to EMEA,NON,5
+Network Inter Region Data Transfer In from Toronto to EMEA,NON,5
+Network Internet Data Transfer In from South America to EMEA,NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Belgium,NON,5
+Network Inter Region Data Transfer In from Melbourne to EMEA,NON,5
+Network Inter Region Data Transfer In from Montreal to EMEA,NON,5
+Network Inter Region Data Transfer In from Sydney to EMEA,NON,5
+Networking Telemetry,NON,5
+Monthly Active Users,NON,5
+Egress,NON,5
+Cloud Speech-to-Text Audio Length Standard,NON,5
+Dual-Region Standard Class A Operations,NON,5
+Standard Storage Finland/Netherlands Dual-region,NON,5
+SSD backed Local Storage in Frankfurt,NON,5
+G2 Instance Ram running in Frankfurt,NON,5
+Network Inter Region Data Transfer In from EMEA to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to EMEA,NON,5
+N2 Instance Core running in Frankfurt,NON,5
+Licensing Fee for Ubuntu Minimal 22.04 LTS (Jammy Jellyfish),NON,5
+N1 Predefined Instance Ram running in Frankfurt,NON,5
+Storage Image in Netherlands,NON,5
+Static Ip Charge in Netherlands,NON,5
+Storage PD Snapshot in European Union,NON,5
+N2 Instance Ram running in Frankfurt,NON,5
+N1 Predefined Instance Core running in Frankfurt,NON,5
+G2 Instance Core running in Frankfurt,NON,5
+N2 Instance Core running in Netherlands,NON,5
+Network Internet Data Transfer In from EMEA to Netherlands,NON,5
+Nvidia L4 GPU running in Frankfurt,OUI,5
+Network Internet Data Transfer Out from Netherlands to EMEA,NON,5
+N2 Instance Ram running in Netherlands,NON,5
+Cloud Firestore Storage (named databases) Belgium,NON,5
+Out Bandwidth,NON,5
+Frontend Instances,NON,5
+Standard Storage US Multi-region,NON,5
+Storage Usage,NON,5
+Managed Notebooks Disk for GCE usage - Standard Persistent Disk in europe-west1,NON,5
+E2 Instance Core running in EMEA,NON,5
+E2 Instance Ram running in EMEA,NON,5
+Licensing Fee for Standard Plan,NON,5
+Notebooks CPU Management Fee,NON,5
+Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west1,NON,5
+Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west1,NON,5
+Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west1,NON,5
+BigQuery Storage API GOOGLE-API Data Transfer Out,NON,5
+BigQuery Storage API - Read Bytes Scanned (europe-west1),NON,5
+AlloyDB Backup Storage in Paris,NON,5
+N2 Custom Instance Core running in EMEA,NON,5
+Network Inter Region Data Transfer Out from EMEA to Netherlands,NON,5
+SSD backed PD Capacity in Paris,NON,5
+Network Inter Region Data Transfer Out from EMEA to Toronto,NON,5
+Network Internet Data Transfer Out from EMEA to Africa,NON,5
+Network Inter Region Data Transfer Out from EMEA to Virginia,NON,5
+Network Internet Data Transfer Out from EMEA to Australia,NON,5
+Network Inter Region Data Transfer Out from EMEA to Japan,NON,5
+Network Inter Region Data Transfer Out from EMEA to APAC,NON,5
+Network Inter Region Data Transfer Out from EMEA to Finland,NON,5
+Network Inter Region Data Transfer Out from EMEA to Americas,NON,5
+Licensing Fee for Google Container Engine Node (GPU cost),OUI,5
+Licensing Fee for Google Container Engine Node (RAM cost),NON,5
+Network Inter Region Data Transfer Out from EMEA to London,NON,5
+Licensing Fee for Google Container Engine Node (CPU cost),NON,5
+Network Internet Data Transfer Out from Belgium to Apac(Excluding Korea and Indonesia),NON,5
+Network Inter Region Data Transfer Out from EMEA to Sydney,NON,5
+N2 Instance Core running in EMEA,NON,5
+N2 Instance Ram running in EMEA,NON,5
+Licensing Fee for Ubuntu 20.04 LTS (Focal Fossa) (RAM cost),NON,5
+Network Internet Data Transfer Out from EMEA to South America,NON,5
+SSD backed PD Capacity,NON,5
+N2 Custom Instance Ram running in EMEA,NON,5
+Licensing Fee for Ubuntu 20.04 LTS (Focal Fossa) (CPU cost),NON,5
+Network Inter Region Data Transfer Out from EMEA to Montreal,NON,5
+Network Inter Region Data Transfer Out from EMEA to Zurich,NON,5
+Network Inter Region Data Transfer Out from EMEA to Sao Paulo,NON,5
+Network Inter Region Data Transfer Out from EMEA to Singapore,NON,5
+Network Data Transfer Out via Carrier Peering Network - EMEA Based,NON,5
+Network Internet Data Transfer Out from EMEA to Middle East,NON,5
+Zonal Kubernetes Clusters,NON,5
+Regional Kubernetes Clusters,NON,5
+Network Private Service Connect Google Managed Service GKE Consumer Data Processing Primary,NON,5
+Regional External Passthrough Network Load Balancer Inbound Data Processing for Belgium (europe-west1),NON,5
+Cloud Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),NON,5
+Networking Private Service Connect Partner Select End Point,NON,5
+Regional External Passthrough Network Load Balancer Outbound Data Processing for Belgium (europe-west1),NON,5
+Monitoring API Requests,NON,5
+Online/Batch Prediction N1 Predefined Instance Core running in EMEA for AI Platform or Vertex AI,NON,4
+Online/Batch Prediction N1 Predefined Instance Ram running in EMEA for AI Platform or Vertex AI,NON,4
+Archive Data Retrieval,NON,5
+Multi-Region Archive Class A Operations,NON,5
+Storage PD Snapshot in Turin,NON,5
+Storage Machine Image in European Union,NON,5
+Storage Image,NON,5
+Reservation Throughput Capacity Allocated Europe,NON,5
+Storage Allocated Europe,NON,5
+SSD backed PD Capacity in Frankfurt,NON,5
+Licensing Fee for CentOS Stream,NON,5
+Network CDN Europe Intra-Region Cache Fill,NON,5
+Networking Cloud CDN Traffic Cache Data Transfer to Europe,NON,5
+Networking Cloud Cdn Cache Lookups,NON,5
+Artifact Registry GOOGLE-API Egress,NON,5
+Monitoring Uptime Checks,NON,5
+E2 Instance Core running in Netherlands,NON,5
+E2 Instance Ram running in Netherlands,NON,5
+Vertex AI: Online/Batch Prediction A2 Instance Ram running in Netherlands,NON,3
+Vertex AI: Online/Batch Prediction Nvidia Tesla A100 GPU running in Netherlands,OUI,5
+Vertex AI: Online/Batch Prediction A2 Instance Core running in Netherlands,NON,3
+Cloud Firestore Entity Writes Belgium,NON,5
+Prometheus Samples Ingested,NON,5
+Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west1,NON,5
+Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west1,NON,5
+Network Inter Zone Data Transfer Out in EMEA,NON,5
+Cloud SQL for MySQL: Zonal - Standard storage in EMEA,NON,5
+Cloud SQL for MySQL: Zonal - Micro instance in EMEA,NON,5
+Licensing Fee for Debian 11 Bullseye,NON,5
+Cloud Firestore Small Ops Belgium,NON,5
+Cloud Firestore Entity Deletes Belgium,NON,5
+Network Inter Region Data Transfer Out from EMEA to Los Angeles,NON,5
+Licensing Fee for Debian 12 Bookworm,NON,5
+Cloud Run Network Inter Region Data Transfer Out Intercontinental (Excl Oceania),NON,5
+"Cloud Run Network Internet Data Transfer Out Intercontinental (Excl Oceania, Africa and China)",NON,5
+Licensing Fee for Ubuntu 24.04 LTS (Noble Numbat),NON,5
+Networking Network Connectivity Center Spoke Hours VPC Network Spoke,NON,5
+Network Intelligence Center Connectivity Tests Runs,NON,5
+Standard storage consumed by backups in Belgium,NON,5
+Backup for GKE management in Belgium,NON,5
+E2 Custom Instance Core running in EMEA,NON,5
+Network VPN Intra Region Data Transfer,NON,5
+Network Standard Data Transfer Out to Internet from Belgium,NON,5
+Network VPN Intra Region Data Transfer In,NON,5
+E2 Custom Instance Ram running in EMEA,NON,5
+Network Standard Internet Data Transfer In to Belgium,NON,5
+Container Images Scanned,NON,5
+Regional Internal Application Load Balancer Proxy Instance Charge for Belgium (europe-west1),NON,5
+Networking Cloud Armor Rule Regional,NON,5
+Regional Internal Application Load Balancer Outbound Data Processing for Belgium (europe-west1),NON,5
+Regional Internal Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),NON,5
+Networking Cloud Armor Policy Regional,NON,5
+Regional Internal Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),NON,5
+Regional External Application Load Balancer Inbound Data Processing for Belgium (europe-west1),NON,5
+Regional External Application Load Balancer Outbound Data Processing for Belgium (europe-west1),NON,5
+Regional Internal Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),NON,5
+Networking Cloud Armor Requests Regional,NON,5
+Regional External Application Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),NON,5
+Regional Internal Passthrough Network Load Balancer Outbound Data Processing for Belgium (europe-west1),NON,5
+Regional Internal Application Load Balancer Inbound Data Processing for Belgium (europe-west1),NON,5
+Regional Internal Passthrough Network Load Balancer Inbound Data Processing for Belgium (europe-west1),NON,5
+Networking Private Service Connect Consumer Data Processing,NON,5
+Cloud Firestore Storage Frankfurt (named databases),NON,5
+CPU Allocation Time (Always-on CPU) in europe-west9,NON,5
+Memory Allocation Time (Always-on CPU) in europe-west9,NON,5
+Cloud SQL: Backups in Paris,NON,5
+Network Inter Zone Data Transfer Out in Paris,NON,5
+Commitment - dollar based v1: Cloud SQL database europe-west9 for 1 year,NON,5
+Cloud SQL for PostgreSQL: Zonal - RAM in Paris,NON,5
+Cloud SQL for PostgreSQL: Zonal - vCPU in Paris,NON,5
+Cloud SQL for PostgreSQL: Zonal - Standard storage in Paris,NON,5
+Download APAC,NON,5
+Download Australia,NON,5
+GCP Storage Data Transfer between Northern America and Europe,NON,5
+Network Internet Data Transfer In from Americas to Paris,NON,5
+Network Inter Region Data Transfer In from EMEA to Paris,NON,5
+Network Internet Data Transfer Out from Paris to South America,NON,5
+Network Inter Region Data Transfer Out from Paris to Zurich,NON,5
+Network Inter Region Data Transfer In from Los Angeles to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Doha,NON,5
+Network Inter Region Data Transfer In from London to Paris,NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Paris,NON,5
+Network Inter Region Data Transfer In from Netherlands to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to APAC,NON,5
+Network Inter Region Data Transfer Out from Paris to Netherlands,NON,5
+Network Inter Region Data Transfer In from Doha to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Sao Paulo,NON,5
+Network Internet Data Transfer In from Middle East to Paris,NON,5
+Network Inter Region Data Transfer In from APAC to Paris,NON,5
+Network Inter Region Data Transfer In from Zurich to Paris,NON,5
+Network Inter Region Data Transfer In from Americas to Paris,NON,5
+Network Internet Data Transfer Out from Paris to Africa,NON,5
+Network Inter Region Data Transfer Out from Paris to EMEA,NON,5
+Network Inter Region Data Transfer In from Sao Paulo to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Los Angeles,NON,5
+Network Inter Region Data Transfer Out from Paris to Finland,NON,5
+Network Inter Region Data Transfer In from Finland to Paris,NON,5
+Network Internet Data Transfer Out from Paris to Americas,NON,5
+Network Inter Region Data Transfer Out from Paris to London,NON,5
+Network Internet Data Transfer Out from Paris to Middle East,NON,5
+Network Internet Data Transfer In from Africa to Paris,NON,5
+Network Internet Data Transfer In from South America to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Americas,NON,5
+Network Internet Data Transfer Out from Paris to Apac(Excluding Korea and Indonesia),NON,5
+Dataplex Metadata Storage Paris,NON,5
+Global External Application Load Balancer Inbound Data Processing for Paris (europe-west9),NON,5
+Global External Application Load Balancer Outbound Data Processing for Paris (europe-west9),NON,5
+Clusters with Binary Authorization enabled,NON,5
+Filestore Capacity Basic HDD (Standard) Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Americas,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Mumbai,NON,5
+Multi-regional Archive Snapshot Data Storage in the European Union,NON,5
+Network Inter Region Data Transfer In from Toronto to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Singapore to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Japan to Frankfurt,NON,5
+Network Inter Region Data Transfer In from London to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to London,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Virginia,NON,5
+Network Inter Region Data Transfer In from Virginia to Frankfurt,NON,5
+Network Internet Data Transfer Out from Frankfurt to Australia,NON,5
+Network Inter Region Data Transfer In from Hong Kong to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Finland to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Johannesburg to Frankfurt,NON,5
+Network Internet Data Transfer In from Australia to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Los Angeles to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Sao Paulo to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Mumbai to Frankfurt,NON,5
+Network Internet Data Transfer Out from Frankfurt to Africa,NON,5
+Network Inter Region Data Transfer In from Zurich to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Salt Lake City to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Finland,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Sao Paulo,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Singapore,NON,5
+Network Inter Region Data Transfer In from Montreal to Frankfurt,NON,5
+Network Internet Data Transfer In from South America to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Americas to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Montreal,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Sydney,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Salt Lake City,NON,5
+Network Inter Region Data Transfer In from Sydney to Frankfurt,NON,5
+Network Internet Data Transfer In from Middle East to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Dallas,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Zurich,NON,5
+Network Inter Region Data Transfer In from Warsaw to Frankfurt,NON,5
+Network Internet Data Transfer Out from Frankfurt to South America,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Toronto,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to APAC,NON,5
+Network Internet Data Transfer Out from Frankfurt to Middle East,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Japan,NON,5
+Network Inter Region Data Transfer In from Netherlands to Frankfurt,NON,5
+Network Internet Data Transfer In from Africa to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Johannesburg,NON,5
+Network Inter Region Data Transfer In from APAC to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Los Angeles,NON,5
+Licensing Fee for Ubuntu 22.04 LTS (Jammy Jellyfish),NON,5
+Network Inter Region Data Transfer In from Dallas to Frankfurt,NON,5
+Regional External Passthrough Network Load Balancer Outbound Data Processing for Frankfurt (europe-west3),NON,5
+Regional External Passthrough Network Load Balancer Inbound Data Processing for Frankfurt (europe-west3),NON,5
+Cloud Load Balancer Forwarding Rule Minimum for Frankfurt (europe-west3),NON,5
+VM Manager Usage (Cloud Ops),NON,5
+Filestore Capacity Basic HDD (Standard) Paris,NON,5
+Network Inter Region Data Transfer In from Toronto to Paris,NON,5
+Network Inter Region Data Transfer In from Seoul to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Sydney,NON,5
+Network Inter Region Data Transfer Out from Paris to Warsaw,NON,5
+Network Inter Region Data Transfer In from Mumbai to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Singapore,NON,5
+Network Inter Region Data Transfer In from Montreal to Paris,NON,5
+Network Inter Region Data Transfer In from Singapore to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Toronto,NON,5
+Network Inter Region Data Transfer In from Warsaw to Paris,NON,5
+Network Inter Region Data Transfer In from Dallas to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Hong Kong,NON,5
+Network Internet Data Transfer Out from Paris to Australia,NON,5
+Network Inter Region Data Transfer Out from Paris to Virginia,NON,5
+Network Inter Region Data Transfer In from Santiago to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Mumbai,NON,5
+Network Inter Region Data Transfer Out from Paris to Montreal,NON,5
+Network Inter Region Data Transfer In from Hong Kong to Paris,NON,5
+Network Inter Region Data Transfer In from Sydney to Paris,NON,5
+Network Internet Data Transfer In from Australia to Paris,NON,5
+Network Inter Region Data Transfer In from Virginia to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Santiago,NON,5
+Network Inter Region Data Transfer In from Japan to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Japan,NON,5
+Network Inter Region Data Transfer Out from Paris to Dallas,NON,5
+Cloud Load Balancer Forwarding Rule Minimum for Paris (europe-west9),NON,5
+Regional External Passthrough Network Load Balancer Inbound Data Processing for Paris (europe-west9),NON,5
+Regional External Passthrough Network Load Balancer Outbound Data Processing for Paris (europe-west9),NON,5
+Cloud SQL for PostgreSQL: Zonal - Small instance in EMEA,NON,5
+Cloud SQL for PostgreSQL: Zonal - Standard storage in EMEA,NON,5
+Cloud Composer Database Storage (europe-west1).,NON,5
+Cloud Composer Compute Memory (europe-west1),NON,5
+Medium Cloud Composer Environment Fee (europe-west1).,NON,5
+Cloud Composer Compute mCPUs (europe-west1),NON,5
+Cloud Composer Compute Storage (europe-west1),NON,5
+CPU Allocation Time (Always-on CPU) in europe-west1,NON,5
+Idle Min-Instance Memory Allocation Time,NON,5
+Idle Min-Instance CPU Allocation Time,NON,5
+Memory Allocation Time (Always-on CPU) in europe-west1,NON,5
+Bucket Tagging Storage,NON,5
+Large Cloud Composer Environment Fee (europe-west1).,NON,5
+Subscriptions message backlog,NON,5
+Internet data delivery from EMEA to EMEA,NON,5
+Vertex AI: Online/Batch Prediction A3 Predefined Instance Ram running in Netherlands,NON,3
+Vertex AI: Online/Batch Prediction A3 Predefined Instance Core running in Netherlands,NON,3
+Vertex AI: Online/Batch Prediction Nvidia H100 80gb GPU running in Netherlands,OUI,5
+N1 Predefined Instance Ram running in EMEA,NON,5
+VM state: preserved local SSD in Netherlands,NON,5
+N1 Predefined Instance Core running in EMEA,NON,5
+Cloud Firestore Entity Writes,NON,5
+Cloud Firestore Storage,NON,5
+Cloud Firestore Point-in-time Recovery Storage,NON,5
+Cloud Firestore Small Ops,NON,5
+Cloud Firestore Entity Deletes,NON,5
+GCS Storage,NON,5
+Cloud Firestore Read Ops,NON,5
+Memory Allocation Time (Jobs) in europe-west9,NON,3
+CPU Allocation Time (Jobs) in europe-west9,NON,3
+Cloud SQL for PostgreSQL: Zonal - Small instance in Paris,NON,5
+Coldline Data Retrieval,NON,5
+Regional Nearline Class B Operations,NON,5
+Nearline Storage Paris,NON,5
+Nearline Data Retrieval,NON,5
+Regional Nearline Class A Operations,NON,5
+Nearline Storage Paris (Early Delete),NON,5
+Regional Coldline Class B Operations,NON,5
+Coldline Storage Paris,NON,5
+Storage Machine Image in Paris,NON,5
+Nvidia Tesla T4 GPU running in EMEA,OUI,5
+Network Inter Region Data Transfer Out from EMEA to Paris,NON,5
+Tier 1 Monthly Active Users,NON,5
+Tier 2 Monthly Active Users,NON,5
+Autopilot Kubernetes Clusters,NON,5
+Neural Translation Model Predictions In Translation V3,NON,5
+VM Manager Usage,NON,5
+Cloud Firestore Storage Paris (named databases),NON,5
+Cloud SQL for PostgreSQL: Regional - Standard storage in Paris,NON,5
+Cloud SQL for PostgreSQL: Regional - vCPU in Paris,NON,5
+Cloud SQL for PostgreSQL: Regional - RAM in Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Johannesburg,NON,5
+Network Inter Region Data Transfer In from Columbus to Paris,NON,5
+Network Inter Region Data Transfer In from Johannesburg to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Columbus,NON,5
+Networking Service Directory Registered Resource,NON,5
+Storage Image in Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Las Vegas,NON,5
+Network Inter Region Data Transfer In from Las Vegas to Paris,NON,5
+Static Ip Charge in Paris,NON,5
+Regional Coldline Class A Operations,NON,5
+Cloud Run Functions (1st Gen) Memory Time (tier 2),NON,5
+Cloud Run Functions (1st Gen) CPU Time (tier 2),NON,5
+Licensing Fee for Red Hat Enterprise Linux 9 on VM with 9 to 127 VCPU,NON,5
+CPU Allocation Time (Always-on CPU) in europe-west3,NON,5
+Memory Allocation Time (Always-on CPU) in europe-west3,NON,5
+Spot Preemptible Compute optimized Ram running in EMEA,NON,5
+Spot Preemptible Compute optimized Core running in EMEA,NON,5
+Global External Proxy Network Load Balancer Outbound Data Processing for Paris (europe-west9),NON,5
+Global External Proxy Network Load Balancer Inbound Data Processing for Paris (europe-west9),NON,5
+Network Inter Region Data Transfer Out from EMEA to Dallas,NON,5
+Network Inter Region Data Transfer In from Warsaw to EMEA,NON,5
+Network Inter Region Data Transfer Out from EMEA to Hong Kong,NON,5
+Network Inter Region Data Transfer Out from EMEA to Dammam,NON,5
+Network Inter Region Data Transfer Out from EMEA to Warsaw,NON,5
+Claude 3.5 Sonnet Output Tokens,NON,5
+Claude 3.5 Sonnet Input Tokens,NON,5
+Cloud SQL for PostgreSQL: Zonal - Micro instance in Paris,NON,5
+N2 Instance Core running in Paris,NON,5
+N2 Instance Ram running in Paris,NON,5
+Mistral Large 24.11 Input Tokens,NON,5
+Mistral Large 24.11 Output Tokens,NON,5
+Inter-region data delivery from South America to EMEA,NON,5
+Inter-region data delivery from Australia to EMEA,NON,5
+Network Vpn Internet Data Transfer Out from EMEA to EMEA,NON,5
+Networking Cloud VPN Tunnel Europewest1,NON,5
+Small Cloud Composer Environment Fee (europe-west1).,NON,5
+Cloud Run Functions CPU Allocation Time in europe-west3,NON,5
+Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west3,NON,5
+Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west9,NON,5
+Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west9,NON,5
+Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west3,NON,5
+Cloud Run Functions Memory Allocation Time in europe-west3,NON,5
+Autopilot Pod Memory Requests (europe-west9),NON,5
+Autopilot SSD Pod Ephemeral Storage Requests (europe-west9),NON,5
+Autopilot Pod mCPU Requests (europe-west9),NON,5
+Artifact Registry Network Inter Region Egress Europe to Europe,NON,5
+N2D AMD Custom Instance Ram running in Paris,NON,5
+Licensing Fee for Ubuntu 20.04 LTS (Focal Fossa) (GPU cost),OUI,5
+N2D AMD Custom Instance Core running in Paris,NON,5
+Regional Internal Passthrough Network Load Balancer Inbound Data Processing for Paris (europe-west9),NON,5
+Regional Internal Passthrough Network Load Balancer Outbound Data Processing for Paris (europe-west9),NON,5
+Compute optimized Ram running in EMEA,NON,5
+Compute optimized Core running in EMEA,NON,5
+Archive Storage Belgium,NON,5
+Regional Archive Class A Operations,NON,5
+Managed Notebooks CPU Management Fee,NON,5
+Managed Notebooks Disk for GCE usage - SSD Persistent Disk in europe-west1,NON,5
+Managed Notebooks GPU Standard Management Fee,OUI,5
+Managed Notebooks CPU for GCE usage - N1 Highmem Cores in europe-west1,NON,5
+Managed Notebooks GPU for GCE usage - T4 in europe-west1,OUI,5
+Vertex AI: Ray on Vertex/Pipelines on Storage PD Capacity,NON,5
+Vertex AI: Ray on Vertex/Pipelines on N1 Predefined Instance Core running in EMEA,NON,4
+Vertex AI: Ray on Vertex/Pipelines on N1 Predefined Instance Ram running in EMEA,NON,4
+Network Data Transfer In via Carrier Peering Network - APAC Based,NON,5
+Network Internet Data Transfer Out from Jakarta to Apac(Excluding Korea and Indonesia),NON,5
+Storage PD Capacity in Zurich,NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Jakarta,NON,5
+N2 Instance Core running in Jakarta,NON,5
+Network Inter Region Data Transfer In from Singapore to Jakarta,NON,5
+Network Internet Data Transfer In from Australia to Jakarta,NON,5
+Network Inter Region Data Transfer Out from Jakarta to Singapore,NON,5
+VM state: preserved local SSD in Zurich,NON,5
+Network Internet Data Transfer In from Indonesia to Jakarta,NON,5
+N2 Instance Ram running in Jakarta,NON,5
+Network Data Transfer to Google Services from Jakarta to Jakarta,NON,5
+Network Internet Data Transfer Out from Jakarta to Indonesia,NON,5
+Network Data Transfer Out via Carrier Peering Network - APAC Based,NON,5
+Network Vpn Inter Region Data Transfer Out from Jakarta to Singapore,NON,5
+Network Internet Data Transfer Out from Jakarta to EMEA,NON,5
+Network Internet Data Transfer Out from Jakarta to Australia,NON,5
+Network Vpn Internet Data Transfer Out from Jakarta to APAC,NON,5
+Network Data Transfer In from Google Services from Jakarta to Jakarta,NON,5
+Network Internet Data Transfer Out from Jakarta to Americas,NON,5
+Static Ip Charge in Zurich,NON,5
+Storage PD Capacity in Jakarta,NON,5
+Static Ip Charge in Hong Kong,NON,5
+VM state: preserved local SSD in Jakarta,NON,5
+Network Internet Data Transfer In from Americas to Jakarta,NON,5
+Network Internet Data Transfer In from EMEA to Jakarta,NON,5
+Networking Cloud VPN Tunnel Asiasoutheast2,NON,5
+General Data Transfer Networking Traffic for Google Cloud Cross Region/Inter Region within Europe,NON,5
+Message Delivery to BigQuery,NON,5
+Workbench Instances RAM for GCE usage - N1 Instance RAM in europe-west1,NON,5
+Workbench Instances CPU for GCE usage - N1 Instance Cores in europe-west1,NON,5
+Workbench Instances Storage for GCE usage - Standard Persistent Disk in europe-west1,NON,5
+Dual-Region Standard Class B Operations,NON,5
+Standard Storage Warsaw Dual-region,NON,5
+Standard Storage Paris Dual-region,NON,5
+Licensing Fee for Google Cloud Dataproc (CPU cost),NON,5
+Licensing Fee for Google Cloud Dataproc (RAM cost),NON,5
+API Gateway GOOGLE-API Egress,NON,5
+"API Gateway Network Internet Egress Intercontinental (Excl Oceania, Africa and China)",NON,5
+API Gateway Network Intra Region Egress,NON,5
+API Gateway Network Internet Egress Europe to Europe,NON,5
+Network Inter Region Data Transfer Out from EMEA to Mumbai,NON,5
+Network Inter Region Data Transfer Out from EMEA to Las Vegas,NON,5
+Operations,NON,5
+Autopilot Pod mCPU Requests (europe-west1),NON,5
+Autopilot SSD Pod Ephemeral Storage Requests (europe-west1),NON,5
+Autopilot Pod Memory Requests (europe-west1),NON,5
+Networking Cloud DNS Routing Policy Query,NON,5
+Cloud Load Balancer Forwarding Rule Additional Global,NON,5
+GenerateContent output token count for Gemini 1.5 Flash when input is up to 128k tokens,NON,5
+GenerateContent input token count for Gemini 1.5 Flash when input is up to 128k tokens,NON,5
+Regional External Application Load Balancer Outbound Data Processing for Paris (europe-west9),NON,5
+Regional External Application Load Balancer Inbound Data Processing for Paris (europe-west9),NON,5
+Regional External Application Load Balancer Forwarding Rule Minimum for Paris (europe-west9),NON,5
+E2 Custom Instance Ram running in Paris,NON,5
+E2 Custom Instance Core running in Paris,NON,5
+Geocoding,NON,5
+Static Maps,NON,5
+Cloud Load Balancer Forwarding Rule Minimum for Netherlands (europe-west4),NON,5
+Active Physical Storage (EU),NON,5
+Long-Term Physical Storage (EU),NON,5
+C2D AMD Instance Ram running in EMEA,NON,5
+C2D AMD Instance Core running in EMEA,NON,5
+Standard Storage Warsaw,NON,5
+N2 Instance Core running in Warsaw,NON,5
+Network Data Transfer to Google Services from Warsaw to Warsaw,NON,5
+N2 Instance Ram running in Warsaw,NON,5
+Network Standard Data Transfer Out to Internet from Warsaw,NON,5
+Network Data Transfer In from Google Services from Warsaw to Warsaw,NON,5
+GenerateContent output token count for Gemini 1.5 Pro when input is up to 128k tokens,NON,5
+GenerateContent input token count for Gemini 1.5 Pro when input is up to 128k tokens,NON,5
+Dataplex Metadata Storage Frankfurt,NON,5
+Cloud Composer Database Storage (europe-west4).,NON,5
+Cloud Composer Compute mCPUs (europe-west4),NON,5
+Small Cloud Composer Environment Fee (europe-west4).,NON,5
+Cloud Composer Compute Storage (europe-west4),NON,5
+Cloud Composer Compute Memory (europe-west4),NON,5
+Local Disk Time PD Standard Paris,NON,5
+RAM Time Paris,NON,5
+vCPU Time Batch Paris,NON,5
+Shuffle chargeable data processed for Paris,NON,5
+Cloud Run Functions CPU Allocation Time in europe-west4,NON,5
+Cloud Run Functions (1st Gen) Idle Min-Instance Memory Allocation Time,NON,5
+Cloud Run Functions Memory Allocation Time in europe-west4,NON,5
+Cloud Run Functions (1st Gen) Idle Min-Instance CPU Allocation Time,NON,5
+Cloud SQL for MySQL: Zonal - Standard storage in Paris,NON,5
+Nearline Storage Europe Multi-region,NON,5
+Nearline Storage Netherlands,NON,5
+Multi-Region Nearline Class A Operations,NON,5
+Artifact Registry Network Inter Region Egress Intercontinental (Excl Oceania),NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Netherlands,NON,5
+Network Inter Region Data Transfer In from APAC to Netherlands,NON,5
+Network Internet Data Transfer Out from Netherlands to Middle East,NON,5
+Network Inter Region Data Transfer In from Americas to Netherlands,NON,5
+Network Internet Data Transfer In from South America to Netherlands,NON,5
+Network Internet Data Transfer Out from Netherlands to Africa,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Virginia,NON,5
+Network Internet Data Transfer In from Australia to Netherlands,NON,5
+Network Internet Data Transfer Out from Netherlands to Americas,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Finland,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Zurich,NON,5
+Network Inter Region Data Transfer In from Zurich to Netherlands,NON,5
+Network Inter Region Data Transfer In from Finland to Netherlands,NON,5
+Network Internet Data Transfer Out from Netherlands to South America,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Americas,NON,5
+Storage Machine Image in Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Sao Paulo,NON,5
+Network Inter Region Data Transfer In from Virginia to Netherlands,NON,5
+Network Internet Data Transfer Out from Netherlands to Australia,NON,5
+Network Inter Region Data Transfer Out from Netherlands to London,NON,5
+Network Internet Data Transfer Out from Netherlands to Apac(Excluding Korea and Indonesia),NON,5
+Network Internet Data Transfer In from Africa to Netherlands,NON,5
+Network Inter Region Data Transfer In from London to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to APAC,NON,5
+Network Internet Data Transfer In from Americas to Netherlands,NON,5
+Network Internet Data Transfer In from Middle East to Netherlands,NON,5
+Network Inter Region Data Transfer In from Sao Paulo to Netherlands,NON,5
+Global External Application Load Balancer Outbound Data Processing for Netherlands (europe-west4),NON,5
+Global External Application Load Balancer Inbound Data Processing for Netherlands (europe-west4),NON,5
+Cloud Firestore Read Ops (named databases),NON,5
+Network Inter Region Data Transfer Out from Paris to Milan,NON,5
+Network Inter Region Data Transfer In from Milan to Paris,NON,5
+Gemini 1.5 Pro Text Output - Predictions,NON,5
+Gemini Pro Text Output - Predictions,NON,5
+Gemini 1.5 Pro Image Input - Predictions,NON,5
+Gemini Pro Text Input - Predictions,NON,5
+Gemini 1.5 Pro Text Input - Predictions,NON,5
+Claude 3.5 Sonnet V2 Output Tokens,NON,5
+Claude 3.5 Sonnet V2 Input Tokens,NON,5
+Network Inter Region Data Transfer In from Salt Lake City to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Madrid,NON,5
+Network Inter Region Data Transfer Out from Paris to Salt Lake City,NON,5
+Network Inter Region Data Transfer In from Madrid to Paris,NON,5
+Mistral Large Output Tokens,NON,5
+Mistral Large Input Tokens,NON,5
+Gemini 1.5 Pro Image Input (Long) - Predictions,NON,5
+Gemini 1.5 Pro Text Output (Long) - Predictions,NON,5
+Gemini 1.5 Pro Text Input (Long) - Predictions,NON,5
+Network Inter Region Data Transfer In from Dallas to Warsaw,NON,5
+Network Internet Data Transfer In from Australia to Warsaw,NON,5
+Network Internet Data Transfer In from Americas to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Virginia,NON,5
+Network Inter Region Data Transfer In from Sydney to Warsaw,NON,5
+Network Inter Region Data Transfer In from Los Angeles to Warsaw,NON,5
+Network Inter Region Data Transfer In from EMEA to Warsaw,NON,5
+Network Inter Region Data Transfer In from Finland to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Hong Kong,NON,5
+Network Inter Region Data Transfer In from Seoul to Warsaw,NON,5
+Network Inter Region Data Transfer In from Hong Kong to Warsaw,NON,5
+Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM (RAM cost),NON,5
+Network Inter Region Data Transfer In from London to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Mumbai,NON,5
+Network Inter Region Data Transfer In from APAC to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Dallas,NON,5
+Network Internet Data Transfer Out from Warsaw to Apac(Excluding Korea and Indonesia),NON,5
+Network Inter Region Data Transfer In from Americas to Warsaw,NON,5
+E2 Instance Ram running in Warsaw,NON,5
+Network Inter Region Data Transfer In from Sao Paulo to Warsaw,NON,5
+Network Inter Region Data Transfer In from Melbourne to Warsaw,NON,5
+Network Inter Region Data Transfer In from Johannesburg to Warsaw,NON,5
+Network Internet Data Transfer In from South America to Warsaw,NON,5
+Nvidia Tesla T4 GPU running in Warsaw,OUI,5
+Network Inter Region Data Transfer Out from Warsaw to Melbourne,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Americas,NON,5
+Network Inter Region Data Transfer In from Montreal to Warsaw,NON,5
+Network Inter Region Data Transfer In from Santiago to Warsaw,NON,5
+Network Inter Region Data Transfer In from Netherlands to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Santiago,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Sao Paulo,NON,5
+Custom Instance Core running in Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Johannesburg,NON,5
+Network Internet Data Transfer Out from Warsaw to Australia,NON,5
+Network Inter Region Data Transfer In from Frankfurt to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Sydney,NON,5
+Network Internet Data Transfer Out from Warsaw to Americas,NON,5
+E2 Instance Core running in Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Finland,NON,5
+Network Internet Data Transfer In from Middle East to Warsaw,NON,5
+Network Inter Region Data Transfer In from Israel to Warsaw,NON,5
+Network Internet Data Transfer Out from Warsaw to Middle East,NON,5
+Network Internet Data Transfer In from Africa to Warsaw,NON,5
+Network Inter Region Data Transfer In from Singapore to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Montreal,NON,5
+Network Inter Region Data Transfer In from Japan to Warsaw,NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Warsaw,NON,5
+Network Internet Data Transfer Out from Warsaw to South America,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Singapore,NON,5
+Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM with 18 to 49 VCPU (CPU cost),NON,5
+Network Internet Data Transfer Out from Warsaw to EMEA,NON,5
+Network Inter Region Data Transfer Out from Warsaw to London,NON,5
+Network Internet Data Transfer Out from Warsaw to Africa,NON,5
+Network Inter Region Data Transfer In from Virginia to Warsaw,NON,5
+Network Inter Region Data Transfer In from Zurich to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Israel,NON,5
+Network Inter Region Data Transfer In from Toronto to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Los Angeles,NON,5
+Network Inter Region Data Transfer Out from Warsaw to EMEA,NON,5
+Network Internet Data Transfer In from EMEA to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Toronto,NON,5
+Network Inter Region Data Transfer In from Mumbai to Warsaw,NON,5
+Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM with up to 1 GPU (GPU cost),OUI,5
+Custom Instance Ram running in Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to APAC,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Zurich,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Japan,NON,5
+GKE Enterprise,NON,5
+Global External Application Load Balancer Inbound Data Processing for Warsaw (europe-central2),NON,5
+Global External Application Load Balancer Outbound Data Processing for Warsaw (europe-central2),NON,5
+Regional External Passthrough Network Load Balancer Inbound Data Processing for Warsaw (europe-central2),NON,5
+Cloud Load Balancer Forwarding Rule Minimum for Warsaw (europe-central2),NON,5
+Regional External Passthrough Network Load Balancer Outbound Data Processing for Warsaw (europe-central2),NON,5
+Coldline Storage Warsaw,NON,5
+Coldline Storage Belgium,NON,5
+Redis Capacity Basic M1 Paris,NON,5
+Cloud Run Functions Network Inter Region Data Transfer Out Intercontinental (Excl Oceania),NON,5
+Cloud Run Functions Network Internet Data Transfer Out Intercontinental from/to Oceania,NON,5
+Cloud Run Functions Network Data Transfer Out via Carrier Peering Network - Europe Based,NON,5
+Cloud Run Functions Network Internet Data Transfer Out Intercontinental (Excl Oceania and China and Africa),NON,5
+Network Inter Region Data Transfer In from Israel to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Israel,NON,5
+Storage Machine Image,NON,5
+Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west1,NON,5
+Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west1,NON,5
+Cloud SQL for PostgreSQL: Zonal - vCPU in EMEA,NON,5
+Cloud SQL for PostgreSQL: Zonal - RAM in EMEA,NON,5
+Commitment - dollar based v1: Cloud SQL database europe-west1 for 1 year,NON,5
+Network Inter Region Data Transfer In from Melbourne to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Melbourne,NON,5
+Redis Capacity Standard M1 Belgium,NON,5
+Cloud SQL for MySQL: Regional - RAM in EMEA,NON,5
+Cloud SQL for MySQL: Regional - Standard storage in EMEA,NON,5
+Cloud SQL for MySQL: Regional - vCPU in EMEA,NON,5
+Coldline Storage Europe Multi-region,NON,5
+"Artifact Registry Network Internet Egress Intercontinental (Excl Oceania, Africa and China)",NON,5
+Text query operation for interacting with Dialogflow CX agents,NON,5
+Redis Capacity Basic M3 Belgium,NON,5
+Standard Storage US Regional,NON,5
+GCP Storage Data Transfer between Northern America and Middle East,NON,5
+G2 Instance Ram running in Netherlands,NON,5
+G2 Instance Core running in Netherlands,NON,5
+Nvidia L4 GPU running in Netherlands,OUI,5
+Dataplex Metadata Storage Iowa,NON,5
+Managed Notebooks Disk for GCE usage - Standard Persistent Disk in europe-west4,NON,5
+Vertex AI Search and Conversation: Data Index,NON,3
+Network Standard Data Transfer Out to Internet from Frankfurt,NON,5
+Network Standard Internet Data Transfer In to Frankfurt,NON,5
+Storage Machine Image in Frankfurt,NON,5
+Regional External Application Load Balancer Forwarding Rule Minimum for Frankfurt (europe-west3),NON,5
+Regional External Application Load Balancer Outbound Data Processing for Frankfurt (europe-west3),NON,5
+Regional External Application Load Balancer Inbound Data Processing for Frankfurt (europe-west3),NON,5
+Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west3,NON,5
+Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west3,NON,5
+Outgoing Bandwidth,NON,5
+Workbench Instances CPU for GCE usage - N2 Instance Cores in europe-west1,NON,5
+Workbench Instances RAM for GCE usage - N2 Instance RAM in europe-west1,NON,5
+BigQuery Storage API - Write (europe-west1),NON,5
+Text interactions with Vertex AI Conversation - Chat Experience,NON,3
+Inter-region data delivery from EMEA to North America,NON,5
+Cloud Run Functions Network Intra Region Data Transfer,NON,5
+Cloud Tasks GOOGLE-API Data Transfer Out,NON,5
+AI Pipeline job: Managed Pipeline job count,NON,3
+Gemini 1.5 Flash Text Output - Predictions,NON,5
+Feature Store offline storage.,NON,5
+Gemini 1.5 Flash Text Input (Long) - Predictions,NON,5
+Gemini 1.5 Flash Text Output (Long) - Predictions,NON,5
+Gemini 1.5 Flash Text Input - Predictions,NON,5
+Embeddings for Text - Predictions,NON,5
+Cloud SQL for MySQL: Zonal - vCPU in EMEA,NON,5
+Cloud SQL for MySQL: Zonal - RAM in EMEA,NON,5
+External IP Charge on a Standard VM,NON,5
+Cloud Load Balancer Forwarding Rule Additional for Belgium (europe-west1),NON,5
+BackupDR: Storage - In GCP - Long-Term - Standard - in europe-west1,NON,5
+BackupDR: Management - In GCP - GCE VM,NON,5
+Cloud SQL for MySQL: Regional - Enterprise Plus N RAM in EMEA,NON,5
+Cloud SQL for MySQL: Regional - Enterprise Plus Data Cache Storage in EMEA,NON,5
+Cloud SQL for MySQL: Regional - Enterprise Plus Standard Storage in EMEA,NON,5
+Cloud SQL for MySQL: Regional - Enterprise Plus N vCPU in EMEA,NON,5
+Network Inter Region Data Transfer Out from EMEA to Columbus,NON,5
+Network Inter Region Data Transfer Out from EMEA to Salt Lake City,NON,5
+Long Term Regional Storage in europe-west1,NON,5
+Data transfer for replication in Managed Service for Apache Kafka ,NON,5
+Data Compute Units in europe-west1,NON,5
+Local Storage in europe-west1,NON,5
+Network Inter Region Data Transfer Out from EMEA to Osaka,NON,5
+Network Inter Region Data Transfer Out from EMEA to Israel,NON,5
+Network Inter Region Data Transfer Out from EMEA to Johannesburg,NON,5
+Network Inter Region Data Transfer Out from EMEA to Santiago,NON,5
+Codestral Input Tokens,NON,5
+Codestral Output Tokens,NON,5
+LLM Grounding Web Search - Predictions,NON,5
+Map Tiles API: Photorealistic 3D Tiles,NON,5
+Licensing Fee for Debian 10 Buster (CPU cost),NON,5
+Licensing Fee for Debian 10 Buster (GPU cost),OUI,5
+Licensing Fee for Debian 10 Buster (RAM cost),NON,5
+Synthetic Monitor Executions,NON,5
+C3 Instance Ram running in Belgium,NON,5
+C3 Instance Core running in Belgium,NON,5
+Network Inter Region Data Transfer Out from EMEA to Madrid,NON,5
+Network Vpn Internet Data Transfer Out from Paris to EMEA,NON,5
+Licensing Fee for Red Hat Enterprise Linux 9 on VM with up to 8 VCPU,NON,5
+Networking Cloud VPN Tunnel Europewest9,NON,5
+Regional Internal Application Load Balancer Proxy Instance Charge for Paris (europe-west9),NON,5
+Cloud SQL for PostgreSQL: Zonal - Micro instance in EMEA,NON,5
+Cloud SQL for PostgreSQL: Regional - vCPU in EMEA,NON,5
+Cloud SQL for PostgreSQL: Regional - RAM in EMEA,NON,5
+Cloud SQL for PostgreSQL: Zonal - Low cost storage in EMEA,NON,5
+Cloud SQL for PostgreSQL: Regional - Standard storage in EMEA,NON,5
+Cloud SQL for MySQL: Zonal - Low cost storage in EMEA,NON,5
+Licensing Fee for Ubuntu Minimal 24.04 LTS (Noble Numbat),NON,5
+Custom Core M1 Paris,NON,5
+Custom RAM M1 Paris,NON,5
+Cloud SQL for MySQL: Zonal - RAM in Paris,NON,5
+Cloud SQL for MySQL: Zonal - vCPU in Paris,NON,5
+Cloud SQL for MySQL: Zonal - Micro instance in Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Delhi,NON,5
+Network Inter Region Data Transfer In from Delhi to Paris,NON,5
+Networking Cloud Load Balancing Features User Defined Header,NON,5
+Autoclass Nearline Storage Paris,NON,5
+Autoclass Management Fee,NON,5
+Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west4,NON,5
+Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west4,NON,5
+Networking Private Service Connect Interfaces Consumer Data Processing,NON,5
+Networking Network Connectivity Center Spoke Hours Router Appliance Spoke,NON,5
+Networking Network Connectivity Center Spoke Hours VPN spoke,NON,5
+Managed Notebooks Disk for GCE usage -- Balanced Persistent Disk in europe-west1,NON,5
+Regional Archive Class B Operations,NON,5
+Archive Storage Finland,NON,5
+Standard Storage Frankfurt Dual-region,NON,5
+Small Instance with 1 VCPU running in EMEA,NON,5
+Licensing Fee for Debian 10 Buster on g1-small,NON,5
+Managed Notebooks CPU for GCE usage - N1 Standard Cores in europe-west1,NON,5
+Standard Storage Finland,NON,5
+Cloud SQL: Backups in Finland,NON,5
+Cloud SQL for PostgreSQL: Zonal - Small instance in Finland,NON,5
+Cloud SQL for PostgreSQL: Zonal - Standard storage in Finland,NON,5
+Network Inter Zone Data Transfer Out in Finland,NON,5
+Network Internet Data Transfer In from EMEA to Finland,NON,5
+Network Internet Data Transfer Out from Finland to Americas,NON,5
+Network Inter Region Data Transfer Out from Finland to APAC,NON,5
+Network Internet Data Transfer Out from Finland to Middle East,NON,5
+Network Internet Data Transfer In from Middle East to Finland,NON,5
+Network Internet Data Transfer Out from Finland to EMEA,NON,5
+Network CDN Cache Fill from Europe to Asia Pacific,NON,5
+Network Internet Data Transfer Out from Finland to Apac(Excluding Korea and Indonesia),NON,5
+Network Inter Region Data Transfer In from Sao Paulo to Finland,NON,5
+Network Inter Region Data Transfer Out from Finland to Virginia,NON,5
+Network CDN Cache Fill from Europe to South America,NON,5
+Network Inter Region Data Transfer Out from Finland to Los Angeles,NON,5
+Network CDN Cache Fill from Europe to North America,NON,5
+Network Inter Region Data Transfer Out from Finland to Americas,NON,5
+Network Inter Region Data Transfer In from Virginia to Finland,NON,5
+Network CDN Cache Fill from Europe to China,NON,5
+Network Internet Data Transfer In from Australia to Finland,NON,5
+Network Inter Region Data Transfer In from Americas to Finland,NON,5
+Network Inter Region Data Transfer In from Los Angeles to Finland,NON,5
+Network Inter Region Data Transfer In from Zurich to Finland,NON,5
+N1 Predefined Instance Ram running in Finland,NON,5
+Network Internet Data Transfer In from South America to Finland,NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Finland,NON,5
+N1 Predefined Instance Core running in Finland,NON,5
+Network Inter Region Data Transfer Out from Finland to Sao Paulo,NON,5
+Network Inter Region Data Transfer In from EMEA to Finland,NON,5
+Network Internet Data Transfer In from Americas to Finland,NON,5
+Network Inter Region Data Transfer In from London to Finland,NON,5
+Network CDN Cache Fill from Europe to Oceania,NON,5
+Network Internet Data Transfer Out from Finland to South America,NON,5
+Network Inter Region Data Transfer In from APAC to Finland,NON,5
+Networking Cloud CDN Traffic Cache Data Transfer to North America,NON,5
+Global External Application Load Balancer Outbound Data Processing for Finland (europe-north1),NON,5
+Global External Application Load Balancer Inbound Data Processing for Finland (europe-north1),NON,5
+Networking Cloud CDN Traffic Cache Data Transfer to Other,NON,5
+Networking Cloud CDN Traffic Cache Data Transfer to Asia,NON,5
+Networking Cloud CDN Traffic Cache Data Transfer to China,NON,5
+Networking Cloud CDN Traffic Cache Data Transfer to Oceania,NON,5
+Networking Cloud CDN Traffic Cache Data Transfer to Latin America,NON,5
+Network Inter Region Data Transfer In from Netherlands to Finland,NON,5
+Network Inter Region Data Transfer Out from Finland to Netherlands,NON,5
+Network Internet Data Transfer In from Africa to Finland,NON,5
+Network Inter Region Data Transfer In from Montreal to Finland,NON,5
+Network Inter Region Data Transfer Out from Finland to Montreal,NON,5
+Network Inter Region Data Transfer Out from Finland to EMEA,NON,5
+Network Internet Data Transfer Out from Finland to Africa,NON,5
+Commitment - dollar based v1: Cloud SQL database europe-north1 for 1 year,NON,5
+Cloud SQL for PostgreSQL: Regional - Standard storage in Finland,NON,5
+Cloud SQL for PostgreSQL: Regional - vCPU in Finland,NON,5
+Cloud SQL for PostgreSQL: Regional - RAM in Finland,NON,5
+Dataplex Metadata Storage Finland,NON,5
+Vertex AI: Training/Pipelines on Compute optimized Core running in Netherlands,NON,3
+Vertex AI: Training/Pipelines on N2 Instance Ram running in Netherlands,NON,4
+Vertex AI: Training/Pipelines on SSD backed PD Capacity in Netherlands,NON,3
+Vertex AI: Training/Pipelines on N2 Instance Core running in Netherlands,NON,4
+Vertex AI: Training/Pipelines on Compute optimized Ram running in Netherlands,NON,3
+Custom Instance Ram running in EMEA,NON,5
+Custom Instance Core running in EMEA,NON,5
+Notebooks GPU Standard Management Fee,OUI,5
+Workbench Instances GPU for GCE usage - T4 in europe-west1,OUI,5
+Cloud Workstations control plane fee (europe-west9),NON,5
+Static Ip Charge in Frankfurt,NON,5
+Multi-regional Snapshot upload within Europe,NON,5
+Cloud NGFW Standard Rules: Data Processing Fee,NON,5
+Network Inter Region Data Transfer In from Turin to EMEA,NON,5
+Custom Extended Instance Ram running in EMEA,NON,5
+Firewall Insights evaluation charge per rule after initial run,NON,5
+Cloud Firestore Internet Data Transfer Out from Europe to Europe (named databases),NON,5
+Cloud Firestore TTL Deletes Warsaw (named databases),NON,5
+Cloud Firestore Storage Warsaw (named databases),NON,5
+Cloud Firestore Storage Warsaw,NON,5
+Cloud Firestore Entity Writes Warsaw (named databases),NON,5
+Cloud Firestore Read Ops Warsaw (named databases),NON,5
+Cloud Firestore Read Ops Warsaw,NON,5
+Cloud Firestore Small Ops Warsaw (named databases),NON,5
+Cloud Firestore Entity Deletes Warsaw (named databases),NON,5
+Redis Capacity Basic M1 Warsaw,NON,5
+Memory Allocation Time (Always-on CPU) in europe-central2,NON,5
+CPU Allocation Time (Always-on CPU) in europe-central2,NON,5
+Cloud Run Functions Memory Allocation Time in europe-central2,NON,5
+Cloud Run Functions CPU Allocation Time in europe-central2,NON,5
+Cloud SQL for PostgreSQL: Zonal - Low cost storage in Warsaw,NON,5
+Cloud SQL for MySQL: Zonal - Low cost storage in Warsaw,NON,5
+Cloud SQL: Backups in Warsaw,NON,5
+Cloud SQL for PostgreSQL: Zonal - Micro instance in Warsaw,NON,5
+Multi-Region Nearline Class B Operations,NON,5
+Network Inter Zone Data Transfer Out in Warsaw,NON,5
+Licensing Fee for This license marks compute instances that were created by Migrate for Compute Engine (vmmigration) service,NON,5
+Licensing Fee for Rocky Linux 8 Optimized for GCP,NON,5
+Licensing Fee for Migrate VMs team to mark and track disks that were migrated to GCP by the 'disk image import' journey,NON,5
+Hyperdisk Balanced Storage Pools Advanced IOPS - St. Ghislain,NON,5
+Hyperdisk Balanced Storage Pools Advanced Throughput - St. Ghislain,NON,5
+Licensing Fee for Windows Server 2025 Datacenter Edition on VM,NON,5
+Hyperdisk Balanced Storage Pools Advanced Capacity - St. Ghislain,NON,5
+NetApp Volumes Capacity Flex Zonal Paris,NON,5
+NetApp Volumes Capacity Standard Frankfurt,NON,5
+NetApp Volumes Capacity Flex Zonal Belgium,NON,5
+Network Inter Region Data Transfer Out from EMEA to Seoul,NON,5
+Network Inter Region Data Transfer Out from Paris to Osaka,NON,5
+Network Inter Region Data Transfer In from Osaka to Paris,NON,5
+Local Storage in europe-west9,NON,5
+Data Compute Units in europe-west9,NON,5
+Regional Certificates usage,NON,5
+Standard Storage Berlin,NON,5
+T2D AMD Instance Ram running in Paris,NON,5
+T2D AMD Instance Core running in Paris,NON,5
+Cloud SQL for PostgreSQL: Regional - Enterprise Plus Standard Storage in EMEA,NON,5
+Cloud SQL for PostgreSQL: Regional - Enterprise Plus N RAM in EMEA,NON,5
+Cloud SQL for PostgreSQL: Regional - Enterprise Plus N vCPU in EMEA,NON,5
+Vertex AI: Training/Pipelines on N2 Instance Ram running in EMEA,NON,4
+Vertex AI: Training/Pipelines on E2 Instance Ram running in EMEA,NON,4
+Vertex AI: Training/Pipelines on SSD backed PD Capacity,NON,3
+Vertex AI: Training/Pipelines on N2 Instance Core running in EMEA,NON,4
+Vertex AI: Training/Pipelines on E2 Instance Core running in EMEA,NON,4
+BigQuery Storage API - Write (europe-west9),NON,5
+N2 Custom Instance Ram running in Paris,NON,5
+N2 Custom Instance Core running in Paris,NON,5
+Redis Capacity Basic M1 Frankfurt,NON,5
+Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west3,NON,5
+Workbench Instances Storage for GCE usage - Standard Persistent Disk in europe-west3,NON,5
+Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west3,NON,5
+Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west3,NON,5
+Cloud Run Functions (1st Gen) Network Data Transfer Out from europe-west3,NON,5
+Cloud Run Network Inter Region Data Transfer Out Europe to Europe,NON,5
+Cloud SQL for MySQL: Regional - Standard storage in Paris,NON,5
+Cloud SQL for MySQL: Regional - RAM in Paris,NON,5
+Cloud SQL for MySQL: Regional - vCPU in Paris,NON,5
+Network Inter Region Data Transfer In from Dammam to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Dammam,NON,5
+Cloud Load Balancer Forwarding Rule Additional for Paris (europe-west9),NON,5
+Cloud Run Functions Network HTTP Load Balancing Data Transfer Out to Load Balancer,NON,5
+Filestore Capacity Zonal and High Scale Paris,NON,5
+Cloud SQL for MySQL: Regional - 2 vCPU + 7.5GB RAM in Paris,NON,5
+Cloud SQL for MySQL: Zonal - 2 vCPU + 7.5GB RAM in Paris,NON,5
+Message Delivery to Google Cloud Storage,NON,5
+Network Inter Region Data Transfer Out from EMEA to Doha,NON,5
+Regional HNS Standard Class A Operations,NON,5
+Regional HNS Standard Class B Operations,NON,5
+G2 Custom Instance Ram running in Netherlands,NON,5
+N1 Predefined Instance Core running in Netherlands,NON,5
+Regional Balanced PD Capacity in Netherlands,NON,5
+N1 Predefined Instance Ram running in Netherlands,NON,5
+Spot Preemptible N1 Predefined Instance Core running in Netherlands,NON,5
+Spot Preemptible N1 Predefined Instance Ram running in Netherlands,NON,5
+Nvidia Tesla T4 GPU running in Netherlands,OUI,5
+G2 Custom Instance Core running in Netherlands,NON,5
+Networking Data Transfer for advanced data networking,NON,5
+Networking Private Nat Data Processing,NON,5
+Networking Private Nat Gateway Uptime,NON,5
+Cloud Firestore Small Ops Paris (named databases),NON,5
+Cloud Firestore TTL Deletes Paris (named databases),NON,5
+Cloud Firestore Read Ops Paris (named databases),NON,5
+Cloud Firestore Entity Writes Paris (named databases),NON,5
+Cloud Firestore Entity Deletes Paris (named databases),NON,5
+Cloud SQL for PostgreSQL: Zonal - Low cost storage in Paris,NON,5
+Cloud CDN Cache Fill from Europe to China,NON,5
+Cloud CDN Europe Intra-Region Cache Fill,NON,5
+Cloud CDN Cache Fill from Europe to Asia Pacific,NON,5
+Region Standard Tagging Class A Operations,NON,5
+Cloud CDN Cache Fill from Europe to North America,NON,5
+Cloud CDN Cache Fill from Europe to Oceania,NON,5
+Multi-Region Standard Tagging Class A Operations,NON,5
+Cloud CDN Cache Fill from Europe to South America,NON,5
+Network Inter Region Data Transfer In from EMEA to EMEA,NON,5
+VM state: preserved local SSD in Finland,NON,5
+Static Ip Charge in Finland,NON,5
+Regional Internal Application Load Balancer Proxy Instance Charge for Finland (europe-north1),NON,5
+Extreme PD Capacity,NON,5
+SSD backed Local Storage,NON,5
+N2 Custom Extended Instance Ram running in EMEA,NON,5
+Extreme PD IOPS,NON,5
+Spot Preemptible N2 Instance Core running in EMEA,NON,5
+Spot Preemptible N2 Instance Ram running in EMEA,NON,5
+Network Inter Region Data Transfer In from Berlin to Paris,NON,5
+Memory Allocation Time (Jobs) in europe-central2,NON,3
+CPU Allocation Time (Jobs) in europe-central2,NON,3
+Standard Storage Zurich,NON,5
+Network Data Transfer GCP Multi-region within Northern America,NON,5
+GCS Storage Frankfurt,NON,5
+Cloud Run Network Intra Region Data Transfer,NON,5
+E2 Instance Core running in Madrid,NON,5
+Storage PD Capacity in London,NON,5
+E2 Instance Ram running in Madrid,NON,5
+Elastic Billing Units for GCP,NON,5
+External Steps,NON,5
+Regional Storage PD Capacity,NON,5
+Dataplex Premium Processing (milli DCU-hr) Belgium,NON,5
+Dataplex Premium Processing (milli DCU-hr) Finland ,NON,5
+Dataplex Premium Processing (milli DCU-hr) Netherlands ,NON,5
+Cloud Firestore Small Ops Frankfurt (named databases),NON,5
+Cloud Firestore Point-in-time Recovery Storage Frankfurt,NON,5
+Cloud Firestore Read Ops Frankfurt (named databases),NON,5
+Cloud Firestore Backup Restore Operation Frankfurt (named databases),NON,5
+Cloud Firestore Small Ops Paris,NON,5
+Gemini 2.0 Flash Text Input - Predictions,NON,5
+Gemini 2.0 Flash Text Output - Predictions,NON,5
+Cloud Speech-to-Text Recognition,NON,5
+Workbench Instances CPU for GCE usage - N2D AMD Instance Cores in europe-west1,NON,5
+Workbench Instances RAM for GCE usage - N2D AMD Instance RAM in europe-west1,NON,5
+Licensing Fee for Rocky Linux 9,NON,5
+VM state: suspended RAM in EMEA,NON,5
+Commitment - dollar based v1: Cloud SQL database europe-west9 for 3 years,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Hong Kong,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Seoul,NON,5
+Network Inter Region Data Transfer In from Jakarta to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Seoul to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Paris to Seoul,NON,5
+Network Inter Region Data Transfer Out from Paris to Jakarta,NON,5
+Network Inter Region Data Transfer In from Jakarta to Paris,NON,5
+Instant Snapshot operations in all regions,NON,5
+Archive Storage Belgium (Early Delete),NON,5
+N1 Predefined Instance Ram running in Zurich,NON,5
+Network Inter Region Data Transfer Out from Zurich to EMEA,NON,5
+Network Internet Data Transfer Out from Zurich to Americas,NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Hong Kong,NON,5
+Network Vpn Inter Region Data Transfer In from Jakarta to Hong Kong,NON,5
+Storage PD Capacity in Hong Kong,NON,5
+Compute optimized Core running in Zurich,NON,5
+N2 Instance Ram running in Hong Kong,NON,5
+Network Inter Region Data Transfer Out from Zurich to Americas,NON,5
+Network Inter Region Data Transfer Out from Hong Kong to APAC,NON,5
+Static Ip Charge in Jakarta,NON,5
+Network Data Transfer to Google Services from Zurich to Zurich,NON,5
+Network Internet Data Transfer Out from Hong Kong to EMEA,NON,5
+Network Inter Region Data Transfer In from Americas to Zurich,NON,5
+Network Inter Region Data Transfer In from EMEA to Zurich,NON,5
+Network Internet Data Transfer In from Americas to Hong Kong,NON,5
+N2 Instance Core running in Hong Kong,NON,5
+Network Data Transfer In from Google Services from Hong Kong to Hong Kong,NON,5
+Network Inter Region Data Transfer Out from Hong Kong to Singapore,NON,5
+N1 Predefined Instance Core running in Zurich,NON,5
+Network Internet Data Transfer In from Apac(Excluding Korea and Indonesia) to Zurich,NON,5
+Network Inter Region Data Transfer In from APAC to Hong Kong,NON,5
+Licensing Fee for Ubuntu Minimal 20.04 LTS (Focal Fossa) (RAM cost),NON,5
+Network Data Transfer In from Google Services from Zurich to Zurich,NON,5
+Network Inter Region Data Transfer In from Singapore to Hong Kong,NON,5
+Network Vpn Internet Data Transfer Out from Zurich to EMEA,NON,5
+Network Internet Data Transfer In from Australia to Hong Kong,NON,5
+Licensing Fee for Ubuntu Minimal 20.04 LTS (Focal Fossa) (CPU cost),NON,5
+Network Vpn Inter Region Data Transfer Out from Hong Kong to Jakarta,NON,5
+Compute optimized Ram running in Zurich,NON,5
+Network Internet Data Transfer In from Americas to Zurich,NON,5
+Network Internet Data Transfer In from EMEA to Hong Kong,NON,5
+Network Internet Data Transfer Out from Hong Kong to Australia,NON,5
+Network Internet Data Transfer Out from Zurich to EMEA,NON,5
+Network Internet Data Transfer Out from Hong Kong to Apac(Excluding Korea and Indonesia),NON,5
+Network Internet Data Transfer Out from Hong Kong to Americas,NON,5
+Network Internet Data Transfer In from EMEA to Zurich,NON,5
+Network Data Transfer to Google Services from Hong Kong to Hong Kong,NON,5
+Network Internet Data Transfer Out from Zurich to Apac(Excluding Korea and Indonesia),NON,5
+Networking Cloud VPN Tunnel Europewest6,NON,5
+Network Inter Region Data Transfer Out from EMEA to Jakarta,NON,5
+GenerateContent input token count for Gemini 1.5 Flash when input is longer than 128k tokens,NON,5
+GenerateContent output token count for Gemini 1.5 Flash when input is longer than 128k tokens,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Seoul,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Jakarta,NON,5
+Network Inter Region Data Transfer In from Jakarta to Warsaw,NON,5
+Network Inter Region Data Transfer In from Paris to Warsaw,NON,5
+Vertex Colab RAM for GCE usage - E2 Instance Ram in europe-west1,NON,5
+Vertex Colab RAM for GCE usage - N1 Instance Ram in europe-west1,NON,5
+Vertex Colab CPU for GCE usage - N1 Instance Cores in europe-west1,NON,5
+Vertex Colab GPU for GCE usage - T4 in europe-west1,OUI,5
+Vertex Colab CPU for GCE usage - E2 Instance Cores in europe-west1,NON,5
+Commitment - dollar based v1: Cloud SQL database europe-west1 for 3 years,NON,5
+EU-based Storage Data Transfer Out via peered/interconnect network,NON,5
+GCP Storage Data Transfer between Northern America and Oceania,NON,5
+GCP Storage Data Transfer between Northern America and Latin America,NON,5
+Inter-region data delivery from EMEA to Asia Pacific,NON,5
+Gemini 1.5 Flash Image Input - Predictions,NON,5
+Regional Internal Application Load Balancer Inbound Data Processing for Paris (europe-west9),NON,5
+Regional Internal Application Load Balancer Outbound Data Processing for Paris (europe-west9),NON,5
+Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west4,NON,5
+Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west4,NON,5
+Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west4,NON,5
+LB connections with enabled mTLS - ADVANCED tier,NON,5
+Imagen 3 Generation (output),NON,5
+Imagen for Image Generation (output),NON,5
+Licensing Fee for Ubuntu 18.04 LTS (Bionic Beaver) (RAM cost),NON,5
+Licensing Fee for Ubuntu 18.04 LTS (Bionic Beaver) (CPU cost),NON,5
+Network Inter Region Data Transfer Out from Finland to Sydney,NON,5
+Network Inter Region Data Transfer Out from Finland to Zurich,NON,5
+Network Inter Region Data Transfer Out from Finland to Hong Kong,NON,5
+Network Inter Region Data Transfer In from Sydney to Finland,NON,5
+Network Inter Region Data Transfer In from Hong Kong to Finland,NON,5
+Network Internet Data Transfer Out from Finland to Australia,NON,5
+Multi-regional Snapshot download within Europe,NON,5
+Network Inter Region Data Transfer Out from EMEA to Milan,NON,5
+Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-central2,NON,5
+Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-central2,NON,5
+Cloud SQL for PostgreSQL: Zonal - vCPU in Warsaw,NON,5
+Cloud SQL for PostgreSQL: Zonal - RAM in Warsaw,NON,5
+Nearline Storage Warsaw,NON,5
+Nearline Storage Warsaw (Early Delete),NON,5
+Coldline Storage Europe Multi-region (Early Delete),NON,5
+Multi-Region Coldline Class A Operations,NON,5
+Redis Capacity Standard M1 Paris,NON,5
+Cloud SQL for MySQL: Zonal - Extended support vCPU v57 in Belgium,NON,5
+Cloud SQL for MySQL: Zonal - Extended support vCPU v57 in Paris,NON,5
+Cloud SQL for MySQL: Regional - Extended support vCPU v57 in Belgium,NON,5
+Cloud SQL for MySQL: Zonal - Extended support vCPU v56 in Belgium,NON,5
+Cloud SQL for MySQL: Regional - Extended support vCPU v57 in Paris,NON,5
+Licensing Fee for Rocky Linux 9 Optimized for GCP,NON,5
+A2 Instance Core running in Netherlands,NON,5
+A2 Instance Ram running in Netherlands,NON,5
+Nvidia Tesla A100 80GB GPU running in Netherlands,OUI,5
+SSD backed Local Storage in Netherlands,NON,5
+Issued Certificate Count (Enterprise),NON,5
+Monthly Active CA (Enterprise),NON,5
+Regional External Proxy Network Load Balancer Forwarding Rule Minimum for Paris (europe-west9),NON,5
+Networking Data Transfer for traffic between Cloud and Hybrid,NON,5
+GCP Storage Data Transfer between Northern America and Asia,NON,5
+Atlas Pay As You Go Usage,NON,5
+vCPU Time Batch Belgium,NON,5
+RAM Time Belgium,NON,5
+Shuffle chargeable data processed for Belgium,NON,5
+Server Node for Free Instance,NON,5
+Free Instance Network Internet Data Transfer Out,NON,5
+Active Logical Storage (europe-north2),NON,5
+Analysis (europe-north2),NON,5
+Claude 3.5 Haiku Input Tokens,NON,5
+Claude 3.5 Haiku Output Tokens,NON,5
+Cloud SQL for MySQL: Regional - Enterprise Plus N vCPU in Paris,NON,5
+Cloud SQL for MySQL: Regional - Enterprise Plus Standard Storage in Paris,NON,5
+Cloud SQL for MySQL: Regional - Enterprise Plus N RAM in Paris,NON,5
+Cloud SQL for MySQL: Regional - Enterprise Plus Data Cache Storage in Paris,NON,5
+Cloud Firestore Entity Deletes Paris,NON,5
+Streaming Insert (europe-west4),NON,5
+CPU Allocation Time (Always-on CPU) in europe-west4,NON,5
+Memory Allocation Time (Always-on CPU) in europe-west4,NON,5
+Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west4,NON,5
+Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west4,NON,5
+Feature Store optimized online serving node in europe-west4,NON,5
+Feature Store data processing node in europe-west4,NON,5
+Cloud Firestore Zonal Backup Storage,NON,5
+Storage Bytes Inspected,NON,5
+Static Ip Charge in Warsaw,NON,5
+Network Inter Region Data Transfer In from London to Zurich,NON,5
+Network Inter Region Data Transfer Out from Zurich to London,NON,5
+Networking Data Transfer intra region,NON,5
+Regional Balanced PD Capacity in Paris,NON,5
+PD snapshot Data Transfer between North America and Europe,NON,5
+Network Inter Region Data Transfer In from Mumbai to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Los Angeles,NON,5
+Network Inter Region Data Transfer In from Los Angeles to Netherlands,NON,5
+Network Inter Region Data Transfer In from Singapore to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Mumbai,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Singapore,NON,5
+Claude 3.7 Sonnet Output Tokens,NON,5
+Claude 3.7 Sonnet Input Tokens,NON,5
+LLM Grounding with Google Search tool - Predictions,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Las Vegas,NON,5
+Network Inter Region Data Transfer In from Las Vegas to Warsaw,NON,5
+Network Data Transfer GCP Replication within Northern America,NON,5
+Micro Instance with burstable CPU running in Frankfurt,NON,5
+Gemini 2.0 Flash Text Input (Long) - Predictions,NON,5
+ Gemini 2.0 Flash Image Input - Predictions,NON,5
+Gemini 2.0 Flash Text Output (Long) - Predictions,NON,5
+Gemini 2.0 Flash Image Input (Long) - Predictions,NON,5
+Imagen for Upscaling (output),NON,5
+Cloud Composer GOOGLE-API Data Transfer Out,NON,5
+Cloud Composer 3 standard milli DCU-hours (europe-west1),NON,5
+Cloud Composer 3 database storage (europe-west1),NON,5
+Cloud Composer Network Intra Zone Data Transfer Out,NON,5
+Cloud Composer Network Inter Zone Data Transfer Out,NON,5
+Cloud Firestore Read Ops (named databases) Belgium,NON,5
+Network Inter Region Data Transfer In from Mumbai to Finland,NON,5
+Network Inter Region Data Transfer Out from Finland to Columbus,NON,5
+Network Inter Region Data Transfer In from Columbus to Finland,NON,5
+Network Inter Region Data Transfer In from Singapore to Finland,NON,5
+Network Inter Region Data Transfer Out from Finland to Toronto,NON,5
+Network Inter Region Data Transfer In from Toronto to Finland,NON,5
+Vertex AI: Training/Pipelines on N2 Instance Ram running in Finland,NON,4
+Vertex AI: Training/Pipelines on N2 Instance Core running in Finland,NON,4
+Vertex AI: Training/Pipelines on SSD backed PD Capacity in Finland,NON,3
+Snapshots message backlog,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Salt Lake City,NON,5
+Network Inter Region Data Transfer In from Salt Lake City to Warsaw,NON,5
+Multi-Region Coldline Class B Operations,NON,5
+Spot Preemptible N1 Predefined Instance Core running in EMEA,NON,5
+Spot Preemptible N1 Predefined Instance Ram running in EMEA,NON,5
+Cloud Firestore Data Transfer to Google Services from Europe to Europe,NON,5
+N2D AMD Instance Ram running in Paris,NON,5
+N2D AMD Instance Core running in Paris,NON,5
+Confidential Computing Instance RAM,NON,5
+Confidential Computing Instance Core,NON,5
+Count of characters for Chirp3-HD voices,NON,5
+Cloud SQL for PostgreSQL: Regional - Micro instance in EMEA,NON,5
+Micro Instance with burstable CPU running in Warsaw,NON,5
+BigQuery Governance Metadata Storage Belgium,NON,5
+BigQuery Governance Metadata Storage Netherlands,NON,5
+Licensing Fee for Red Hat Enterprise Linux 8 on VM with up to 8 VCPU,NON,5
+Redis Cluster Node Default Paris,NON,5
+Redis Standard Node Capacity M2 Paris,NON,5
+Cloud SQL for MySQL: Regional - 4 vCPU + 15GB RAM in Paris,NON,5
+Cloud SQL for MySQL: Zonal - Standard storage in Frankfurt,NON,5
+Cloud SQL for MySQL: Zonal - Micro instance in Frankfurt,NON,5
+BigQuery Governance Metadata Storage Paris,NON,5
+Standard Storage Belgium Dual-region,NON,5
+SSD backed Local Storage in Paris,NON,5
+Network Inter Region Data Transfer In from Osaka to Frankfurt,NON,5
+Network Inter Region Data Transfer In from Madrid to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Osaka,NON,5
+Services NVIDIA L4 GPU with no zonal redundancy in europe-west1,OUI,5
+BigQuery Storage API - Write (europe),NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Columbus,NON,5
+Network Inter Region Data Transfer In from Columbus to Frankfurt,NON,5
+Network Standard Data Transfer Out to Internet from Zurich,NON,5
+Network Standard Internet Data Transfer In to Zurich,NON,5
+Cloud SQL for PostgreSQL: Zonal - Low cost storage in Frankfurt,NON,5
+Cloud SQL for PostgreSQL: Zonal - vCPU in Frankfurt,NON,5
+Cloud SQL: Backups in Frankfurt,NON,5
+Cloud SQL for PostgreSQL: Zonal - RAM in Frankfurt,NON,5
+Services NVIDIA L4 GPU with no zonal redundancy in europe-west4,OUI,5
+Network Inter Region Data Transfer In from Warsaw to Netherlands,NON,5
+Network Inter Region Data Transfer In from Columbus to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Warsaw,NON,5
+Micro Instance with burstable CPU running in Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Columbus,NON,5
+Network Inter Zone Data Transfer Out in Frankfurt,NON,5
+BigQuery Governance Metadata Storage Frankfurt,NON,5
+Out Bandwidth Frankfurt,NON,5
+Frontend Instances Frankfurt,NON,5
+Cloud SQL for PostgreSQL: Zonal - Serverless Exports in Paris,NON,5
+Cloud SQL for PostgreSQL: Regional - Serverless Exports in Paris,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Madrid,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Osaka,NON,5
+Network Inter Region Data Transfer In from Osaka to Warsaw,NON,5
+Network Inter Region Data Transfer In from Madrid to Warsaw,NON,5
+Coldline Storage Belgium (Early Delete),NON,5
+Vertex Colab Storage for GCE usage - Balanced Persistent Disk in europe-west1,NON,5
+Vertex Colab GPU for GCE usage - L4 in europe-west1,OUI,5
+Vertex Colab CPU for GCE usage - G2 Instance Cores in europe-west1,NON,5
+Vertex Colab RAM for GCE usage - G2 Instance Ram in europe-west1,NON,5
+Network Inter Region Data Transfer Out from EMEA to Melbourne,NON,5
+GCP Storage Data Transfer between Northern America and Indonesia,NON,5
+Count of characters for using standard voices,NON,5
+Count of characters for using wavenet voices,NON,5
+BigQuery Governance Metadata Storage Iowa,NON,5
+Gemini 1.5 Flash Audio Input - Predictions,NON,5
+Vertex Colab RAM for GCE usage - E2 Instance Ram in europe-west3,NON,5
+Vertex Colab CPU for GCE usage - E2 Instance Cores in europe-west3,NON,5
+Vertex Colab RAM for GCE usage - N1 Instance Ram in europe-west4,NON,5
+Vertex Colab RAM for GCE usage - E2 Instance Ram in europe-west4,NON,5
+Vertex Colab CPU for GCE usage - N1 Instance Cores in europe-west4,NON,5
+Vertex Colab CPU for GCE usage - E2 Instance Cores in europe-west4,NON,5
+Cloud Firestore Entity Deletes (named databases),NON,5
+Cloud Firestore Storage (named databases),NON,5
+Cloud Firestore Entity Writes (named databases),NON,5
+Cloud Firestore Small Ops (named databases),NON,5
+Regional Balanced PD Capacity,NON,5
+Global External Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),NON,5
+Global External Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),NON,5
+Regional External Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),NON,5
+Claude 3.5 Sonnet V2 Cache Hit Input Tokens,NON,5
+Claude 3.5 Sonnet V2 Cache Write Input Tokens,NON,5
+Gemini 2.0 Flash Lite Text Output - Predictions,NON,5
+Gemini 2.0 Flash Lite Text Input - Predictions,NON,5
+Maps SDK,NON,5
+Cloud SQL for MySQL: Zonal - Serverless Exports in Paris,NON,5
+Licensing Fee for Windows Server 2022 Datacenter Edition on VM,NON,5
+Network Inter Region Data Transfer Out from Finland to London,NON,5
+Network Inter Region Data Transfer Out from Finland to Dallas,NON,5
+Network Inter Region Data Transfer In from Dallas to Finland,NON,5
+BigQuery Governance Metadata Storage Finland,NON,5
+Network Inter Region Data Transfer Out from EMEA to Delhi,NON,5
+Multi-Region Autoclass Standard Class A Operations,NON,5
+Regional Autoclass Standard Class A Operations,NON,5
+Multi-Region Autoclass Standard Class B Operations,NON,5
+Spot Preemptible E2 Custom Instance Core running in Paris,NON,5
+Spot Preemptible E2 Custom Instance Ram running in Paris,NON,5
+Out Bandwidth Warsaw,NON,5
+Frontend Instances Warsaw,NON,5
+Cloud SQL for PostgreSQL: Regional - Enterprise Plus C4A RAM in Belgium,NON,5
+Cloud SQL for MySQL: Zonal - Extended support g1-small v57 in Belgium,NON,5
+Cloud SQL for MySQL: Zonal - Small instance in EMEA,NON,5
+Nvidia Tesla P100 GPU running in Netherlands,OUI,5
+API Gateway Network Inter Region Egress Europe to Europe,NON,5
+Network Inter Region Data Transfer In from Stockholm to Paris,NON,5
+BigQuery Governance Belgium (europe-west1),NON,5
+BigQuery Governance Netherlands (europe-west4),NON,5
+SSD Storage for Free Instance,NON,5
+Services Memory (Request-based billing),NON,5
+Services CPU (Request-based billing),NON,5
+Services CPU Tier 2  (Request-based billing),NON,5
+Services Memory Tier 2 (Request-based billing),NON,5
+Services Min Instance CPU Tier 2 (Request-based billing),NON,5
+Services Min Instance Memory Tier 2 (Request-based billing),NON,5
+Jobs CPU in europe-west3,NON,3
+Jobs Memory in europe-west3,NON,3
+Cloud Run functions Memory (Request-based billing) in europe-west9,NON,5
+Cloud Run functions CPU (Request-based billing) in europe-west9,NON,5
+Cloud Run functions Memory (Request-based billing) in europe-west1,NON,5
+Cloud Run functions CPU (Request-based billing) in europe-west1,NON,5
+Cloud SQL for PostgreSQL: Regional - Low cost storage in EMEA,NON,5
+Jobs Memory in europe-west1,NON,3
+Jobs CPU in europe-west1,NON,3
+Gemini 2.5 Flash Text Input - Predictions,NON,5
+Gemini 2.5 Flash Text Output (Thinking On) - Predictions,NON,5
+Gemini 2.5 Flash Thinking Text Output - Predictions,NON,5
+Cloud Run functions (1st Gen) CPU (Request-based billing),NON,5
+Cloud Run functions (1st Gen) Memory (Request-based billing),NON,5
+Network Inter Region Data Transfer In from Stockholm to EMEA,NON,5
+Services Min Instance Memory (Request-based billing),NON,5
+Services Min Instance CPU (Request-based billing),NON,5
+Cloud SQL for PostgreSQL: Regional - Enterprise Plus Data Cache Storage in Paris,NON,5
+Cloud SQL for PostgreSQL: Zonal - Enterprise Plus Standard Storage in Paris,NON,5
+Cloud SQL for PostgreSQL: Zonal - Enterprise Plus N RAM in Paris,NON,5
+Cloud SQL for PostgreSQL: Regional - Enterprise Plus Standard Storage in Paris,NON,5
+Cloud SQL for PostgreSQL: Zonal - Enterprise Plus N vCPU in Paris,NON,5
+Cloud SQL for PostgreSQL: Regional - Enterprise Plus N vCPU in Paris,NON,5
+Cloud SQL for PostgreSQL: Regional - Enterprise Plus N RAM in Paris,NON,5
+Cloud SQL for PostgreSQL: Zonal - Enterprise Plus Data Cache Storage in Paris,NON,5
+Filestore Capacity Basic HDD (Standard) Belgium/Netherlands/Finland,NON,5
+N2D AMD Instance Ram running in EMEA,NON,5
+N2D AMD Instance Core running in EMEA,NON,5
+Cloud SQL for MySQL: Zonal - Low cost storage in Frankfurt,NON,5
+Services CPU (Instance-based billing) in europe-west1,NON,5
+Services Memory (Instance-based billing) in europe-west1,NON,5
+Services CPU (Instance-based billing) in europe-west4,NON,5
+Services Memory (Instance-based billing) in europe-west4,NON,5
+Cloud Run functions CPU (Request-based billing) in europe-west4,NON,5
+Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west4,NON,5
+Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west4,NON,5
+Cloud Run functions Memory (Request-based billing) in europe-west4,NON,5
+Cloud Firestore Entity Writes (named databases) Belgium,NON,5
+GenerateContent text output token count for Gemini 2.0 Flash,NON,5
+GenerateContent text input token count for Gemini 2.0 Flash,NON,5
+BackupDR: Management - In GCP - Long-Term Retention,NON,5
+Hyperdisk Balanced IOPS in Belgium,NON,5
+Hyperdisk Balanced Throughput in Belgium,NON,5
+N4 Instance Ram running in Belgium,NON,5
+Hyperdisk Balanced Capacity in Belgium,NON,5
+N4 Instance Core running in Belgium,NON,5
+Services CPU (Instance-based billing) in europe-west9,NON,5
+Services Memory (Instance-based billing) in europe-west9,NON,5
+Standard storage consumed by backups in Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Warsaw,NON,5
+NVIDIA L4 GPU with no zonal redundancy in europe-west1,OUI,5
+Jobs Memory in europe-west9,NON,3
+Jobs CPU in europe-west9,NON,3
+Cloud Run functions (1st Gen) Memory Tier 2 (Request-based billing),NON,5
+Cloud Run functions (1st Gen) CPU Tier 2 (Request-based billing),NON,5
+Services CPU (Instance-based billing) in europe-west3,NON,5
+Services Memory (Instance-based billing) in europe-west3,NON,5
+Cloud Run functions CPU (Request-based billing) in europe-west3,NON,5
+Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west3,NON,5
+Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west9,NON,5
+Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west9,NON,5
+Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west1,NON,5
+Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west3,NON,5
+Cloud Run functions Memory (Request-based billing) in europe-west3,NON,5
+Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west1,NON,5
+NVIDIA L4 GPU with no zonal redundancy in europe-west4,OUI,5
+Network Inter Region Data Transfer In from Sydney to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Sydney,NON,5
+NVIDIA L4 GPU with zonal redundancy in europe-west1,OUI,5
+Cloud Run functions (1st Gen) Min Instance Memory (Request-based billing),NON,5
+Cloud Run functions (1st Gen) Min Instance CPU (Request-based billing),NON,5
+Network Inter Region Data Transfer Out from Warsaw to Turin,NON,5
+Network Inter Region Data Transfer In from Turin to Warsaw,NON,5
+Claude 3.7 Sonnet Cache Hit Input Tokens,NON,5
+Claude 3.7 Sonnet Cache Write Input Tokens,NON,5
+Gemini 1.5 Pro Audio Input - Predictions,NON,5
+Gemini 2.0 Flash Audio Input - Predictions,NON,5
+Veo 24fps generation output,NON,5
+Network Inter Region Data Transfer Out from EMEA to Turin,NON,5
+Archive Storage Europe Multi-region (Early Delete),NON,5
+Archive Storage Europe Multi-region,NON,5
+Nearline Storage Europe Multi-region (Early Delete),NON,5
+Network Inter Region Data Transfer In from Turin to Paris,NON,5
+Network Inter Region Data Transfer Out from Paris to Turin,NON,5
+Networking Cloud Armor Enterprise Annual: Protected Resource,NON,5
+Networking Cloud Armor Enterprise Paygo: Enrollment,NON,5
+Networking Cloud Armor Enterprise Paygo: Data Processing Fee for Network DDoS Protection,NON,5
+Networking Cloud Armor Enterprise Paygo: Protected Resource,NON,5
+Licensing Fee for Ubuntu 18.04 LTS (Bionic Beaver) (GPU cost),OUI,5
+Licensing Fee for Ubuntu Minimal 20.04 LTS (Focal Fossa) (GPU cost),OUI,5
+Network Inter Region Data Transfer In from Las Vegas to Finland,NON,5
+Cloud Run functions Memory (Request-based billing) in europe-central2,NON,5
+Cloud Run functions CPU (Request-based billing) in europe-central2,NON,5
+Label Detection Operations,NON,5
+Text Detection Operations,NON,5
+Services Memory (Instance-based billing) in europe-central2,NON,5
+Services CPU (Instance-based billing) in europe-central2,NON,5
+Filestore Capacity Zonal and High Scale Belgium,NON,5
+Cloud SQL for MySQL: Zonal - 2 vCPU + 7.5GB RAM in EMEA,NON,5
+Cloud SQL for MySQL: Regional - 2 vCPU + 7.5GB RAM in EMEA,NON,5
+Cross Regional Internal Application Load Balancer Proxy Instance Charge for Belgium (europe-west1),NON,5
+Spot Preemptible N2 Instance Core running in Paris,NON,5
+Spot Preemptible N2 Instance Ram running in Paris,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Las Vegas,NON,5
+Network Inter Region Data Transfer In from Las Vegas to Frankfurt,NON,5
+Licensing Fee for Rocky Linux 9 Accelerated,NON,5
+Licensing Fee for Rocky Linux With Nvidia Latest,OUI,5
+API Gateway Network Inter Region Egress Intercontinental (Excl Oceania),NON,5
+Licensing Fee for Rocky Linux 8,NON,5
+BidiGenerateContent text output token count for Gemini 2.0 Flash Live,NON,5
+BidiGenerateContent audio input token count for Gemini 2.0 Flash Live,NON,5
+GenerateContent audio input token count for Gemini 2.0 Flash,NON,5
+BidiGenerateContent text input token count for Gemini 2.0 Flash Live,NON,5
+Gemini 2.5 Flash GA Thinking Text Output - Predictions,NON,5
+Gemini 2.5 Flash Ga Thinking Text Output - Predictions,NON,5
+Gemini 2.5 Flash GA Text Input - Predictions,NON,5
+Cloud Firestore Entity Deletes (named databases) Belgium,NON,5
+Cloud SQL for PostgreSQL: Zonal - vCPU in Netherlands,NON,5
+Cloud SQL for PostgreSQL: Zonal - Standard storage in Netherlands,NON,5
+Cloud SQL for PostgreSQL: Zonal - RAM in Netherlands,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Stockholm,NON,5
+Network Inter Region Data Transfer In from Stockholm to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Paris to Stockholm,NON,5
+N4 Instance Ram running in Paris,NON,5
+Licensing Fee for Ubuntu Pro 24.04 LTS (Noble Numbat) on VM (RAM cost),NON,5
+Hyperdisk Balanced Throughput in Paris,NON,5
+Hyperdisk Balanced Capacity in Paris,NON,5
+Licensing Fee for Ubuntu Pro 24.04 LTS (Noble Numbat) on VM with 4 to 5 VCPU (CPU cost),NON,5
+Hyperdisk Balanced IOPS in Paris,NON,5
+N4 Instance Core running in Paris,NON,5
+Cloud Composer: Network Data Transfer Out Internet Premium within Europe,NON,5
+Compute optimized Core running in Frankfurt,NON,5
+Compute optimized Ram running in Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Montreal,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Salt Lake City,NON,5
+Network Inter Region Data Transfer In from Montreal to Netherlands,NON,5
+Network Inter Region Data Transfer In from Salt Lake City to Netherlands,NON,5
+Nearline Storage Belgium (Early Delete),NON,5
+Nearline Storage Belgium,NON,5
+VM state: suspended RAM in Frankfurt,NON,5
+Network Inter Region Data Transfer Out from EMEA to Stockholm,NON,5
+GenerateContent output token count for Gemini 1.5 Pro when input is longer than 128k tokens,NON,5
+GenerateContent input token count for Gemini 1.5 Pro when input is longer than 128k tokens,NON,5
+Network Inter Region Data Transfer In from Stockholm to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Stockholm,NON,5
+Network Inter Region Data Transfer In from Delhi to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Paris to Berlin,NON,5
+Autopilot Accelerator Memory Premium (europe-west1),NON,5
+Autopilot PD Balanced Premium (europe-west1),NON,5
+Autopilot T4 Premium (europe-west1),NON,5
+Autopilot Local SSD Premium (europe-west1),NON,5
+Autopilot Accelerator CPU Premium (europe-west1),NON,5
+GCP Storage Data Transfer between Europe and Asia,NON,5
+BackupDR: Storage - In GCP - Long-Term - Standard - in europe-west9,NON,5
+Gemini 2.5 Pro Text Output - Predictions,NON,5
+Gemini 2.5 Pro Text Input - Predictions,NON,5
+Gemini 2.5 Pro Thinking Text Output - Predictions,NON,5
+C3 Instance Ram running in Paris,NON,5
+C3 Instance Core running in Paris,NON,5
+Download China,NON,5
+Cross Regional Internal Application Load Balancer Proxy Instance Charge for Paris (europe-west9),NON,5
+Licensing Fee for Virtual Disk Import,NON,5
+Cloud SQL for PostgreSQL: Zonal - Standard storage in Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Paris,NON,5
+Cloud SQL for MySQL: Zonal - Low cost storage in Paris,NON,5
+Cloud SQL for MySQL: Zonal - Standard storage in Warsaw,NON,5
+Cloud SQL for MySQL: Zonal - RAM in Warsaw,NON,5
+Cloud SQL for MySQL: Zonal - vCPU in Warsaw,NON,5
+Generate content output token count Gemini 2.5 Pro short output text,NON,5
+Generate content input token count Gemini 2.5 Pro short input text,NON,5
+Generate content input token count Gemini 2.5 Pro input audio,NON,5
+BigQuery Storage API Network Internet Data Transfer Out Europe to Europe,NON,5
+AlloyDB Instance RAM Usage in Paris,NON,5
+AlloyDB Instance vCPU Cores in Paris,NON,5
+AlloyDB Cluster Database Storage in Paris,NON,5
+AlloyDB Idle External IP address in Paris,NON,5
+Cloud Firestore Small Ops (named databases) Belgium,NON,5
+Network Inter Zone Data Transfer Out in Netherlands,NON,5
+Generate content input token count gemini 2.5 flash long input text,NON,5
+Generate content cached input token count gemini 2.5 flash input short text,NON,5
+Generate content output token count gemini 2.5 flash short input text,NON,5
+Generate content input token count gemini 2.5 flash short input text,NON,5
+GCP Storage Data Transfer between Europe and Indonesia,NON,5
+N2D AMD Custom Extended Instance Ram running in Paris,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Milan,NON,5
+Network Inter Region Data Transfer In from Milan to Frankfurt,NON,5
+Multi-regional Standard Snapshot Early Deletion in the European Union,NON,5
+Embedding for Text - Batch Predictions,NON,5
+ Gemini 2.5 Flash GA Input Text Caching,NON,5
+Gemini 2.5 Flash GA Text Output (Thinking On) - Predictions,NON,5
+Regional Internal Application Load Balancer Outbound Data Processing for Frankfurt (europe-west3),NON,5
+Regional Internal Application Load Balancer Proxy Instance Charge for Frankfurt (europe-west3),NON,5
+Regional Internal Application Load Balancer Inbound Data Processing for Frankfurt (europe-west3),NON,5
+Licensing Fee for Google Cloud Dataproc (GPU cost),OUI,5
+Security Command Center Premium for Cloud Storage - Class B Operations,NON,5
+Security Command Center Premium for Compute Engine - Core Running ,NON,5
+Security Command Center Premium for Cloud Storage - Class A Operations,NON,5
+Tpu-v3 Accelerator Europe,OUI,5
+Tpu-v2 Accelerator Europe,OUI,5
+SSD backed PD Capacity in Netherlands,NON,5
+Vertex AI: Training/Pipelines on Nvidia Tesla T4 GPU running in Netherlands,OUI,5
+Vertex AI: Training/Pipelines on A2 Instance Ram running in Netherlands,NON,3
+Vertex AI: Training/Pipelines on A2 Instance Core running in Netherlands,NON,3
+Vertex AI: Training/Pipelines on Nvidia Tesla A100 GPU running in Netherlands,OUI,5
+Vertex AI: Training/Pipelines on N1 Predefined Instance Core running in Netherlands,NON,4
+Vertex AI: Training/Pipelines on N1 Predefined Instance Ram running in Netherlands,NON,4
+Licensing Fee for Ubuntu Pro 20.04 LTS (Focal Fossa) on VM (RAM cost),NON,5
+Licensing Fee for Ubuntu Pro 20.04 LTS (Focal Fossa) on VM with up to 1 VCPU (CPU cost),NON,5
+E2 Custom Instance Core running in Netherlands,NON,5
+E2 Custom Instance Ram running in Netherlands,NON,5
+Network Inter Region Data Transfer In from Milan to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Milan,NON,5
+G2 Instance Core running in Belgium,NON,5
+Nvidia L4 GPU running in Belgium,OUI,5
+G2 Instance Ram running in Belgium,NON,5
+Autopilot L4 Premium (europe-west1),NON,5
+Claude 3.5 Haiku Cache Write Input Tokens,NON,5
+Claude Sonnet 4 Output Tokens,NON,5
+Claude Sonnet 4 Cache Write Input Tokens,NON,5
+Claude Sonnet 4 Input Tokens,NON,5
+Claude Sonnet 4 Cache Hit Input Tokens,NON,5
+Gemini 2.5 Flash GA Text Input (Long) - Predictions,NON,5
+Gemini 2.5 Pro Thinking Text Output (Long) - Predictions,NON,5
+Imagen 4 Generation (output),NON,5
+Gemini 2.5 Flash GA Thinking Text Output (Long) - Predictions,NON,5
+LLM Grounding for Gemini 2.5 Pro with Google Search tool - Predictions,NON,5
+Gemini 2.5 Flash GA Image Input - Predictions,NON,5
+ Gemini 2.5 Pro Input Text Caching (Long),NON,5
+Gemini 2.5 Pro Text Output (Long) - Predictions,NON,5
+Gemini 2.5 Pro Text Input (Long) - Predictions,NON,5
+Gemini 2.5 Flash GA Text Output (Thinking On and Long) - Predictions,NON,5
+Gemini 2.5 Flash Ga Text Output (Thinking On and Long) - Predictions,NON,5
+ Gemini 2.5 Pro Input Text Caching,NON,5
+Veo 3 Audio Video Generation,NON,5
+Standard storage consumed by backups in Paris,NON,5
+Backup for GKE management in Paris,NON,5
+Generate content input token count Gemini 2.5 Pro Experimental long input text,NON,5
+Generate content output token count Gemini 2.5 Pro Experimental short input text,NON,5
+Generate content cached input token count gemini 2.5 pro preview long input,NON,5
+Generate content cached input token count gemini 2.5 pro preview short input,NON,5
+Generate content input token count Gemini 2.5 Pro Experimental short input text,NON,5
+Generate content output token count Gemini 2.5 Pro Experimental long input text,NON,5
+Autopilot Spot Pod mCPU Requests (europe-west1),NON,5
+Autopilot Spot Pod Memory Requests (europe-west1),NON,5
+GCP Storage Data Transfer between Europe and Africa,NON,5
+GCP Storage Data Transfer between Europe and Latin America,NON,5
+Networking Cloud Armor Enterprise Paygo: Data Processing Fee for Load Balancer,NON,5
+Networking Cloud Armor Enterprise Paygo: Data Processing Fee for CDN,NON,5
+Network Inter Region Data Transfer Out from Finland to Mumbai,NON,5
+Vertex AI: Training/Pipelines on N1 Predefined Instance Core running in EMEA,NON,4
+Vertex AI: Training/Pipelines on N1 Predefined Instance Ram running in EMEA,NON,4
+Cloud Workstations control plane fee (europe-west1),NON,5
+Tenant Tier 1 Monthly Active Users,NON,5
+Network Inter Region Data Transfer In from Columbus to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Columbus,NON,5
+Cross Regional Internal Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),NON,5
+Cross Regional Internal Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),NON,5
+Cross Regional Internal Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),NON,5
+Backup for GKE: Network Data Transfer GCP Inter Region within Europe,NON,5
+API Gateway Network Egress via Carrier Peering Network - Europe Based,NON,5
+Security Command Center Premium for Artifact Registry Scanning - Images Scanned,NON,5
+Cloud SQL for SQL Server: Regional - vCPU in EMEA,NON,5
+Cloud SQL for SQL Server: Regional - Standard storage in EMEA,NON,5
+Cloud SQL for SQL Server: Regional - RAM in EMEA,NON,5
+Licensing Fee for SQL Server 2019 Standard for Cloud SQL on VM with up to 4 VCPU,NON,5
+BidiGenerateContent audio input token count for Gemini 2.5 Flash 001,NON,5
+BidiGenerateContent text output token count for Gemini 2.5 Flash 001,NON,5
+BidiGenerateContent text input token count for Gemini 2.5 Flash 001,NON,5
+Autopilot Pod CPU Requests (europe-west1),NON,5
+Autopilot Pod CPU Requests (europe-west9),NON,5
+Tpu-v2 Preemptible Accelerator Europe,OUI,5
+Network Standard Data Transfer Out to Internet from Netherlands,NON,5
+Network Standard Internet Data Transfer In to Netherlands,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Paris,NON,5
+Network Inter Region Data Transfer In from Dammam to Warsaw,NON,5
+Regional SSD backed PD Capacity,NON,5
+Claude Sonnet 4 — Output Tokens — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4 — Input Cache Write Tokens — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4 — Input Tokens — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4 — Input Cache Read Tokens — Context Window Size from 0 to 199999 Tokens,NON,5
+Gemini 2.5 Flash GA Image Input (Long) - Predictions,NON,5
+Gemini 2.5 Flash Lite Text Output - Predictions,NON,5
+ Gemini 2.5 Flash Input Audio Caching ,NON,5
+Gemini 2.5 Flash GA Audio Input - Predictions,NON,5
+ Gemini 2.5 Pro Input Image Caching,NON,5
+ Gemini 2.5 Flash Lite Input Text Caching,NON,5
+Gemini 2.5 Flash Lite Thinking Text Output - Predictions,NON,5
+Gemini 2.5 Pro Image Input - Predictions,NON,5
+ Gemini 2.5 Flash GA Input Image Caching,NON,5
+Gemini 2.5 Flash Lite Text Input - Predictions,NON,5
+Autopilot Spot Pod CPU Requests (europe-west1),NON,5
+GCP Storage Data Transfer between Europe and Oceania,NON,5
+Generate_content image output token count for Gemini 2.5 Flash Native Image Generation,NON,5
+Licensing Fee for Oracle Linux 8,NON,5
+Vertex AI: Training/Pipelines on N1 Predefined Instance Core running in Finland,NON,4
+Vertex AI: Training/Pipelines on N1 Predefined Instance Ram running in Finland,NON,4
+Cloud Run Network Internet Data Transfer Out Intercontinental from/to Oceania,NON,5
+Regional Autoclass Standard Class B Operations,NON,5
+GKE Multi-cluster Ingress backend Pod-hours,NON,5
+Default Backup SKU for VM (GCE and VMware) and File system data,NON,5
+Spot Preemptible N2D AMD Instance Core running in EMEA,NON,5
+Spot Preemptible N2D AMD Instance Ram running in EMEA,NON,5
+Read-Write Replica for Enterprise Edition in Iowa (us-central1),NON,5
+Backup storage for Regional Configuration (United States),NON,5
+SSD Storage for Replica in  Iowa (us-central1),NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Paris,NON,5
+Network Inter Region Data Transfer In from Paris to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Madrid,NON,5
+Licensing Fee for Ubuntu 24.10 (Oracular Oriole),NON,5
+Licensing Fee for Ubuntu Minimal 25.04 (Plucky Puffin),NON,5
+Custom Instance Ram running in Netherlands,NON,5
+Custom Instance Core running in Netherlands,NON,5
+Generate content cached input token count gemini 2.5 pro short input,NON,5
+Cloud Load Balancer Forwarding Rule Additional for Warsaw (europe-central2),NON,5
+Dynamic Maps,NON,5
+Tensorboard storage,NON,5
+Vertex AI: Training/Pipelines on Nvidia Tesla P100 GPU running in EMEA,OUI,5
+Training - NVIDIA T4 in Belgium,OUI,5
+Large Text Embedding Model - Predictions,NON,5
+Claude 3.5 Haiku Cache Hit Input Tokens,NON,5
+Claude Sonnet 4.5 — Input Cache Write Tokens — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4.5 — Output Tokens — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4.5 — Input Cache Read Tokens — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4.5 — Input Tokens — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+ Gemini 2.5 Pro Input Image Caching (Long),NON,5
+Gemini 2.5 Flash Image Output - Predictions,NON,5
+Gemini 2.5 Pro Image Input (Long) - Predictions,NON,5
+Gemini 2.5 Pro Audio Input - Predictions,NON,5
+Gemini 2.5 Flash Lite Image Input - Predictions,NON,5
+Gemini 2.5 Flash Lite Audio Input - Predictions,NON,5
+ Gemini 2.5 Flash GA Input Image Caching (Long),NON,5
+ Gemini 2.5 Flash GA Input Text Caching (Long),NON,5
+Cloud Workstations instance VM (vCPU) management fee (europe-west9),NON,5
+Generate content input token count gemini 2.5 flash lite short input text,NON,5
+Generate content output token count gemini 2.5 flash long output text non-thinking,NON,5
+Generate content output token count gemini 2.5 flash short output text non-thinking,NON,5
+Generate content input token count gemini 2.5 flash lite long input text,NON,5
+E2 Instance Ram running in Stockholm,NON,5
+Balanced PD Capacity in Stockholm,NON,5
+E2 Instance Core running in Stockholm,NON,5
+Workbench Instances Storage for GCE usage - SSD Persistent Disk in europe-west1,NON,5
+Vertex AI: Online/Batch Prediction Management fee on N1 Instance Core in EMEA,NON,4
+Vertex AI: Online/Batch Prediction Nvidia Tesla T4 GPU running in EMEA for AI Platform,OUI,5
+Cloud SQL for PostgreSQL: Zonal - Small instance in Warsaw,NON,5
+Redis Capacity Standard M2 Paris,NON,5
+GKE Multicloud (Attached Clusters),NON,5
+Network Inter Region Data Transfer Out from EMEA to Berlin,NON,5
+BackupDR: Storage - In GCP - Long-Term - Standard - in europe-central2,NON,5
+E2 Instance Core running in Finland,NON,5
+E2 Instance Ram running in Finland,NON,5
+Spot Preemptible N4 Instance Core running in Belgium,NON,5
+Spot Preemptible N4 Instance Ram running in Belgium,NON,5
+Regional Archive Snapshot Retrieval in Paris,NON,5
+Regional Archive Snapshot Data Storage in Paris,NON,5
+Spot Preemptible E2 Instance Core running in Stockholm,NON,5
+Storage PD Capacity in Stockholm,NON,5
+Regional Standard Snapshot Early Deletion in Stockholm,NON,5
+Storage PD Snapshot in Stockholm,NON,5
+Spot Preemptible E2 Instance Ram running in Stockholm,NON,5
+Network Internet Data Transfer In from China to EMEA,NON,5
+Nvidia Tesla T4 GPU running in Frankfurt,OUI,5
+Network Internet Data Transfer Out from EMEA to China,NON,5
+Network Internet Data Transfer In from China to Frankfurt,NON,5
+Network Internet Data Transfer Out from Frankfurt to China,NON,5
+Cloud Load Balancer Forwarding Rule Additional for Frankfurt (europe-west3),NON,5
+Network Inter Region Data Transfer In from Paris to Netherlands,NON,5
+Number of queries with search tool.,NON,5
+Network Internet Data Transfer Out from Paris to China,NON,5
+Network Internet Data Transfer In from China to Paris,NON,5
+Network Data Transfer to Google Services from Stockholm to Stockholm,NON,5
+Network Data Transfer In from Google Services Ingress from Stockholm to Stockholm,NON,5
+Network Internet Data Transfer In from China to Netherlands,NON,5
+Network Internet Data Transfer Out from Netherlands to China,NON,5
+Network Inter Region Data Transfer In from Berlin to Warsaw,NON,5
+Network Internet Data Transfer Out from Warsaw to China,NON,5
+Network Internet Data Transfer In from China to Warsaw,NON,5
+Generate_content text cached input token count for gemini 2.5 Flash Lite,NON,5
+Standard Storage Netherlands Dual-region,NON,5
+Cross Regional Internal Application Load Balancer Inbound Data Processing for Paris (europe-west9),NON,5
+Cross Regional Internal Application Load Balancer Outbound Data Processing for Paris (europe-west9),NON,5
+Codestral 2 Output Tokens,NON,5
+Codestral 2 Input Tokens,NON,5
+Mistral Medium 3 Input Tokens,NON,5
+Mistral Medium 3 Output Tokens,NON,5
+ Gemini 2.5 Flash Lite Input Image Caching,NON,5
+Cloud Run functions Min-Instance CPU (Request-based billing) in europe-central2,NON,5
+Cloud Run functions Min-Instance Memory (Request-based billing) in europe-central2,NON,5
+Regional Internal Application Load Balancer Outbound Data Processing for Warsaw (europe-central2),NON,5
+Regional Internal Application Load Balancer Inbound Data Processing for Warsaw (europe-central2),NON,5
+Regional Internal Application Load Balancer Proxy Instance Charge for Warsaw (europe-central2),NON,5
+reCAPTCHA Create Assessment Requests,NON,5
+CreateAssessment Requests,NON,5
+Cloud SQL for MySQL: Regional - 4 vCPU + 15GB RAM in EMEA,NON,5
+Cloud SQL for MySQL: Regional - 32 vCPU + 208GB RAM in EMEA,NON,5
+Cloud SQL for MySQL: Zonal - 4 vCPU + 15GB RAM in EMEA,NON,5
+Cloud SQL for MySQL: Zonal - 32 vCPU + 208GB RAM in EMEA,NON,5
+Directions,NON,5
+Directions Advanced,NON,5
+Distance Matrix,NON,5
+Autocomplete - Per Request,NON,5
+Basic Data,NON,5
+Autocomplete without Places Details - Per Session,NON,5
+Atmosphere Data,NON,5
+Autocomplete (included with Places Details) - Per Session,NON,5
+Contact Data,NON,5
+Places Details,NON,5
+Redis Capacity Standard M3 Paris,NON,5
+Cross Regional Internal Proxy Network Load Balancer Forwarding Rule Additional for Belgium (europe-west1),NON,5
+Geolocation,NON,5
+Regional Storage PD Capacity in Paris,NON,5
+Compute Flexible Committed Use Discounts - 1 Year,NON,5
+Compute Flexible Committed Use Discounts - 3 Year,NON,5
+Cloud Build: Network Data Transfer Out Internet Premium within Europe,NON,5
+Cloud SQL Committed Use Discounts - europe-west1 - 3 Year,NON,5
+Network Inter-Region Data Transfer Out to the Same Continent,NON,5
+Spot Preemptible Micro Instance with burstable CPU running in EMEA,NON,5
+Virtual Clone usage,NON,5
+Cloud SQL Committed Use Discounts - europe-west9 - 3 Year,NON,5
+Gemini 3.0 Pro Text Output - Predictions,NON,5
+Gemini 3.0 Pro Text Input Caching,NON,5
+Gemini 3.0 Pro Text Input - Predictions,NON,5
+Claude 3.5 Haiku Cache Write Input Tokens (TTL 300 seconds),NON,5
+Claude Haiku 4 5 — Output Tokens — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Haiku 4 5 — Input Tokens — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4 — Input Cache Write Tokens (TTL 300 seconds) — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4.5 — Input Cache Write Tokens (TTL 300 seconds) — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+ Gemini 2.5 Flash GA Input Text Caching Storage,NON,5
+ Gemini 2.5 Pro Input Text Caching Storage,NON,5
+ Gemini 2.5 Pro Input Image Caching Storage,NON,5
+ Gemini 2.0 Flash Input Text Caching Storage,NON,5
+Cluster hours with Advanced Vulnerability Insights for GKE enabled,NON,5
+Vertex AI Search: Search API Request Count - LLM Add-on,NON,3
+Vertex AI Search: Search API Request Count - Enterprise,NON,3
+Cloud Build: Network Data Transfer Out Internet Premium within North America,NON,5
+GCP Storage Data Transfer between Europe and Middle East,NON,5
+Networking Cloud Armor Enterprise Annual: Data Processing Fee for Network DDoS Protection,NON,5
+ Gemini 2.5 Flash GA Text Output - Predictions,NON,5
+Count of samples for Lyria2 music generation model,NON,5
+Licensing Fee for Debian 13 Trixie,NON,5
+Networking Traffic Director Endpoint,NON,5
+Network Vpn Internet Data Transfer Out from EMEA to APAC,NON,5
+Network Inter Region Data Transfer In from Melbourne to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Melbourne,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Dammam,NON,5
+Network Inter Region Data Transfer In from Berlin to Frankfurt,NON,5
+Network Inter Region Data Transfer Out from Frankfurt to Berlin,NON,5
+Network Inter Region Data Transfer In from Dammam to Frankfurt,NON,5
+Places API Text Search Pro,NON,5
+Places API Place Details Essentials (IDs Only),NON,5
+Places API Text Search Enterprise,NON,5
+Static Street View,NON,5
+Licensing Fee for Windows Server 2019 Datacenter Edition (GPU cost),OUI,5
+Licensing Fee for Red Hat Enterprise Linux 8 on VM with 9 to 127 VCPU,NON,5
+Licensing Fee for Windows Server 2019 Datacenter Edition (CPU cost),NON,5
+Licensing Fee for Windows Server 2019 Datacenter Edition (RAM cost),NON,5
+Replication Networking Traffic for Google Cloud Cross Region/Inter Region within Europe,NON,5
+Data Compute Unit (milli) Hours - Dataproc Serverless Batch - europe-west9,NON,5
+Dataproc Serverless Shuffle Storage GB-Months - europe-west9,NON,5
+Network Inter Region Data Transfer Out from Netherlands to Las Vegas,NON,5
+Network Inter Region Data Transfer In from Las Vegas to Netherlands,NON,5
+Generate content cached input token count gemini 2.5 flash input image,NON,5
+Generate content input token count gemini 2.5 flash input image,NON,5
+Network Inter Region Data Transfer In from Mexico to Warsaw,NON,5
+Network Inter Region Data Transfer Out from Warsaw to Dammam,NON,5
+Claude Haiku 4 5 — Input Cache Write Tokens (TTL 300 seconds) — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Haiku 4 5 — Input Cache Write Tokens — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Haiku 4 5 — Input Cache Write Tokens (TTL 300 seconds) — europe-west1 — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Haiku 4 5 — Input Cache Write Tokens (TTL 300 seconds) — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Haiku 4 5 — Output Tokens — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Haiku 4 5 — Input Cache Read Tokens — europe-west1 — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Haiku 4 5 — Input Cache Read Tokens — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Haiku 4 5 — Output Tokens — europe-west1 — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Haiku 4 5 — Input Cache Read Tokens — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Haiku 4 5 — Input Tokens — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Haiku 4 5 — Input Tokens — europe-west1 — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Opus 4 5 — Input Cache Read Tokens — europe-west1,NON,5
+Claude Opus 4 5 — Input Cache Write Tokens (TTL 300 seconds) — europe-west1,NON,5
+Claude Opus 4 5 — Output Tokens — europe-west1,NON,5
+Claude Opus 4 5 — Input Tokens — europe-west1,NON,5
+Claude Opus 4 5 — Input Cache Write Tokens (TTL 3600 seconds) — europe-west1,NON,5
+Claude Sonnet 4 — Input Cache Write Tokens (TTL 3600 seconds) — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4 — Output Tokens — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4 — Input Tokens — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Sonnet 4 — Input Cache Write Tokens (TTL 300 seconds) — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4 — Input Cache Write Tokens (TTL 300 seconds) — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Sonnet 4 — Input Tokens — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4 — Input Cache Read Tokens — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Sonnet 4 — Input Cache Read Tokens — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4 — Output Tokens — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Sonnet 4 — Web Search Requests,NON,5
+Claude Sonnet 4.5 — Input Cache Read Tokens — europe-west1 — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Sonnet 4.5 — Input Tokens — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4.5 — Web Search Requests,NON,5
+Claude Sonnet 4.5 — Input Cache Write Tokens (TTL 300 seconds) — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4.5 — Input Cache Write Tokens (TTL 3600 seconds) — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4.5 — Input Cache Read Tokens — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4.5 — Input Cache Write Tokens (TTL 3600 seconds) — europe-west1 — Context Window Size from 0 to 199999 Tokens,NON,5
+Claude Sonnet 4.5 — Output Tokens — europe-west1 — Context Window Size from 0 to 200000 Tokens,NON,5
+Claude Sonnet 4.5 — Input Tokens — europe-west1 — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Sonnet 4.5 — Output Tokens — europe-west1 — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Claude Sonnet 4.5 — Input Cache Write Tokens (TTL 300 seconds) — europe-west1 — Context Window Size from 200000 to 1000000 Tokens,NON,5
+Cloud TTS API text input token count for Gemini 2.5 Pro,NON,5
+Cloud TTS API audio output token count for Gemini 2.5 Pro,NON,5
+Number of queries with enterprise web grounding.,NON,5
+ Gemini 2.0 Flash Input Text Caching,NON,5
+Generate_content text cached input token count for gemini 3 pro short,NON,5
+Generate_content text output token count for gemini 3 pro short,NON,5
+EmbedContent input token count for gemini-embedding-001,NON,5
+Generate_content text input token count for gemini 3 pro short,NON,5
+Micro Instance with burstable CPU running in Finland,NON,5
+Gemini 3.0 Pro Image Input - Predictions,NON,5
+C4A Arm Instance Ram running in Belgium,NON,5
+C4A Arm Instance Core running in Belgium,NON,5
+LB connections using large TLS keys,NON,5
+SearchUris Requests (Lookup API),NON,5
+N2D AMD Custom Instance Ram running in EMEA,NON,5
+N2D AMD Custom Instance Core running in EMEA,NON,5
+BackupDR: Management - In GCP - Cloud SQL -  in europe-west9,NON,5

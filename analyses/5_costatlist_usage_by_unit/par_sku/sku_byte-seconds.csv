@@ -1,0 +1,358 @@
+,sku_description,sku_Unit,sku_Costatlist_by_sku,sku_Usage_by_sku
+196,N2 Instance Ram running in EMEA,byte-seconds,255622.47006172247,1.1237581551573067e+20
+245,SSD backed PD Capacity,byte-seconds,151777.1899046274,1.2921115588580522e+21
+139,E2 Instance Ram running in EMEA,byte-seconds,99796.77401687071,5.203382673017797e+19
+24,Balanced PD Capacity,byte-seconds,76035.66401909759,1.0421942109734225e+21
+248,SSD backed PD Capacity in Paris,byte-seconds,53147.1831476577,3.529559679479534e+20
+296,Storage PD Capacity,byte-seconds,52112.37359014395,2.0173275428087836e+21
+143,E2 Instance Ram running in Paris,byte-seconds,50161.89448780989,2.986752752067172e+19
+131,Custom Instance Ram running in EMEA,byte-seconds,46576.34253568024,1.5155348774328041e+19
+29,Balanced PD Capacity in Paris,byte-seconds,37975.156455198405,3.873007721043346e+20
+126,Compute optimized Ram running in EMEA,byte-seconds,36805.16672376049,1.127838069818375e+19
+189,N1 Predefined Instance Ram running in EMEA,byte-seconds,29106.548322163813,1.5499680364321511e+19
+201,N2 Instance Ram running in Paris,byte-seconds,26894.929145102156,1.1302452458368293e+19
+274,Standard Storage Belgium,byte-seconds,22970.391789951358,2.9410433087431157e+21
+13,Autopilot Pod Memory Requests (europe-west1),byte-seconds,22440.150859770783,1.752573485452751e+18
+26,Balanced PD Capacity in Frankfurt,byte-seconds,21720.745051829737,2.0410999852764633e+20
+14,Autopilot Pod Memory Requests (europe-west9),byte-seconds,21592.137817131592,5.666062748698785e+17
+74,Cloud SQL for MySQL: Regional - RAM in EMEA,byte-seconds,18926.616846616038,3.456992161701716e+17
+28,Balanced PD Capacity in Netherlands,byte-seconds,14723.097795546213,1.5634521983698305e+20
+82,Cloud SQL for MySQL: Zonal - RAM in EMEA,byte-seconds,14584.229859264724,4.555073181498292e+17
+110,Cloud SQL for PostgreSQL: Zonal - RAM in Paris,byte-seconds,13951.28593030257,3.167398265857514e+17
+207,N2D AMD Instance Ram running in Paris,byte-seconds,13445.633727552247,8.40131470852427e+18
+303,Storage PD Capacity in Paris,byte-seconds,13295.376544092222,3.523688703811938e+20
+205,N2D AMD Custom Instance Ram running in Paris,byte-seconds,11078.974584904136,5.434295786425746e+18
+59,Cloud Run functions (1st Gen) Min Instance Memory (Request-based billing),byte-seconds,10368.4996949646,4.312978364181031e+18
+315,T2D AMD Instance Ram running in Paris,byte-seconds,10276.449931234507,3.5329226677720315e+18
+351,Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west1,byte-seconds,10004.545405734687,7.880159427607195e+19
+307,Storage PD Snapshot in European Union,byte-seconds,9299.744394974849,3.323168728147088e+20
+250,Services Memory (Instance-based billing) in europe-west1,byte-seconds,8175.272200510706,4.4940734099570335e+18
+225,Redis Capacity Standard M1 Belgium,byte-seconds,7614.275147405577,1.3316199474258219e+17
+85,Cloud SQL for MySQL: Zonal - Standard storage in EMEA,byte-seconds,7308.906686162147,5.223873459847195e+17
+147,Filestore Capacity Basic HDD (Standard) Belgium/Netherlands/Finland,byte-seconds,6876.4071101614,3.667359765296927e+19
+97,Cloud SQL for PostgreSQL: Regional - RAM in Paris,byte-seconds,6695.345823343464,8.7969878138481e+16
+191,N1 Predefined Instance Ram running in Frankfurt,byte-seconds,6525.4486163273805,2.2010000756322977e+18
+253,Services Memory (Instance-based billing) in europe-west9,byte-seconds,5872.339854434829,3.238431719869314e+18
+322,Vertex AI: Online/Batch Prediction N1 Predefined Instance Ram running in EMEA for AI Platform,byte-seconds,5745.933096437779,3.717586607055057e+18
+280,Standard Storage Netherlands,byte-seconds,5732.764083038819,7.042401395632477e+20
+218,RAM Time Paris,byte-seconds,5390.233611871827,5.153210884165603e+18
+66,Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west3,byte-seconds,5297.913982184206,1.4894696791749957e+18
+49,Cloud Run Functions (1st Gen) Idle Min-Instance Memory Allocation Time,byte-seconds,5254.265014419068,2.3082172202434575e+18
+169,Long Term Logical Storage,byte-seconds,5214.755115830298,3.570626806994319e+20
+222,Redis Capacity Basic M1 Paris,byte-seconds,5091.097679567926,1.275333943373316e+17
+34,C3 Instance Ram running in Paris,byte-seconds,4629.354442744139,2.1756404452737283e+18
+258,Spot Preemptible Compute optimized Ram running in EMEA,byte-seconds,4617.225800169903,5.764168105570107e+18
+150,Filestore Capacity Zonal and High Scale Belgium,byte-seconds,4483.414384234783,1.5633266853128186e+19
+76,Cloud SQL for MySQL: Regional - Standard storage in EMEA,byte-seconds,4217.240718601163,8.832232014551203e+16
+37,Cloud Composer Compute Memory (europe-west1),byte-seconds,4126.448939979205,3.841110658697106e+17
+140,E2 Instance Ram running in Frankfurt,byte-seconds,4101.591334431089,2.8730280640166574e+18
+286,Standard storage consumed by backups in Paris,byte-seconds,4016.154660174622,2.663380496108668e+20
+224,Redis Capacity Basic M3 Belgium,byte-seconds,3949.30192641187,2.4172849950226973e+17
+130,Custom Extended Instance Ram running in EMEA,byte-seconds,3930.4824477837246,5.20227854846213e+17
+275,Standard Storage Europe Multi-region,byte-seconds,3764.891040926855,1.7377137752625925e+20
+68,Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west9,byte-seconds,3517.969023118609,1.3254551565920228e+18
+246,SSD backed PD Capacity in Frankfurt,byte-seconds,3502.8727151785074,2.1423419297423065e+19
+136,E2 Custom Instance Ram running in EMEA,byte-seconds,3495.1024820858997,1.7841738733723512e+18
+256,Services Min Instance Memory (Request-based billing),byte-seconds,3418.4889878232975,1.438653128606263e+18
+83,Cloud SQL for MySQL: Zonal - RAM in Paris,byte-seconds,3411.1185364427706,4.875266500347122e+16
+1,Active Logical Storage,byte-seconds,3339.711069370491,3.5222721808855355e+20
+95,Cloud SQL for PostgreSQL: Regional - RAM in EMEA,byte-seconds,3152.893423357899,6.1303192438841784e+16
+148,Filestore Capacity Basic HDD (Standard) Frankfurt,byte-seconds,3140.032125760733,1.5247870259017998e+19
+149,Filestore Capacity Basic HDD (Standard) Paris,byte-seconds,2853.906938380192,1.7369942574073305e+19
+257,Services Min Instance Memory Tier 2 (Request-based billing),byte-seconds,2851.4105938026055,8.289937457261897e+17
+65,Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west1,byte-seconds,2824.739818527004,1.0669088041466131e+18
+227,Redis Capacity Standard M2 Paris,byte-seconds,2661.2098213236995,5.475455229695829e+16
+292,Storage Machine Image in European Union,byte-seconds,2591.9412076227973,1.2430062448567194e+20
+228,Redis Capacity Standard M3 Paris,byte-seconds,2506.939226317352,5.501841365749053e+16
+115,Cloud SQL for PostgreSQL: Zonal - Standard storage in Paris,byte-seconds,2499.2481458632824,4.6068465717883136e+17
+31,Balanced PD Capacity in Warsaw,byte-seconds,2388.314856341071,1.7120627923135334e+19
+138,E2 Custom Instance Ram running in Paris,byte-seconds,2352.9673613806326,1.2256252524299277e+18
+182,Memory Allocation Time (Always-on CPU) in europe-west9,byte-seconds,2315.908152556356,1.1435533807615657e+18
+166,Local Disk Time PD Standard Belgium,byte-seconds,2220.5818762543076,1.5172866213884913e+20
+145,E2 Instance Ram running in Warsaw,byte-seconds,1998.4596356188433,1.0409047669045053e+18
+202,N2 Instance Ram running in Warsaw,byte-seconds,1989.7859169738167,6.379454531735661e+17
+197,N2 Instance Ram running in Frankfurt,byte-seconds,1987.3947013303507,5.3193794705124717e+17
+281,Standard Storage Paris,byte-seconds,1846.9426991890366,1.3721042637404257e+20
+206,N2D AMD Instance Ram running in EMEA,byte-seconds,1840.1010205287807,1.258007203279766e+18
+226,Redis Capacity Standard M1 Paris,byte-seconds,1798.4322072032423,3.5284830156682748e+16
+190,N1 Predefined Instance Ram running in Finland,byte-seconds,1750.1775456493842,9.783047255489974e+17
+174,Managed Notebooks Disk for GCE usage - Standard Persistent Disk in europe-west1,byte-seconds,1720.4529523115555,4.854849095742038e+19
+54,Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west9,byte-seconds,1703.6409931144058,6.957292374534065e+17
+348,Workbench Instances RAM for GCE usage - N1 Instance RAM in europe-west1,byte-seconds,1692.5132129891488,5.324032890213765e+17
+160,Idle Min-Instance Memory Allocation Time,byte-seconds,1620.6246188332261,6.702589787578089e+17
+270,Spot Preemptible N2 Instance Ram running in EMEA,byte-seconds,1532.6653495149662,7.54302851788181e+18
+107,Cloud SQL for PostgreSQL: Zonal - RAM in EMEA,byte-seconds,1387.2653239169415,5.994664231566522e+16
+355,Workbench Instances Storage for GCE usage - Standard Persistent Disk in europe-west1,byte-seconds,1373.139089185841,3.0173071098810552e+19
+220,Redis Capacity Basic M1 Belgium,byte-seconds,1332.9654317667882,3.3751280612247484e+16
+345,Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west1,byte-seconds,1315.4523398232964,5.805490512772028e+17
+100,Cloud SQL for PostgreSQL: Regional - Standard storage in Paris,byte-seconds,1310.074510714395,1.7432210489264296e+16
+161,Idle Min-Instance Memory Allocation Time (tier 2),byte-seconds,1267.664835873121,3.759013565258541e+17
+52,Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west3,byte-seconds,1262.4246152081448,3.998786055302542e+17
+306,Storage PD Snapshot,byte-seconds,1237.0747307197646,6.161536298492152e+19
+33,C3 Instance Ram running in Belgium,byte-seconds,1158.263505211428,4.717642314808788e+17
+90,Cloud SQL for PostgreSQL: Regional - Enterprise Plus N RAM in EMEA,byte-seconds,1100.9359654431644,1522639431607631.2
+209,N4 Instance Ram running in Paris,byte-seconds,1062.5837399095178,5.611611501763865e+17
+120,Cloud SQL: Backups in Paris,byte-seconds,1010.1733913382434,2.9228859162817597e+19
+298,Storage PD Capacity in Frankfurt,byte-seconds,1004.2596763917041,2.3128655144018768e+19
+75,Cloud SQL for MySQL: Regional - RAM in Paris,byte-seconds,1002.8668347387062,6266199863777400.0
+162,Jobs Memory in europe-west1,byte-seconds,974.7951789583221,3.2263998361030214e+17
+338,Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west1,byte-seconds,965.2776405982415,5.324828822375804e+18
+25,Balanced PD Capacity in Finland,byte-seconds,931.5861111561139,7.097966257877936e+18
+194,N2 Custom Instance Ram running in EMEA,byte-seconds,848.9024506970219,2.8542072812841744e+17
+252,Services Memory (Instance-based billing) in europe-west4,byte-seconds,767.3464291538537,3.998069642580884e+17
+15,Autopilot SSD Pod Ephemeral Storage Requests (europe-west1),byte-seconds,712.4205875314146,1.4142502301244628e+18
+168,Log Retention cost,byte-seconds,684.3739123558938,1.9756275853496494e+20
+112,Cloud SQL for PostgreSQL: Zonal - Standard storage in EMEA,byte-seconds,659.958514949759,1.6618287883275372e+16
+87,Cloud SQL for MySQL: Zonal - Standard storage in Paris,byte-seconds,611.4660394536055,1.963065396324353e+16
+151,Filestore Capacity Zonal and High Scale Paris,byte-seconds,603.8150715894299,2.3459225276250793e+18
+323,Vertex AI: Ray on Vertex/Pipelines on N1 Predefined Instance Ram running in EMEA,byte-seconds,601.4897262027152,3.7535192751576275e+17
+96,Cloud SQL for PostgreSQL: Regional - RAM in Finland,byte-seconds,581.7766014298708,266753743578002.2
+219,RAM Time Streaming Belgium,byte-seconds,559.4806306862038,4.363814378167417e+17
+340,Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west4,byte-seconds,556.2726656967095,2.6474692080957307e+18
+336,Vertex Colab RAM for GCE usage - N1 Instance Ram in europe-west1,byte-seconds,551.3230216965945,2.6177024180182576e+17
+327,Vertex AI: Training/Pipelines on E2 Instance Ram running in EMEA,byte-seconds,550.5950481850887,4.8402714522283674e+17
+170,Long Term Logical Storage (europe-west1),byte-seconds,536.4669853337626,1.4855745823849607e+19
+231,Regional Balanced PD Capacity in Netherlands,byte-seconds,530.7269620003068,2.651130635874088e+18
+217,Online/Batch Prediction N1 Predefined Instance Ram running in EMEA for AI Platform or Vertex AI,byte-seconds,499.355810404075,1.0431519936567222e+17
+179,Memory Allocation Time (Always-on CPU) in europe-west1,byte-seconds,484.51018952510293,2.5294411778456435e+17
+155,G2 Instance Ram running in Frankfurt,byte-seconds,482.2458936399927,3.363878222038983e+17
+117,Cloud SQL for SQL Server: Regional - RAM in EMEA,byte-seconds,480.96208447956406,1.1009602646089292e+16
+3,Active Logical Storage (europe-west9),byte-seconds,472.232278229985,4.366627105327371e+19
+67,Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west4,byte-seconds,463.8674734634359,1.7711357546022138e+17
+354,Workbench Instances Storage for GCE usage - SSD Persistent Disk in europe-west1,byte-seconds,456.36840052118475,2.429303249941753e+18
+152,Flex Instance RAM EMEA,byte-seconds,404.58163460307253,8.657044731132142e+16
+41,Cloud Composer Database Storage (europe-west1).,byte-seconds,388.45250857285157,5.396222780386279e+18
+17,Autopilot Spot Pod Memory Requests (europe-west1),byte-seconds,384.71260710542424,1.174500993439968e+17
+320,Vertex AI: Online/Batch Prediction A3 Predefined Instance Ram running in Netherlands,byte-seconds,371.99795531148095,8.50750430571137e+17
+330,Vertex AI: Training/Pipelines on N2 Instance Ram running in EMEA,byte-seconds,365.21469139277735,2.223759249868253e+17
+77,Cloud SQL for MySQL: Regional - Standard storage in Paris,byte-seconds,357.2916900898538,1.797889592206769e+16
+98,Cloud SQL for PostgreSQL: Regional - Standard storage in EMEA,byte-seconds,354.79992723702765,5796326255912196.0
+346,Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west3,byte-seconds,346.49624318493073,1.0387251526774168e+17
+254,Services Memory (Request-based billing),byte-seconds,339.1722990559953,1.3934255775953238e+17
+16,Autopilot SSD Pod Ephemeral Storage Requests (europe-west9),byte-seconds,335.1776179852427,3.2349796841552294e+17
+297,Storage PD Capacity in Finland,byte-seconds,332.7546276203667,9.360202061707852e+18
+109,Cloud SQL for PostgreSQL: Zonal - RAM in Netherlands,byte-seconds,318.8709003010774,252916969204332.25
+175,Managed Notebooks Disk for GCE usage - Standard Persistent Disk in europe-west4,byte-seconds,313.7061459597533,7.880721540255301e+18
+142,E2 Instance Ram running in Netherlands,byte-seconds,306.7828565807277,1.703482543166262e+17
+302,Storage PD Capacity in Netherlands,byte-seconds,303.5496727111658,6.818326596946421e+18
+187,Metadata storage,byte-seconds,284.19310261900125,3.232589574710701e+16
+133,Custom Instance Ram running in Warsaw,byte-seconds,280.04821104516896,9.976010748545398e+16
+332,Vertex AI: Training/Pipelines on SSD backed PD Capacity,byte-seconds,273.1500921315493,3.0779544335909176e+18
+38,Cloud Composer Compute Memory (europe-west4),byte-seconds,264.27098297543614,3.280984639291553e+16
+352,Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west3,byte-seconds,257.5063695104115,2.677524331118729e+18
+247,SSD backed PD Capacity in Netherlands,byte-seconds,250.70690367446696,1.2670410406296407e+18
+167,Local Disk Time PD Standard Paris,byte-seconds,246.99185519418498,1.6022654568056613e+19
+51,Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west1,byte-seconds,237.94812031601288,1.1645119932400928e+17
+290,Storage Image in Paris,byte-seconds,225.50385553943786,8.764235317967252e+18
+134,Custom RAM M1 Paris,byte-seconds,219.27820921110248,5.859232338638941e+16
+341,Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west1,byte-seconds,218.20102789042318,5.245303486640011e+18
+195,N2 Custom Instance Ram running in Paris,byte-seconds,198.1886898819891,5.757388004122983e+16
+156,G2 Instance Ram running in Netherlands,byte-seconds,193.07349982632957,1.011874435120075e+17
+2,Active Logical Storage (europe-west1),byte-seconds,185.0782698119599,2.4829142258108097e+19
+132,Custom Instance Ram running in Netherlands,byte-seconds,184.7686773639861,9.949922377594451e+16
+215,Nearline Storage Paris,byte-seconds,181.2357269013048,3.6246662229881197e+19
+84,Cloud SQL for MySQL: Zonal - RAM in Warsaw,byte-seconds,180.74787417035765,146140821249890.28
+241,Regional Storage PD Capacity in Paris,byte-seconds,171.98053616217865,1.5405552832350781e+18
+192,N1 Predefined Instance Ram running in Netherlands,byte-seconds,171.4317197040206,7.91700121153375e+16
+243,SSD backed Local Storage in Frankfurt,byte-seconds,169.12333910322127,3.1940552989806776e+18
+317,Topics message backlog,byte-seconds,167.243101602708,1.932852380258988e+18
+153,G2 Custom Instance Ram running in Netherlands,byte-seconds,165.8411247759734,7.454267555485258e+16
+265,Spot Preemptible E2 Instance Ram running in Paris,byte-seconds,157.82843996539364,3.438699186847867e+17
+181,Memory Allocation Time (Always-on CPU) in europe-west4,byte-seconds,153.6309786156501,5.567614358009202e+16
+176,Managed Notebooks Disk for GCE usage -- Balanced Persistent Disk in europe-west1,byte-seconds,147.53135477208687,1.3625153178707679e+18
+260,Spot Preemptible E2 Instance Ram running in EMEA,byte-seconds,141.61657806477234,3.889941650220504e+17
+233,Regional SSD backed PD Capacity,byte-seconds,137.06282987076344,4.203974842560014e+17
+221,Redis Capacity Basic M1 Frankfurt,byte-seconds,134.95156709370238,3094215906756055.0
+251,Services Memory (Instance-based billing) in europe-west3,byte-seconds,133.9438730067263,7.23802598494647e+16
+295,Storage Machine Image in Paris,byte-seconds,129.34281392054834,6.027149658340768e+18
+32,C2D AMD Instance Ram running in EMEA,byte-seconds,120.53807735173788,1.3854096089696114e+17
+19,BackupDR: Management - In GCP - GCE VM,byte-seconds,120.22669263551434,6.39737268906415e+18
+200,N2 Instance Ram running in Netherlands,byte-seconds,119.80918827486366,3.39346457368652e+16
+305,Storage PD Capacity in Zurich,byte-seconds,118.88537442418121,2.5787833115342095e+18
+177,Memory Allocation Time,byte-seconds,117.51195482415048,5.407526757306173e+16
+199,N2 Instance Ram running in Jakarta,byte-seconds,115.1211811853095,3.5189079819077824e+16
+276,Standard Storage Finland,byte-seconds,113.27275486673801,6.76265580925624e+17
+106,Cloud SQL for PostgreSQL: Zonal - Low cost storage in Warsaw,byte-seconds,111.88183905776673,5716255473858180.0
+311,Storage PD Snapshot in Paris,byte-seconds,111.83594503305669,5.581643388980103e+18
+339,Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west3,byte-seconds,109.47383592384594,4.043820302002032e+17
+118,Cloud SQL for SQL Server: Regional - Standard storage in EMEA,byte-seconds,108.52528714077135,1524654865024198.5
+171,Long Term Logical Storage (europe-west9),byte-seconds,108.02226343927784,3.743469899464804e+18
+183,Memory Allocation Time (Jobs) in europe-west1,byte-seconds,99.27129760366246,5.507856750849369e+16
+310,Storage PD Snapshot in Netherlands,byte-seconds,99.21263021700263,4.108953296026438e+18
+232,Regional Balanced PD Capacity in Paris,byte-seconds,98.60040388568171,4.095082257146235e+17
+238,Regional Standard Snapshot Early Deletion in St. Ghislain,byte-seconds,97.7331440607673,4.853312580087716e+18
+128,Compute optimized Ram running in Zurich,byte-seconds,91.05025249669009,2.7739634720388696e+16
+61,Cloud Run functions Memory (Request-based billing) in europe-west1,byte-seconds,89.74913410132294,3.033095582737988e+16
+91,Cloud SQL for PostgreSQL: Regional - Enterprise Plus N RAM in Paris,byte-seconds,89.68839907192817,270551853220725.56
+99,Cloud SQL for PostgreSQL: Regional - Standard storage in Finland,byte-seconds,85.66630566386861,950095519720189.0
+113,Cloud SQL for PostgreSQL: Zonal - Standard storage in Finland,byte-seconds,85.20629639924452,2024560165434944.5
+343,Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west4,byte-seconds,84.68139148953986,1.5696214545467546e+18
+356,Workbench Instances Storage for GCE usage - Standard Persistent Disk in europe-west3,byte-seconds,83.63292172329182,1.8858970632272192e+18
+125,Coldline Storage Europe Multi-region (Early Delete),byte-seconds,77.595407091706,2.878223651570171e+19
+62,Cloud Run functions Memory (Request-based billing) in europe-west3,byte-seconds,77.33188784426017,2.138187200339035e+16
+272,Spot Preemptible N2D AMD Instance Ram running in EMEA,byte-seconds,75.38320072407905,8.16874778585567e+16
+137,E2 Custom Instance Ram running in Netherlands,byte-seconds,73.54461501310573,5.38674983058826e+16
+319,Vertex AI: Online/Batch Prediction A2 Instance Ram running in Netherlands,byte-seconds,72.56745048475408,7.610323297025645e+16
+39,Cloud Composer Compute Storage (europe-west1),byte-seconds,70.71977007811817,2.0780749461502298e+17
+288,Storage Image,byte-seconds,70.46322352209808,3.348238091351063e+18
+180,Memory Allocation Time (Always-on CPU) in europe-west3,byte-seconds,69.84082389180632,3.2454942959130788e+16
+328,Vertex AI: Training/Pipelines on N1 Predefined Instance Ram running in EMEA,byte-seconds,66.55050308828991,4.9894116066330696e+16
+64,Cloud Run functions Memory (Request-based billing) in europe-west9,byte-seconds,65.41613237335662,2.7697384725929852e+16
+329,Vertex AI: Training/Pipelines on N1 Predefined Instance Ram running in Netherlands,byte-seconds,60.99576301862475,3.775343136546263e+16
+223,Redis Capacity Basic M1 Warsaw,byte-seconds,57.59638805874652,1694796343602294.0
+321,Vertex AI: Online/Batch Prediction G2 Predefined Instance Ram running in Netherlands,byte-seconds,57.44181599794177,6.168349677655426e+16
+304,Storage PD Capacity in Warsaw,byte-seconds,52.04691648020426,1.2255699339237517e+18
+36,Cloud Composer 3 database storage (europe-west1),byte-seconds,51.211919256376596,7.19945282454871e+17
+6,AlloyDB Instance RAM Usage in Paris,byte-seconds,50.63057061063439,8926549388572242.0
+89,Cloud SQL for PostgreSQL: Regional - Enterprise Plus Data Cache Storage in Paris,byte-seconds,48.826178246528805,8011267496353775.0
+23,BackupDR: Storage - In GCP - Long-Term - Standard - in europe-west9,byte-seconds,48.134991328782085,2.2499984530334636e+18
+154,G2 Instance Ram running in Belgium,byte-seconds,46.58779262922745,2.7048095286599324e+16
+57,Cloud Run Functions Memory Allocation Time in europe-west9,byte-seconds,45.3333920608465,1.7743532468121696e+16
+198,N2 Instance Ram running in Hong Kong,byte-seconds,44.283008158955646,1.3476900871997778e+16
+122,Coldline Storage Belgium,byte-seconds,42.95503827950631,2.472709428761173e+18
+287,Storage Allocated Europe,byte-seconds,39.39125055507336,9.403317723464579e+17
+173,Managed Notebooks Disk for GCE usage - SSD Persistent Disk in europe-west1,byte-seconds,38.80172400117985,2.937171916705302e+17
+278,Standard Storage Frankfurt,byte-seconds,37.61884234757419,1.8835418854454354e+18
+158,Hyperdisk Balanced Capacity in Paris,byte-seconds,34.58388803864137,5.547784854321658e+17
+212,Nearline Storage Europe Multi-region,byte-seconds,34.292981847246914,6.080489878389198e+18
+172,Long-Term Physical Storage (EU),byte-seconds,33.9828067042158,2.82636983765506e+16
+56,Cloud Run Functions Memory Allocation Time in europe-west3,byte-seconds,33.61969806308952,9492627525179160.0
+268,Spot Preemptible N1 Predefined Instance Ram running in EMEA,byte-seconds,33.379690432152906,6.942864296273193e+16
+294,Storage Machine Image in Netherlands,byte-seconds,33.253202914143,1.6315464902273492e+18
+208,N4 Instance Ram running in Belgium,byte-seconds,31.671988285599742,1.6704688756351416e+16
+255,Services Memory Tier 2 (Request-based billing),byte-seconds,31.66331166744887,8232450700601659.0
+240,Regional Storage PD Capacity,byte-seconds,31.250382557050614,3.915883460934604e+17
+216,Nearline Storage Paris (Early Delete),byte-seconds,31.124642017009585,4.4748101909638666e+18
+79,Cloud SQL for MySQL: Zonal - Low cost storage in Frankfurt,byte-seconds,29.41256176147728,5035901821181075.0
+105,Cloud SQL for PostgreSQL: Zonal - Low cost storage in Paris,byte-seconds,27.132372299443503,3813196845978513.0
+237,Regional Standard Snapshot Early Deletion in Paris,byte-seconds,26.79315725221058,1.196440127908683e+18
+27,Balanced PD Capacity in Madrid,byte-seconds,26.58716860179239,2.1830516375064243e+17
+230,Regional Archive Snapshot Data Storage in Paris,byte-seconds,26.168669001212592,3.100784798482189e+18
+342,Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west3,byte-seconds,24.469097173515472,4.05865966956235e+17
+157,Hyperdisk Balanced Capacity in Belgium,byte-seconds,23.948956917095554,4.2084650587690925e+17
+103,Cloud SQL for PostgreSQL: Zonal - Low cost storage in EMEA,byte-seconds,23.40742046673689,1288584894236946.8
+124,Coldline Storage Europe Multi-region,byte-seconds,23.32772056027179,8.555075508325374e+18
+92,Cloud SQL for PostgreSQL: Regional - Enterprise Plus Standard Storage in EMEA,byte-seconds,23.297039258283693,648157980168769.1
+86,Cloud SQL for MySQL: Zonal - Standard storage in Frankfurt,byte-seconds,23.02549679094339,5257096550838700.0
+144,E2 Instance Ram running in Stockholm,byte-seconds,22.93211789332355,1.9016853158060544e+16
+129,Confidential Computing Instance RAM,byte-seconds,22.1512811750299,5.959790045234693e+16
+88,Cloud SQL for MySQL: Zonal - Standard storage in Warsaw,byte-seconds,20.967302333914404,548915251710931.5
+80,Cloud SQL for MySQL: Zonal - Low cost storage in Paris,byte-seconds,20.4409045328797,1636004652420235.0
+324,Vertex AI: Ray on Vertex/Pipelines on Storage PD Capacity,byte-seconds,20.03960549566063,9.189602532823288e+17
+94,Cloud SQL for PostgreSQL: Regional - Low cost storage in EMEA,byte-seconds,20.039242216737712,793585830130788.9
+78,Cloud SQL for MySQL: Zonal - Low cost storage in EMEA,byte-seconds,19.835344989755146,2267805269936022.0
+114,Cloud SQL for PostgreSQL: Zonal - Standard storage in Netherlands,byte-seconds,19.435641738920147,515130321604258.0
+46,Cloud Firestore Zonal Backup Storage,byte-seconds,18.3546636633383,1.8502577773610716e+18
+178,Memory Allocation Time (Always-on CPU) in europe-central2,byte-seconds,17.778444702816373,8194092493428569.0
+229,Redis Standard Node Capacity M2 Paris,byte-seconds,17.449362441242776,771303665221568.6
+141,E2 Instance Ram running in Madrid,byte-seconds,16.840949393299677,7644956993843176.0
+81,Cloud SQL for MySQL: Zonal - Low cost storage in Warsaw,byte-seconds,16.20285909161109,558733132151002.1
+186,Memory Allocation Time (tier 2),byte-seconds,16.126580551870035,4815628953843473.0
+291,Storage Machine Image,byte-seconds,14.784339500965372,8.00862678841606e+17
+279,Standard Storage Frankfurt Dual-region,byte-seconds,14.441800997729656,8.820911293870757e+16
+22,BackupDR: Storage - In GCP - Long-Term - Standard - in europe-west1,byte-seconds,13.949451052867495,7.776998315569171e+17
+53,Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west4,byte-seconds,13.656204417461915,5370907980602822.0
+214,Nearline Storage Netherlands,byte-seconds,13.456324318162059,3.9480129648420864e+18
+42,Cloud Composer Database Storage (europe-west4).,byte-seconds,13.356838534649704,2.005256684381883e+17
+282,Standard Storage Paris Dual-region,byte-seconds,12.942456000484686,9.34559957938584e+16
+309,Storage PD Snapshot in Frankfurt,byte-seconds,12.524507788393827,4.606994042928692e+17
+108,Cloud SQL for PostgreSQL: Zonal - RAM in Frankfurt,byte-seconds,11.798877136094957,53570583569865.266
+11,Autopilot Accelerator Memory Premium (europe-west1),byte-seconds,11.48318611398553,6.182772738064702e+16
+193,N2 Custom Extended Instance Ram running in EMEA,byte-seconds,11.077230279725702,1830629029009798.5
+135,Default Backup SKU for VM (GCE and VMware) and File system data,byte-seconds,10.922006532588325,4082378901750971.5
+43,Cloud Firestore Point-in-time Recovery Storage,byte-seconds,10.748117652144911,1.4098172817730582e+17
+4,Active Physical Storage (EU),byte-seconds,10.16269018173158,1.9371656216140916e+16
+104,Cloud SQL for PostgreSQL: Zonal - Low cost storage in Frankfurt,byte-seconds,10.131037086240537,573634928455699.8
+350,Workbench Instances RAM for GCE usage - N2D AMD Instance RAM in europe-west1,byte-seconds,9.878861608584938,4817687266957707.0
+285,Standard storage consumed by backups in Belgium,byte-seconds,9.685333305830042,7.965456664904961e+17
+312,Storage PD Snapshot in Turin,byte-seconds,9.549187885843642,7.853559720203226e+17
+333,Vertex AI: Training/Pipelines on SSD backed PD Capacity in Netherlands,byte-seconds,9.458891088702568,1.3037507307832877e+17
+119,Cloud SQL: Backups in Finland,byte-seconds,9.061948622451432,2.6401648910191373e+17
+55,Cloud Run Functions Memory Allocation Time in europe-west1,byte-seconds,8.64617078771599,3042079217368275.0
+314,Subscriptions message backlog,byte-seconds,8.586204068310916,8.991564746469405e+16
+349,Workbench Instances RAM for GCE usage - N2 Instance RAM in europe-west1,byte-seconds,8.5374146034679,4870977294434478.0
+249,Services Memory (Instance-based billing) in europe-central2,byte-seconds,8.27299799889039,4357511932662274.0
+289,Storage Image in Netherlands,byte-seconds,7.947090364943361,3.323821954210279e+17
+301,Storage PD Capacity in London,byte-seconds,7.2664679572815825,1.5277326889647104e+17
+40,Cloud Composer Compute Storage (europe-west4),byte-seconds,7.154519128486108,3.1781308328107756e+16
+63,Cloud Run functions Memory (Request-based billing) in europe-west4,byte-seconds,6.637841517209718,2181470764271128.0
+30,Balanced PD Capacity in Stockholm,byte-seconds,6.551459695639034,5.470415028161473e+16
+203,N2D AMD Custom Extended Instance Ram running in Paris,byte-seconds,6.296163393767203,1772784226118085.0
+213,Nearline Storage Europe Multi-region (Early Delete),byte-seconds,5.90319898456644,1.0639243686118011e+18
+165,Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM (RAM cost),byte-seconds,5.8512692746325285,7.678134811435498e+16
+269,Spot Preemptible N1 Predefined Instance Ram running in Netherlands,byte-seconds,5.762770757466535,1.7021843780310184e+16
+50,Cloud Run Functions (1st Gen) Memory Time,byte-seconds,5.044433071458834,1767973967548694.5
+300,Storage PD Capacity in Jakarta,byte-seconds,4.8040498442037025,9.813168098014709e+16
+283,Standard Storage US Multi-region,byte-seconds,4.629432408038729,3.606589294683046e+16
+344,Virtual Clone usage,byte-seconds,4.627782640727447,8562771737971376.0
+58,Cloud Run functions (1st Gen) Memory (Request-based billing),byte-seconds,4.443097879839003,1397441093322424.0
+44,Cloud Firestore Storage,byte-seconds,3.909173638946005,7.578145931380898e+16
+271,Spot Preemptible N2 Instance Ram running in Paris,byte-seconds,3.6940560437542262,7198702697659522.0
+48,Cloud Firestore Zonal Backup Storage Frankfurt,byte-seconds,3.674232669750227,2.6340963788704416e+17
+71,Cloud SQL for MySQL: Regional - Enterprise Plus N RAM in EMEA,byte-seconds,3.4159704818399677,166657052575736.9
+210,Nearline Storage Belgium,byte-seconds,3.344240336712917,6.995807714090753e+17
+0,A2 Instance Ram running in Netherlands,byte-seconds,3.0028943748547925,2724415418728151.5
+293,Storage Machine Image in Frankfurt,byte-seconds,2.9811686443980396,1.2057614067487614e+17
+163,Jobs Memory in europe-west3,byte-seconds,2.9398738451340054,1332146628375305.8
+259,Spot Preemptible E2 Custom Instance Ram running in Paris,byte-seconds,2.926111376707855,3605826525648999.0
+127,Compute optimized Ram running in Frankfurt,byte-seconds,2.8743573443983608,927520373300609.2
+334,Vertex Colab RAM for GCE usage - E2 Instance Ram in europe-west1,byte-seconds,2.623971022643762,1901948828901755.0
+234,Regional Standard Snapshot Early Deletion in Eemshaven,byte-seconds,2.5963517805433938,1.3511450755902678e+17
+236,Regional Standard Snapshot Early Deletion in Hamina,byte-seconds,2.3207989057564524,1.1449385886032485e+17
+188,Multi-regional Archive Snapshot Data Storage in the European Union,byte-seconds,2.1508719001364383,1.9871866669896547e+17
+284,Standard Storage Warsaw,byte-seconds,2.040764354628238,1.0653205195230092e+16
+262,Spot Preemptible E2 Instance Ram running in Frankfurt,byte-seconds,1.729336528743716,4097649006591327.0
+261,Spot Preemptible E2 Instance Ram running in Finland,byte-seconds,1.7177733153199828,4783464227837235.0
+184,Memory Allocation Time (Jobs) in europe-west3,byte-seconds,1.4346161171572076,594308970408625.0
+93,Cloud SQL for PostgreSQL: Regional - Enterprise Plus Standard Storage in Paris,byte-seconds,1.3970937200170717,186159241068173.8
+299,Storage PD Capacity in Hong Kong,byte-seconds,1.31617918849975,3.2164525377482828e+16
+12,Autopilot PD Balanced Premium (europe-west1),byte-seconds,1.1747146607740364,1.8834592479614893e+17
+242,SSD backed Local Storage,byte-seconds,1.1217911441225872,1.4732316049143834e+16
+8,Archive Storage Belgium (Early Delete),byte-seconds,1.040916064010536,2.0791994041683986e+18
+267,Spot Preemptible E2 Instance Ram running in Warsaw,byte-seconds,0.9197269010645053,4395730964758733.5
+325,Vertex AI: Training/Pipelines on A2 Instance Ram running in Netherlands,byte-seconds,0.8958289847555664,761338364865605.0
+35,C4A Arm Instance Ram running in Belgium,byte-seconds,0.8437701407341596,573921454900418.8
+337,Vertex Colab Storage for GCE usage - Balanced Persistent Disk in europe-west1,byte-seconds,0.6982560027752421,8076418010615646.0
+164,Jobs Memory in europe-west9,byte-seconds,0.6969706308320852,69225285182630.08
+316,Tensorboard storage,byte-seconds,0.6811908544080165,86820924169514.12
+264,Spot Preemptible E2 Instance Ram running in Netherlands,byte-seconds,0.6724893336108093,2014877118869457.0
+72,Cloud SQL for MySQL: Regional - Enterprise Plus N RAM in Paris,byte-seconds,0.6700903135477306,33658494084791.832
+45,Cloud Firestore Storage Paris (named databases),byte-seconds,0.668208948624737,866660453979742.5
+235,Regional Standard Snapshot Early Deletion in Frankfurt,byte-seconds,0.6131836121204273,3.085117795741732e+16
+69,Cloud SQL for MySQL: Regional - Enterprise Plus Data Cache Storage in EMEA,byte-seconds,0.5452281089101643,1314412886224983.0
+10,Archive Storage Europe Multi-region (Early Delete),byte-seconds,0.5002083686207247,9.6628637235984e+17
+335,Vertex Colab RAM for GCE usage - G2 Instance Ram in europe-west1,byte-seconds,0.4232896656019588,507763343980200.4
+273,Spot Preemptible N4 Instance Ram running in Belgium,byte-seconds,0.4217272680192298,1821481847611358.0
+101,Cloud SQL for PostgreSQL: Zonal - Enterprise Plus Data Cache Storage in Paris,byte-seconds,0.4124583994164425,1402382037324083.0
+121,Cloud SQL: Backups in Warsaw,byte-seconds,0.4051096264935915,1.0305446323299794e+16
+239,Regional Standard Snapshot Early Deletion in Warsaw,byte-seconds,0.36895578326850653,1.7304537472699924e+16
+318,VM state: suspended RAM in Frankfurt,byte-seconds,0.3385277238337102,3644902075356553.0
+102,Cloud SQL for PostgreSQL: Zonal - Enterprise Plus N RAM in Paris,byte-seconds,0.3377597560590163,34295521187903.805
+20,BackupDR: Management - In GCP - Long-Term Retention,byte-seconds,0.2894362722335265,6.500277663750937e+16
+70,Cloud SQL for MySQL: Regional - Enterprise Plus Data Cache Storage in Paris,byte-seconds,0.2665675581822857,583567920719044.1
+111,Cloud SQL for PostgreSQL: Zonal - RAM in Warsaw,byte-seconds,0.2540959074925373,27934727388373.074
+185,Memory Allocation Time (Jobs) in europe-west9,byte-seconds,0.2453796224956187,27134591196424.17
+211,Nearline Storage Belgium (Early Delete),byte-seconds,0.24393245825967422,7.895493290194342e+16
+47,Cloud Firestore Zonal Backup Storage Belgium,byte-seconds,0.2428828412111922,1.9198457410514292e+16
+266,Spot Preemptible E2 Instance Ram running in Stockholm,byte-seconds,0.2322892004869434,859208019760216.4
+146,Extreme PD Capacity,byte-seconds,0.2189639724991459,3339576089867084.5
+331,Vertex AI: Training/Pipelines on N2 Instance Ram running in Netherlands,byte-seconds,0.2074556906118635,70072297739564.055
+308,Storage PD Snapshot in Finland,byte-seconds,0.1954315386531476,1.0413893309018352e+16
+73,Cloud SQL for MySQL: Regional - Enterprise Plus Standard Storage in EMEA,byte-seconds,0.16108733622918442,342626257540000.2
+244,SSD backed Local Storage in Netherlands,byte-seconds,0.1592461511575899,7932186284952571.0
+326,Vertex AI: Training/Pipelines on Compute optimized Ram running in Netherlands,byte-seconds,0.149548680567491,52801041330326.875
+60,Cloud Run functions Memory (Request-based billing) in europe-central2,byte-seconds,0.1412900387362374,39907104000658.06
+204,N2D AMD Custom Instance Ram running in EMEA,byte-seconds,0.1130298767887902,92174548121290.31
+7,Archive Storage Belgium,byte-seconds,0.0921920359354569,3.2232484539668384e+16
+277,Standard Storage Finland/Netherlands Dual-region,byte-seconds,0.0820041903417123,2993298964906293.5
+313,Storage PD Snapshot in Warsaw,byte-seconds,0.0642498275497128,2580068095177820.0
+347,Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west4,byte-seconds,0.0628313852082245,98852211295823.02
+18,BackupDR: Management - In GCP - Cloud SQL -  in europe-west9,byte-seconds,0.057479830030988,2550867139232499.0
+353,Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west4,byte-seconds,0.0511279617827471,1564395337109535.2
+263,Spot Preemptible E2 Instance Ram running in Madrid,byte-seconds,0.0429946812809648,133872481962814.38
+123,Coldline Storage Belgium (Early Delete),byte-seconds,0.0360980377437342,1.7938070016734756e+16
+9,Archive Storage Europe Multi-region,byte-seconds,0.0268583417631395,6074806046595334.0
+21,BackupDR: Storage - In GCP - Long-Term - Standard - in europe-central2,byte-seconds,0.0195787697376452,541587974692113.6
+5,AlloyDB Backup Storage in Paris,byte-seconds,0.0194124244863452,239991566269547.47
+159,Hyperdisk Balanced Storage Pools Advanced Capacity - St. Ghislain,byte-seconds,0.0110605492029048,355613239934626.56
+116,Cloud SQL for PostgreSQL: Zonal - Standard storage in Warsaw,byte-seconds,0.0106218685494804,31951706447828.24

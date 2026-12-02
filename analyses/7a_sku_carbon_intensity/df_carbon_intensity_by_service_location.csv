@@ -1,0 +1,225 @@
+,service_description,cloud_location,carbon_intensity_mean
+51,Cloud Logging,us,5.7162991780483745
+223,reCAPTCHA Enterprise,europe-west1,1.8689477814215885
+52,Cloud Machine Learning Engine,europe-west1,1.2106642462681465
+169,Google Service Control,europe-west1,0.4045194746998111
+147,Cloud Trace,us-east5,0.37896793694204695
+175,Kubernetes Engine,europe-central2-a,0.34605432135441483
+48,Cloud Logging,europe-central2,0.3058348279562369
+167,GKE Enterprise / GDC,europe-central2-a,0.261278607405415
+4,App Engine,europe-west3,0.24514259491026108
+105,Cloud Run,europe-west1,0.23815055556055542
+106,Cloud Run,europe-west3,0.22852745345515532
+181,Kubernetes Engine,europe-west3-a,0.19890735239522553
+37,Cloud Filestore,europe-west3,0.19775787834505912
+7,Backup and DR Service,europe-west1,0.16446232157929885
+186,Networking,asia-southeast2,0.1486935685363503
+109,Cloud Run Functions,europe-central2,0.1486785541096511
+49,Cloud Logging,europe-west1,0.1468259426748968
+180,Kubernetes Engine,europe-west3,0.1395963276278711
+212,Vertex AI,europe-central2,0.13647476962229202
+32,Cloud DNS,us-central1,0.1340714501236073
+36,Cloud Filestore,europe-west1,0.12196657999395549
+200,Notebooks,europe-west3,0.12053682338130488
+8,Backup and DR Service,europe-west9,0.1092532913011668
+9,Backup for GKE,europe-west1,0.10537248072051719
+177,Kubernetes Engine,europe-west1,0.10129156893645705
+2,App Engine,europe-central2,0.10017620923540208
+174,Kubernetes Engine,europe-central2,0.09959057108259867
+152,Compute Engine,europe-central2,0.09123390969355984
+178,Kubernetes Engine,europe-west1-b,0.08725413910767502
+50,Cloud Logging,europe-west9,0.08500332779416557
+38,Cloud Filestore,europe-west9,0.0845979352104301
+176,Kubernetes Engine,europe-north1,0.08453563835614673
+221,Workflows,europe-west1,0.0812812292008865
+68,Cloud Monitoring,europe-west4,0.07942742101946974
+149,Compute Engine,asia-southeast2,0.07937428014533869
+184,Kubernetes Engine,europe-west9-b,0.07656173998407154
+183,Kubernetes Engine,europe-west9-a,0.07378996705230546
+59,Cloud Monitoring,europe-central2,0.07305415569286869
+0,AlloyDB,europe-west9,0.07190340527842015
+202,Pub/Sub Lite,europe-west1,0.07103099188589322
+10,Backup for GKE,europe-west9,0.0678667023629413
+127,Cloud Spanner,us-central1,0.06692372709684156
+182,Kubernetes Engine,europe-west9,0.06650442403734154
+148,Compute Engine,asia-east2,0.059577175448509066
+54,Cloud Memorystore for Redis,europe-central2,0.058496827901143994
+56,Cloud Memorystore for Redis,europe-west3,0.05828646889886894
+67,Cloud Monitoring,europe-west3,0.05785722369107727
+63,Cloud Monitoring,europe-west1,0.056988161592048434
+104,Cloud Run,europe-central2,0.054535052377179635
+222,Workflows,europe-west9,0.053125376911253144
+111,Cloud Run Functions,europe-west3,0.051393101587059335
+196,Networking,global,0.05120220067989459
+110,Cloud Run Functions,europe-west1,0.0489207064873786
+76,Cloud Monitoring,us-central1,0.04858005283324619
+19,Cloud Composer,europe-west4,0.048157135201791
+114,Cloud SQL,europe-central2,0.04807841087539144
+159,Compute Engine,europe-west3,0.047669010751658414
+16,BigQuery Reservation API,europe-west4,0.04691013631520373
+58,Cloud Monitoring,asia-southeast1,0.04439561257507838
+1,App Engine,europe,0.044266573454242585
+11,BigQuery,europe,0.042214311346200274
+14,BigQuery,us,0.0408224184922557
+218,Vertex AI,us-central1,0.03927332041830688
+145,Cloud Trace,us,0.03909034446729333
+77,Cloud Monitoring,us-east4,0.03842709411678683
+112,Cloud Run Functions,europe-west4,0.038211744094456164
+197,Networking,us-central1,0.03819794753568028
+55,Cloud Memorystore for Redis,europe-west1,0.0372125257909604
+187,Networking,europe-central2,0.03695556666825712
+179,Kubernetes Engine,europe-west1-d,0.03580162723269729
+156,Compute Engine,europe-west1,0.03474738521287742
+18,Cloud Composer,europe-west1,0.03435191383231158
+21,Cloud DNS,europe-west1-c,0.03352924962226765
+198,Notebooks,europe-west1,0.03222385476124569
+12,BigQuery,europe-west1,0.03125429531572109
+5,App Engine,europe-west9,0.03100330066270321
+113,Cloud Run Functions,europe-west9,0.030654593795056365
+131,Cloud Speech API,global,0.030294813788094392
+117,Cloud SQL,europe-west3,0.029118871006675096
+160,Compute Engine,europe-west4,0.02900740763882096
+22,Cloud DNS,europe-west1-d,0.02857213397333194
+20,Cloud DNS,europe-west1-b,0.028430994965544513
+53,Cloud Memorystore for Memcached,europe-west9,0.028233638366495995
+13,BigQuery,europe-west9,0.028174787342220814
+216,Vertex AI,europe-west4,0.027877951381207806
+25,Cloud DNS,europe-west10-c,0.027862701601102057
+214,Vertex AI,europe-west1,0.027343331509333636
+27,Cloud DNS,europe-west12-b,0.027164255972583817
+24,Cloud DNS,europe-west10-b,0.026786450907717387
+23,Cloud DNS,europe-west10-a,0.026633835313471455
+3,App Engine,europe-west1,0.026352738848846462
+60,Cloud Monitoring,europe-north1,0.02634285479680015
+153,Compute Engine,europe-north1,0.025847206356707494
+57,Cloud Memorystore for Redis,europe-west9,0.02576853940057012
+215,Vertex AI,europe-west3,0.02518004233191589
+201,Notebooks,europe-west4,0.025111514119482498
+26,Cloud DNS,europe-west12-a,0.02483794505207177
+133,Cloud Storage,eur4,0.02422888282891912
+74,Cloud Monitoring,southamerica-east1,0.02390359781381493
+79,Cloud Monitoring,us-west1,0.023534025315546575
+162,Compute Engine,europe-west9,0.023042388319112175
+71,Cloud Monitoring,europe-west9,0.02274875191962042
+28,Cloud DNS,europe-west12-c,0.022535118701138713
+75,Cloud Monitoring,us,0.022518027048019886
+33,Cloud Dataflow,europe-west1,0.02219188125739358
+107,Cloud Run,europe-west4,0.021497758890817637
+139,Cloud Storage,europe-west3,0.020619895256849465
+199,Notebooks,europe-west1-b,0.019993645670168026
+6,Backup and DR Service,europe-central2,0.01980371577036471
+190,Networking,europe-southwest1,0.01918607689780489
+118,Cloud SQL,europe-west4,0.019103967578031546
+34,Cloud Dataflow,europe-west9,0.01866283700915708
+161,Compute Engine,europe-west6,0.017638728856910563
+163,Compute Engine,global,0.016619050781469084
+194,Networking,europe-west6,0.016394207426810165
+116,Cloud SQL,europe-west1,0.016134802052376464
+191,Networking,europe-west1,0.016129793286608827
+108,Cloud Run,europe-west9,0.015920429395895584
+137,Cloud Storage,europe-west1,0.01577605085787238
+134,Cloud Storage,europe,0.015479479258923508
+143,Cloud Storage,us,0.01489777544399739
+15,BigQuery Reservation API,europe-west1,0.013596139158924233
+192,Networking,europe-west3,0.01338578800990905
+189,Networking,europe-north2,0.01337561406160193
+29,Cloud DNS,europe-west9-a,0.012790400461803133
+115,Cloud SQL,europe-north1,0.012554390124442833
+140,Cloud Storage,europe-west4,0.012477718916906968
+136,Cloud Storage,europe-north1,0.011357212768474529
+119,Cloud SQL,europe-west9,0.010792690384977982
+35,Cloud Dialogflow API,europe-west1,0.010595623287267849
+31,Cloud DNS,europe-west9-c,0.01044958980681742
+142,Cloud Storage,global,0.010406414327705518
+30,Cloud DNS,europe-west9-b,0.009849881570150668
+128,Cloud Speech API,eu,0.009664825333338718
+195,Networking,europe-west9,0.009214433050768368
+193,Networking,europe-west4,0.009073103081287998
+121,Cloud Scheduler,europe-central2,0.008574635994883922
+141,Cloud Storage,europe-west9,0.007459736084524737
+188,Networking,europe-north1,0.007128719639096156
+126,Cloud Scheduler,us-central1,0.006360627306527553
+146,Cloud Trace,us-east1,0.0062398194731989425
+154,Compute Engine,europe-north2,0.006017016563376232
+130,Cloud Speech API,europe-west4,0.005999432651176952
+124,Cloud Scheduler,europe-west3,0.0052294869471887035
+39,Cloud Key Management Service (KMS),europe-central2,0.004915628809644118
+155,Compute Engine,europe-southwest1,0.004907454743025427
+132,Cloud Storage,eu,0.004787875142180381
+135,Cloud Storage,europe-central2,0.004647244778917581
+217,Vertex AI,europe-west9,0.004444185584339356
+213,Vertex AI,europe-north1,0.004268565825628008
+123,Cloud Scheduler,europe-west2,0.003959622122766993
+66,Cloud Monitoring,europe-west2,0.003903143786872049
+203,Secret Manager,europe-central2,0.0038683600466963416
+122,Cloud Scheduler,europe-west1,0.0037903029310410717
+168,Gemini API,global,0.0033930221716370126
+44,Cloud Key Management Service (KMS),europe-west3,0.0033842121408738505
+120,Cloud Scheduler,asia-northeast1,0.003355313073378157
+45,Cloud Key Management Service (KMS),europe-west4,0.0029805062121064634
+125,Cloud Scheduler,europe-west6,0.002771819131048937
+185,Networking,asia-east2,0.0026360896690493683
+42,Cloud Key Management Service (KMS),europe-west1,0.002385398835082377
+207,Secret Manager,europe-west3,0.001890812776029488
+40,Cloud Key Management Service (KMS),europe-north1,0.0017127391490868208
+17,Certificate Authority Service,europe-west1,0.001624435945489782
+129,Cloud Speech API,europe-west3,0.0015409375229583186
+172,Identity Platform,us-east1,0.0015368274647920227
+208,Secret Manager,europe-west4,0.0013393697778963688
+47,Cloud Key Management Service (KMS),europe-west9,0.0012618637002256862
+205,Secret Manager,europe-west1,0.0012523902866870091
+89,Cloud Pub/Sub,europe-west1,0.0011958403243978188
+92,Cloud Pub/Sub,europe-west3,0.0009707409988692541
+210,Secret Manager,europe-west9,0.0008886346984501463
+91,Cloud Pub/Sub,europe-west2,0.000685962437631065
+101,Cloud Pub/Sub,us-east4,0.0006601100563711292
+96,Cloud Pub/Sub,europe-west9,0.0006398241436920317
+150,Compute Engine,eu,0.0006331570006487716
+144,Cloud TPU,europe-west4,0.0005671643330787476
+151,Compute Engine,europe,0.0005465061094491004
+90,Cloud Pub/Sub,europe-west12,0.0005394489505706535
+100,Cloud Pub/Sub,us-east1,0.0005192133188074819
+206,Secret Manager,europe-west2,0.00044942107793425045
+173,Identity Platform,us-east7,0.00041653119311873827
+99,Cloud Pub/Sub,us-central2,0.00041556411514986696
+93,Cloud Pub/Sub,europe-west4,0.0003605906376861417
+171,Identity Platform,us-central2,0.0003592162390798255
+157,Compute Engine,europe-west12,0.00029469555531083435
+84,Cloud Pub/Sub,australia-southeast1,0.0002927313286829725
+158,Compute Engine,europe-west2,0.0002810211948640909
+85,Cloud Pub/Sub,australia-southeast2,0.00026199454956610534
+98,Cloud Pub/Sub,us-central1,0.00023862685403964941
+211,Translate,global,0.0001999200489730181
+103,Cloud Pub/Sub,us-west3,0.00019761340513863902
+165,Confidential Computing,europe-west9,0.0001874697247205633
+81,Cloud Pub/Sub,asia-northeast1,0.00018192980155620737
+82,Cloud Pub/Sub,asia-northeast2,0.0001809789412015858
+46,Cloud Key Management Service (KMS),europe-west8,0.00013794880386227437
+43,Cloud Key Management Service (KMS),europe-west10,0.00012384017472549395
+97,Cloud Pub/Sub,northamerica-northeast1,7.081784655714227e-05
+41,Cloud Key Management Service (KMS),europe-southwest1,7.064851138058895e-05
+164,Confidential Computing,europe-west1,6.764664772660981e-05
+170,Identity Platform,us-central1,5.581548879661132e-05
+209,Secret Manager,europe-west8,5.217738163701123e-05
+204,Secret Manager,europe-southwest1,4.716630337289843e-05
+69,Cloud Monitoring,europe-west6,4.5706227989774235e-05
+88,Cloud Pub/Sub,europe-southwest1,2.8918594504761853e-05
+138,Cloud Storage,europe-west2,2.212852537825856e-05
+86,Cloud Pub/Sub,europe-central2,2.1395619143164436e-05
+102,Cloud Pub/Sub,us-west1,1.9498207504850314e-05
+64,Cloud Monitoring,europe-west10,1.4160539350503932e-05
+70,Cloud Monitoring,europe-west8,5.198841510646352e-06
+166,Custom Search,global,4.998404827661055e-06
+95,Cloud Pub/Sub,europe-west8,4.802506158207366e-06
+87,Cloud Pub/Sub,europe-north1,3.971377027086018e-06
+83,Cloud Pub/Sub,asia-southeast1,3.0818663516008505e-06
+65,Cloud Monitoring,europe-west12,2.7416181972783015e-06
+80,Cloud Pub/Sub,africa-south1,2.581287101536209e-06
+62,Cloud Monitoring,europe-southwest1,2.4429134671782595e-06
+73,Cloud Monitoring,me-west1,1.2240395840190232e-06
+94,Cloud Pub/Sub,europe-west6,1.0558216521379936e-06
+219,Vertex AI,us-east7,5.576020039214531e-07
+61,Cloud Monitoring,europe-north2,4.3508547652153975e-07
+72,Cloud Monitoring,me-central2,3.4854008494100994e-07
+78,Cloud Monitoring,us-east5,2.3080407410528186e-07
+220,Vertex AI Search,europe-west1,0.0

@@ -1,0 +1,166 @@
+,sku_description,sku_Unit,sku_Costatlist_by_sku,sku_Usage_by_sku
+142,Prometheus Samples Ingested,requests,81922.79826748921,1540375434002.9097
+131,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,requests,12503.707063745956,429318.1483760642
+130,Network Intelligence Center Network Analyzer Resource Hours,requests,12337.385622784386,414876.22842587973
+152,Regional Standard Class A Operations,requests,11707.611002933934,2232441356.506022
+160,Tier 2 Monthly Active Users,requests,10972.818356735277,567909.9374743225
+129,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,requests,9056.790680424177,408330.9512177348
+24,Cloud Firestore Read Ops,requests,8729.224744469131,15549273182.147758
+75,Gemini 2.5 Pro Text Input (Long) - Predictions,requests,4088.4597410465703,1149418371.3581612
+76,Gemini 2.5 Pro Text Input - Predictions,requests,2836.9669227591503,2358656438.704514
+12,AI Pipeline job: Managed Pipeline job count,requests,2164.7935260052163,42.30095066408461
+123,Monitoring API Requests,requests,2044.660883452473,66704695.87306105
+80,Gemini 2.5 Pro Thinking Text Output - Predictions,requests,1999.7586524424894,162645765.5955871
+132,Networking Cloud Armor Requests,requests,1869.6014719053005,2414671628.129161
+139,Neural Translation Model Predictions In Translation V3,requests,1744.3871285952464,70349609.65759015
+46,Gemini 1.5 Pro Text Input - Predictions,requests,1531.198713731286,4646438485.012918
+141,Operations,requests,1458.7794248551315,368255989.311849
+63,Gemini 2.5 Flash GA Thinking Text Output - Predictions,requests,1414.5851726400906,711533384.5685474
+126,Multi-Region Standard Class A Operations,requests,1346.005273194823,121248875.17877649
+78,Gemini 2.5 Pro Text Output - Predictions,requests,1311.6830779784766,118947804.34902948
+61,Gemini 2.5 Flash GA Text Output (Thinking On) - Predictions,requests,1185.616388462562,493807369.6720004
+113,Imagen 3 Generation (output),requests,1109.9261773255632,2631.801072407498
+155,Secret access operations,requests,1046.2429179398084,63536089.589017175
+52,Gemini 2.0 Flash Text Input - Predictions,requests,868.1335915586782,5918536135.134931
+119,Jobs,requests,722.7379436568297,17468.007063054643
+59,Gemini 2.5 Flash GA Text Input - Predictions,requests,651.2294386850684,2046586979.8256826
+34,DNS Query (port 53),requests,578.7736874670861,120307604.15430546
+45,Gemini 1.5 Pro Text Input (Long) - Predictions,requests,506.3399990540368,776083828.6228609
+153,Regional Standard Class B Operations,requests,485.86507649007103,1185647433.1817718
+48,Gemini 1.5 Pro Text Output - Predictions,requests,481.11198961647244,368864240.569901
+154,Requests,requests,464.02264127711607,1160182455.7610438
+51,Gemini 2.0 Flash Text Input (Long) - Predictions,requests,453.6185693934715,3031182362.5325656
+124,Monitoring Uptime Checks,requests,423.38023107723353,1838562.8600111508
+157,Synthetic Monitor Executions,requests,405.5197619445594,2365.985963072392
+10, Gemini 2.5 Pro Input Text Caching,requests,347.7078104059872,1685807330.0055518
+11, Gemini 2.5 Pro Input Text Caching (Long),requests,324.3477439201527,1275496579.4605966
+54,Gemini 2.0 Flash Text Output - Predictions,requests,293.89269715532487,436428178.34325653
+58,Gemini 2.5 Flash GA Text Input (Long) - Predictions,requests,287.8039824546698,983126138.9826715
+138,Neural Translation Model Predictions,requests,287.5168397111227,12987234.521108273
+77,Gemini 2.5 Pro Text Output (Long) - Predictions,requests,176.34385443848117,12258873.92731758
+33,Cryptographic operations with a software symmetric key,requests,169.2428156524854,31126324.758490987
+30,Cloud Firestore Read Ops Warsaw (named databases),requests,124.32372403925586,323340863.3645195
+150,Regional Nearline Class A Operations,requests,111.26399675026907,10161999.153506694
+69,Gemini 2.5 Flash Lite Text Input - Predictions,requests,84.25246236579702,872358141.3094966
+127,Multi-Region Standard Class B Operations,requests,80.50540210272612,198795099.9054649
+79,Gemini 2.5 Pro Thinking Text Output (Long) - Predictions,requests,77.98177384132845,6492035.253185704
+104,GenerateContent input token count for Gemini 1.5 Pro when input is longer than 128k tokens,requests,77.01586384655138,31420286.025747105
+117,Internal Steps,requests,73.6666451833267,5614528.368392601
+4, Gemini 2.5 Flash GA Input Text Caching,requests,73.37129100832367,1673788302.9090192
+148,Regional HNS Standard Class A Operations,requests,68.68976328510188,9044139.200941868
+162,Veo 3 Audio Video Generation,requests,68.16572445181859,131.8034925548405
+60,Gemini 2.5 Flash GA Text Output (Thinking On and Long) - Predictions,requests,53.44110749371285,18786246.629394855
+105,GenerateContent input token count for Gemini 1.5 Pro when input is up to 128k tokens,requests,50.66829462275737,38861281.80477453
+44,Gemini 1.5 Pro Image Input - Predictions,requests,47.859964774070484,89764.23039307796
+62,Gemini 2.5 Flash GA Thinking Text Output (Long) - Predictions,requests,44.83797394149932,16972015.794954948
+0, Gemini 2.0 Flash Image Input - Predictions,requests,43.38663509859531,319038182.233799
+40,Gemini 1.5 Flash Text Input - Predictions,requests,40.67571484219629,2414723727.750914
+161,Veo 24fps generation output,requests,35.84056504789913,32.51095211744093
+128,Network Intelligence Center Connectivity Tests Runs,requests,29.257663525828175,212.76617104098824
+37,Embeddings for Text - Predictions,requests,27.497840869829943,1205293226.140437
+42,Gemini 1.5 Flash Text Output - Predictions,requests,27.26378778251596,347490987.4373697
+21,Cloud Firestore Entity Writes Paris,requests,26.705626127323256,27732694.031318642
+99,Generate content output token count Gemini 2.5 Pro short output text,requests,26.01216615723824,2897839.986050352
+134,Networking Cloud Cdn Cache Lookups,requests,25.75749212284182,33044796.461924773
+84,Gemini Pro Text Input - Predictions,requests,23.965339217554337,182589382.91900605
+16,BidiGenerateContent text input token count for Gemini 2.5 Flash 001,requests,22.52763864520746,48786474.00003389
+15,BidiGenerateContent text input token count for Gemini 2.0 Flash Live,requests,20.808693338757195,66547340.222991765
+74,Gemini 2.5 Pro Image Input - Predictions,requests,18.72358018874782,19791141.968851604
+70,Gemini 2.5 Flash Lite Text Output - Predictions,requests,13.147371149787615,30062203.807625026
+85,Gemini Pro Text Output - Predictions,requests,13.14734865026437,31594136.270612862
+31,Cloud Run Functions Invocations,requests,12.612846617280464,47928731.153310075
+38,Firewall Insights evaluation charge per rule after initial run,requests,12.146290405893286,58.0774189858587
+102,GenerateContent input token count for Gemini 1.5 Flash when input is longer than 128k tokens,requests,11.463540698427442,64180527.233151436
+164,reCAPTCHA Create Assessment Requests,requests,10.490275202587313,11891.927236257688
+144,Regional Archive Class A Operations,requests,10.185910822803615,132118.78758760128
+110,GenerateContent text input token count for Gemini 2.0 Flash,requests,10.153851167264715,136036518.89744216
+125,Multi-Region Nearline Class A Operations,requests,10.06964750045741,293786.8255156778
+53,Gemini 2.0 Flash Text Output (Long) - Predictions,requests,8.968939316749573,16037580.669028495
+109,GenerateContent output token count for Gemini 1.5 Pro when input is up to 128k tokens,requests,8.747133591768215,2041927.158826646
+39,Gemini 1.5 Flash Text Input (Long) - Predictions,requests,7.9878890228397035,208628401.97948337
+111,GenerateContent text output token count for Gemini 2.0 Flash,requests,7.881701099724648,18533005.717911255
+49,Gemini 2.0 Flash Audio Input - Predictions,requests,7.500654159211221,6106085.99348464
+87,Generate content cached input token count gemini 2.5 pro preview long input,requests,7.480214737059749,9025719.357863624
+47,Gemini 1.5 Pro Text Output (Long) - Predictions,requests,7.417572510586814,2814849.247354192
+91,Generate content input token count Gemini 2.5 Pro input audio,requests,7.058119749812239,3721078.555174258
+5, Gemini 2.5 Flash GA Input Text Caching (Long),requests,6.367612755400389,212768097.8519235
+151,Regional Nearline Class B Operations,requests,5.6317713966861715,6289777.03316823
+149,Regional HNS Standard Class B Operations,requests,5.512420927022577,11397465.326816903
+27,Cloud Firestore Read Ops Frankfurt,requests,5.474451884764238,31156503.80856421
+89,Generate content input token count Gemini 2.5 Pro Experimental long input text,requests,4.8850362574374895,2764954.7933312613
+100,Generate content output token count gemini 2.5 flash short input text,requests,4.823132633604937,1736189.268702516
+57,Gemini 2.5 Flash GA Image Input - Predictions,requests,4.451522166677434,11099937.509026373
+143,Queries,requests,4.322986558258965,1414.1668030267174
+122,Large Text Embedding Model - Predictions,requests,4.114736136028163,28534455.016527716
+114,Imagen 4 Generation (output),requests,3.990188732940975,73.27776182626451
+90,Generate content input token count Gemini 2.5 Pro Experimental short input text,requests,3.455076293713809,3207174.340558492
+101,GenerateContent audio input token count for Gemini 2.0 Flash,requests,3.43893984278508,4222327.482690649
+73,Gemini 2.5 Pro Image Input (Long) - Predictions,requests,3.2997946691724684,1399551.1701687297
+7, Gemini 2.5 Flash Lite Input Text Caching,requests,2.742271610126121,129059943.56024669
+133,Networking Cloud Armor Requests Regional,requests,2.6497256835525396,4141995.832605427
+55,Gemini 2.5 Flash GA Audio Input - Predictions,requests,2.5432159910005403,2156612.0016517793
+159,Text query operation for interacting with Dialogflow CX agents,requests,2.5236076282088407,172.05938651848498
+20,Cloud Firestore Entity Writes,requests,2.213429105729433,2564253.113327937
+103,GenerateContent input token count for Gemini 1.5 Flash when input is up to 128k tokens,requests,1.9241751710610069,24026405.717624635
+118,Issued Certificate Count (Enterprise),requests,1.6545741867603072,3.455118799444989
+108,GenerateContent output token count for Gemini 1.5 Pro when input is longer than 128k tokens,requests,1.6153897729749616,151583.6854098954
+156,Spans ingested,requests,1.4139927510515868,11781279.921196397
+96,Generate content input token count gemini 2.5 flash short input text,requests,1.4023967717444537,3292969.588531117
+92,Generate content input token count Gemini 2.5 Pro short input text,requests,1.3461685525877585,1263417.2823605337
+14,BidiGenerateContent audio input token count for Gemini 2.5 Flash 001,requests,1.1187179511515872,366943.6006378039
+88,Generate content cached input token count gemini 2.5 pro preview short input,requests,1.0852769065311416,4528638.581466326
+107,GenerateContent output token count for Gemini 1.5 Flash when input is up to 128k tokens,requests,0.930754401848862,2845355.4944257163
+146,Regional Coldline Class A Operations,requests,0.9301722226535689,15917.023494117177
+98,Generate content output token count Gemini 2.5 Pro Experimental short input text,requests,0.9265097457619124,96585.52360526382
+23,Cloud Firestore Entity Writes Warsaw (named databases),requests,0.9067313063499866,1078738.2166833375
+28,Cloud Firestore Read Ops Paris,requests,0.8671895655992716,8542778.847601749
+8, Gemini 2.5 Pro Input Image Caching,requests,0.8339922314312072,2930670.0907033766
+13,BidiGenerateContent audio input token count for Gemini 2.0 Flash Live,requests,0.8040963363932505,427229.7260478634
+135,Networking Cloud DNS Routing Policy Query,requests,0.7069652640698333,64508.32258854249
+83,Gemini 3.0 Pro Text Output - Predictions,requests,0.6712135970957918,49824.78049411846
+65,Gemini 2.5 Flash Ga Thinking Text Output - Predictions,requests,0.6075835567226845,377812.7666046631
+18,BidiGenerateContent text output token count for Gemini 2.5 Flash 001,requests,0.5789928736081474,334126.88082124724
+112,HSM symmetric cryptographic operations,requests,0.3880244830961603,15459.579420781445
+136,Networking Cloud Load Balancing Features User Defined Header,requests,0.3626573942567996,400294.2479242247
+140,Number of queries with enterprise web grounding.,requests,0.3195941580209952,6.153337202734891
+137,Networking Service Directory API Calls,requests,0.3087471485796756,89677.40211487662
+29,Cloud Firestore Read Ops Paris (named databases),requests,0.2835891209424395,1044871.8317157095
+32,Count of samples for Lyria2 music generation model,requests,0.2677613833064555,4.950006511905768
+97,Generate content output token count Gemini 2.5 Pro Experimental long input text,requests,0.2630540476084737,16507.141147887378
+41,Gemini 1.5 Flash Text Output (Long) - Predictions,requests,0.2593044298455607,1738141.4346733452
+17,BidiGenerateContent text output token count for Gemini 2.0 Flash Live,requests,0.2344611250651199,202095.31149361996
+6, Gemini 2.5 Flash Input Audio Caching ,requests,0.2084421603347083,1172060.5882312916
+145,Regional Archive Class B Operations,requests,0.20482613059161298,2452.0082515629956
+35,Dual-Region Standard Class A Operations,requests,0.1820242257284803,10601.712961808558
+2, Gemini 2.5 Flash GA Input Image Caching,requests,0.1745838922707473,3379475.884995511
+147,Regional Coldline Class B Operations,requests,0.1741778668991262,17077.078471983747
+106,GenerateContent output token count for Gemini 1.5 Flash when input is longer than 128k tokens,requests,0.1604340614572878,324800.2589569686
+64,Gemini 2.5 Flash Ga Text Output (Thinking On and Long) - Predictions,requests,0.1596956740160413,45793.57650636785
+68,Gemini 2.5 Flash Lite Image Input - Predictions,requests,0.1458706069749781,1251888.2762196017
+115,Imagen for Image Generation (output),requests,0.1195730168569332,6.221111224348857
+158,Text interactions with Vertex AI Conversation - Chat Experience,requests,0.1175195515360759,7.86582459708944
+25,Cloud Firestore Read Ops (named databases),requests,0.1145156321791719,217667.56540460527
+66,Gemini 2.5 Flash Image Output - Predictions,requests,0.1062132210819097,3081.315653864307
+56,Gemini 2.5 Flash GA Image Input (Long) - Predictions,requests,0.1028267382572972,346260.6696562344
+94,Generate content input token count gemini 2.5 flash lite short input text,requests,0.0996973731695848,873470.7434652799
+43,Gemini 1.5 Pro Image Input (Long) - Predictions,requests,0.0982185043604305,123.90049510768132
+82,Gemini 3.0 Pro Text Input - Predictions,requests,0.0980708250312805,43647.99539511544
+93,Generate content input token count gemini 2.5 flash lite long input text,requests,0.0884588984880505,726463.6997873452
+95,Generate content input token count gemini 2.5 flash long input text,requests,0.0662984798470284,357041.27463990706
+1, Gemini 2.0 Flash Input Text Caching,requests,0.0631844591727828,1837846.9029958977
+67,Gemini 2.5 Flash Lite Audio Input - Predictions,requests,0.0620380968369214,126431.14130190368
+50,Gemini 2.0 Flash Image Input (Long) - Predictions,requests,0.052619550773886095,291222.1965222594
+9, Gemini 2.5 Pro Input Image Caching (Long),requests,0.0481329724244951,159258.99648581134
+116,Instant Snapshot operations in all regions,requests,0.0442877752194983,1.4865940620140288
+121,LLM Grounding Web Search - Predictions,requests,0.0425547800909742,0.9211315408000642
+19,Cloud Firestore Entity Deletes,requests,0.0425339577029062,289343.48760640743
+26,Cloud Firestore Read Ops Belgium,requests,0.0392921695528845,415199.0706392553
+3, Gemini 2.5 Flash GA Input Image Caching (Long),requests,0.0348574119411613,752382.1413239507
+86,Generate content cached input token count gemini 2.5 flash input short text,requests,0.0305592141588181,848537.9825451288
+36,Dual-Region Standard Class B Operations,requests,0.0253908335065604,51165.3077562968
+163,Vertex AI Search: Search API Request Count - LLM Add-on,requests,0.0216804659455242,3.716210293969291
+120,LB connections using large TLS keys,requests,0.0135103118663102,25215.35536263373
+71,Gemini 2.5 Flash Lite Thinking Text Output - Predictions,requests,0.0132325934029181,45344.40419882461
+72,Gemini 2.5 Flash Thinking Text Output - Predictions,requests,0.0126306381592009,2831.6652680073885
+81,Gemini 3.0 Pro Image Input - Predictions,requests,0.010166544212437,5443.241611602727
+22,Cloud Firestore Entity Writes Paris (named databases),requests,0.0101637960778782,14345.719768468618

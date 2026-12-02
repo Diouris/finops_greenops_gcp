@@ -1,0 +1,1433 @@
+,sku_description,cloud_location,carbon_intensity_mean
+1347,Vended Logs Storage,us,5.815571753773648
+110,CPU Allocation Time (Always-on CPU) in europe-west1,europe-west1,4.203536949320269
+722,Memory Allocation Time (Always-on CPU) in europe-west3,europe-west3,2.3155464622588506
+111,CPU Allocation Time (Always-on CPU) in europe-west3,europe-west3,2.31554646225885
+726,Memory Allocation Time (Jobs) in europe-west3,europe-west3,2.274678124771448
+1429,reCAPTCHA Create Assessment Requests,europe-west1,1.8689477814215885
+1063,Online/Batch Prediction N1 Predefined Instance Core running in EMEA for AI Platform or Vertex AI,europe-west1,1.2106642462681465
+1064,Online/Batch Prediction N1 Predefined Instance Ram running in EMEA for AI Platform or Vertex AI,europe-west1,1.2106642462681465
+115,CPU Allocation Time (Jobs) in europe-west3,europe-west3,1.1680329616094915
+107,CPU Allocation Time,europe-west1,0.9955328806894247
+114,CPU Allocation Time (Jobs) in europe-west1,europe-west1,0.9415948503568603
+729,Memory Allocation Time (tier 2),europe-west3,0.708319765645823
+118,CPU Allocation Time (tier 2),europe-west3,0.5369441699936935
+718,Memory Allocation Time,europe-west1,0.4671893081114497
+1065,Operations,europe-west1,0.4045194746998111
+1229,Spans ingested,us-east5,0.37896793694204695
+1423,Zonal Kubernetes Clusters,europe-central2-a,0.34605432135441483
+684,Log Retention cost,europe-central2,0.3058348279562369
+148,Cloud Firestore Zonal Backup Storage Frankfurt,europe-west3,0.2757497630499274
+518,Gemini 2.0 Flash Text Output - Predictions,europe-central2,0.272856149056193
+1168,Requests,europe-west1,0.2660393899360328
+473,GKE Enterprise,europe-central2-a,0.261278607405415
+981,Networking Cloud CDN Traffic Cache Data Transfer to China,global,0.2605852843459323
+689,Log Storage cost,us,0.25630751315832434
+1403,Virtual Clone usage,europe-west1,0.2374572608060087
+402,Default Backup SKU for VM (GCE and VMware) and File system data,europe-west1,0.22642184502499493
+1345,Vended Logs Storage,europe-west1,0.22618885521728616
+190,Cloud Run Network Internet Data Transfer Out Europe to Europe,europe-west1,0.21486626348155985
+1426,Zonal Kubernetes Clusters,europe-west3-a,0.19890735239522553
+445,Filestore Capacity Basic HDD (Standard) Frankfurt,europe-west3,0.19775787834505912
+685,Log Retention cost,europe-west1,0.19459090703759194
+725,Memory Allocation Time (Jobs) in europe-west1,europe-west1,0.17182768145787689
+77,BackupDR: Storage - In GCP - Long-Term - Standard - in europe-west1,europe-west1,0.1609006790688615
+73,BackupDR: Management - In GCP - GCE VM,europe-west1,0.1609006790688615
+75,BackupDR: Management - In GCP - Long-Term Retention,europe-west1,0.15545226608323318
+204,Cloud Run functions Memory (Request-based billing) in europe-central2,europe-central2,0.153456049321401
+199,Cloud Run functions CPU (Request-based billing) in europe-central2,europe-central2,0.15332069022262118
+853,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,asia-southeast2,0.1486935685363503
+875,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,asia-southeast2,0.1486935685363503
+1015,Networking Cloud VPN Tunnel Asiasoutheast2,asia-southeast2,0.1486935685363503
+451,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),asia-southeast2,0.1486935685363503
+864,Network Intelligence Center Network Analyzer Resource Hours,asia-southeast2,0.1486935685363503
+1007,Networking Cloud Nat Gateway Uptime,asia-southeast2,0.1486935685363503
+989,Networking Cloud NAT IP Usage,asia-southeast2,0.1486935685363503
+998,Networking Cloud Nat Data Processing,asia-southeast2,0.1486935685363503
+51,Autopilot Kubernetes Clusters,europe-central2,0.1479496914225479
+140,Cloud Firestore Read Ops Frankfurt,europe-west3,0.146762411604191
+401,DNS Query (port 53),us-central1,0.14649713233148692
+1346,Vended Logs Storage,europe-west9,0.14427777762014088
+449,Firewall Insights evaluation charge per rule after initial run,us-central1,0.1426554825070788
+1141,Regional Kubernetes Clusters,europe-west3,0.1395963276278711
+562,Gemini Pro Text Input - Predictions,us-central1,0.13668377819871402
+499,Gemini 1.5 Pro Text Input - Predictions,us-central1,0.13668377819871402
+167,Cloud Run Functions CPU Allocation Time in europe-central2,europe-central2,0.13471830599604595
+64,Autopilot Spot Pod CPU Requests (europe-west1),europe-west1,0.13059342848678152
+447,Filestore Capacity Zonal and High Scale Belgium,europe-west1,0.1280216360294595
+716,ManagedZone,us-central1,0.12754580972797608
+1418,Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west3,europe-west3,0.12594181513552735
+1422,Workbench Instances Storage for GCE usage - Standard Persistent Disk in europe-west3,europe-west3,0.12594181513552735
+364,Compute Flexible Committed Use Discounts - 3 Year,europe-central2,0.12272392129203294
+358,Compute Flexible Committed Use Discounts - 1 Year,europe-central2,0.12272392129203294
+74,BackupDR: Management - In GCP - GCE VM,europe-west9,0.11953577939012602
+444,Filestore Capacity Basic HDD (Standard) Belgium/Netherlands/Finland,europe-west1,0.11698006325883453
+1413,Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west4,europe-west4,0.116153538527595
+1419,Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west4,europe-west4,0.11615353852759498
+1406,Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west4,europe-west4,0.11615353852759498
+1412,Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west3,europe-west3,0.11405083327623791
+1405,Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west3,europe-west3,0.11405083327623791
+54,Autopilot L4 Premium (europe-west1),europe-west1,0.11389617519598137
+1274,Standard storage consumed by backups in Belgium,europe-west1,0.1138471601231369
+78,BackupDR: Storage - In GCP - Long-Term - Standard - in europe-west9,europe-west9,0.11380178315506126
+809,N2 Instance Ram running in Warsaw,europe-central2,0.11360042833307232
+802,N2 Instance Core running in Warsaw,europe-central2,0.11360042833307232
+68,Backup for GKE management in Belgium,europe-west1,0.11298140864527957
+629,Imagen for Image Generation (output),us-central1,0.11297824798052554
+940,Network Internet Data Transfer Out from Warsaw to Americas,europe-central2,0.11213183003525225
+66,Autopilot Spot Pod mCPU Requests (europe-west1),europe-west1,0.11064600339945985
+65,Autopilot Spot Pod Memory Requests (europe-west1),europe-west1,0.11064600339945983
+1353,Vertex AI: Online/Batch Prediction A3 Predefined Instance Core running in Netherlands,europe-west4,0.1092155972612876
+1354,Vertex AI: Online/Batch Prediction A3 Predefined Instance Ram running in Netherlands,europe-west4,0.1092155972612876
+1360,Vertex AI: Online/Batch Prediction Nvidia H100 80gb GPU running in Netherlands,europe-west4,0.1092155972612876
+764,Micro Instance with burstable CPU running in Warsaw,europe-central2,0.10812718821277499
+1364,Vertex AI: Ray on Vertex/Pipelines on N1 Predefined Instance Core running in EMEA,europe-west1,0.10786412590949446
+1366,Vertex AI: Ray on Vertex/Pipelines on Storage PD Capacity,europe-west1,0.10786412590949446
+1365,Vertex AI: Ray on Vertex/Pipelines on N1 Predefined Instance Ram running in EMEA,europe-west1,0.10786412590949446
+942,Network Internet Data Transfer Out from Warsaw to EMEA,europe-central2,0.10340949454173427
+1140,Regional Kubernetes Clusters,europe-west1,0.10263714394306522
+1302,Storage PD Capacity in Warsaw,europe-central2,0.10234859576881662
+349,Commitment - dollar based v1: GCE for 3 years,europe-central2,0.10210316969503096
+67,Autopilot T4 Premium (europe-west1),europe-west1,0.10151672506219571
+50,Autopilot Accelerator Memory Premium (europe-west1),europe-west1,0.10151672506219571
+49,Autopilot Accelerator CPU Premium (europe-west1),europe-west1,0.10151672506219571
+143,Cloud Firestore Read Ops Warsaw (named databases),europe-central2,0.10100763485321865
+58,Autopilot Pod Memory Requests (europe-west1),europe-west1,0.10069055272114313
+62,Autopilot SSD Pod Ephemeral Storage Requests (europe-west1),europe-west1,0.10067188487483231
+60,Autopilot Pod mCPU Requests (europe-west1),europe-west1,0.10066919528727336
+427,E2 Instance Core running in Warsaw,europe-central2,0.10042697578642443
+434,E2 Instance Ram running in Warsaw,europe-central2,0.10042697578642443
+338,Commitment - dollar based v1: GCE for 1 year,europe-central2,0.1003769895750185
+52,Autopilot Kubernetes Clusters,europe-west1,0.09987349927255859
+941,Network Internet Data Transfer Out from Warsaw to Apac(Excluding Korea and Indonesia),europe-central2,0.0983616230190582
+677,Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM with up to 1 GPU (GPU cost),europe-central2,0.09762572372750312
+396,Custom Instance Ram running in Warsaw,europe-central2,0.09762572372750312
+675,Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM (RAM cost),europe-central2,0.09762572372750312
+1062,Nvidia Tesla T4 GPU running in Warsaw,europe-central2,0.09762572372750312
+393,Custom Instance Core running in Warsaw,europe-central2,0.09762572372750312
+676,Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM with 18 to 49 VCPU (CPU cost),europe-central2,0.09762572372750312
+766,Monitoring API Requests,europe-west4,0.09709260532065693
+669,Licensing Fee for Red Hat Enterprise Linux 8 on VM with 9 to 127 VCPU,europe-central2,0.09671809690227637
+678,Licensing Fee for Windows Server 2019 Datacenter Edition (CPU cost),europe-central2,0.09671809690227637
+670,Licensing Fee for Red Hat Enterprise Linux 8 on VM with up to 8 VCPU,europe-central2,0.09671809690227637
+135,Cloud Firestore Entity Writes Warsaw (named databases),europe-central2,0.09394051710177793
+56,Autopilot Pod CPU Requests (europe-west1),europe-west1,0.09293841985811667
+55,Autopilot PD Balanced Premium (europe-west1),europe-west1,0.09281599606617577
+755,Metric Volume,europe-west1,0.09265905307222377
+771,Monitoring Uptime Checks,us-central1,0.09195269422921064
+1424,Zonal Kubernetes Clusters,europe-west1-b,0.08725413910767502
+1401,Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west3,europe-west3,0.08713642765394897
+1398,Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west3,europe-west3,0.08713642765394895
+446,Filestore Capacity Basic HDD (Standard) Paris,europe-west9,0.08464763950818596
+1139,Regional Kubernetes Clusters,europe-north1,0.08453563835614673
+448,Filestore Capacity Zonal and High Scale Paris,europe-west9,0.08443639624272353
+768,Monitoring Uptime Checks,asia-southeast1,0.08370612291403054
+799,N2 Instance Core running in Jakarta,asia-southeast2,0.08328164645506515
+903,Network Inter Region Data Transfer Out from Jakarta to Singapore,asia-southeast2,0.08328164645506515
+337,Commitment - dollar based v1: GCE for 1 year,asia-southeast2,0.08328164645506515
+806,N2 Instance Ram running in Jakarta,asia-southeast2,0.08328164645506515
+1298,Storage PD Capacity in Jakarta,asia-southeast2,0.08328164645506515
+348,Commitment - dollar based v1: GCE for 3 years,asia-southeast2,0.08328164645506515
+947,Network Vpn Internet Data Transfer Out from Jakarta to APAC,asia-southeast2,0.08328164645506515
+931,Network Internet Data Transfer Out from Jakarta to Apac(Excluding Korea and Indonesia),asia-southeast2,0.08328164645506515
+1066,Prometheus Samples Ingested,europe-central2,0.08245364438791873
+646,Internal Steps,europe-west1,0.0812812292008865
+1351,Vertex AI: Online/Batch Prediction A2 Instance Core running in Netherlands,europe-west4,0.08035198616787997
+1352,Vertex AI: Online/Batch Prediction A2 Instance Ram running in Netherlands,europe-west4,0.08035198616787996
+1362,Vertex AI: Online/Batch Prediction Nvidia Tesla A100 GPU running in Netherlands,europe-west4,0.08035198616787996
+696,Managed Notebooks CPU for GCE usage - N1 Highmem Cores in europe-west1,europe-west1,0.07946251152344001
+139,Cloud Firestore Read Ops Belgium,europe-west1,0.07842922584036931
+958,Networking Cloud Armor Enterprise Paygo: Protected Resource,us-central1,0.07783134592345523
+695,Managed Notebooks CPU Management Fee,europe-west1,0.07761252486776307
+1428,Zonal Kubernetes Clusters,europe-west9-b,0.07656173998407154
+178,Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west4,europe-west4,0.07483469654722105
+174,Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west4,europe-west4,0.07483469654722105
+108,CPU Allocation Time,europe-west9,0.07474158186983501
+1023,Networking Network Connectivity Center Spoke Hours VPC Network Spoke,global,0.07431473154331629
+1427,Zonal Kubernetes Clusters,europe-west9-a,0.07378996705230546
+1075,Prometheus Samples Ingested,europe-west4,0.07282910320111632
+1142,Regional Kubernetes Clusters,europe-west9,0.07225083835495272
+697,Managed Notebooks CPU for GCE usage - N1 Standard Cores in europe-west1,europe-west1,0.07206256490073226
+38,AlloyDB Instance RAM Usage in Paris,europe-west9,0.07190340527842015
+39,AlloyDB Instance vCPU Cores in Paris,europe-west9,0.07190340527842015
+37,AlloyDB Backup Storage in Paris,europe-west9,0.07190340527842014
+1060,Nvidia Tesla T4 GPU running in Frankfurt,europe-west3,0.07180916145043897
+169,Cloud Run Functions CPU Allocation Time in europe-west3,europe-west3,0.07180314700093353
+772,Monitoring Uptime Checks,us-east4,0.07106145184207943
+1171,Reservation Throughput Capacity Allocated Europe,europe-west1,0.07103099188589322
+1285,Storage Allocated Europe,europe-west1,0.07103099188589322
+1109,Regional External Application Load Balancer Outbound Data Processing for Frankfurt (europe-west3),europe-west3,0.07093480691748094
+757,Metric Volume,europe-west4,0.07055999380942048
+789,N1 Predefined Instance Ram running in Frankfurt,europe-west3,0.06990754228950002
+785,N1 Predefined Instance Core running in Frankfurt,europe-west3,0.06990754228950002
+728,Memory Allocation Time (tier 2),europe-central2,0.06912158971001098
+616,Idle Min-Instance CPU Allocation Time (tier 2),europe-central2,0.06912158971001098
+117,CPU Allocation Time (tier 2),europe-central2,0.06912158971001098
+621,Idle Min-Instance Memory Allocation Time (tier 2),europe-central2,0.06912158971001098
+617,Idle Min-Instance CPU Allocation Time (tier 2),europe-west3,0.06893991914134515
+622,Idle Min-Instance Memory Allocation Time (tier 2),europe-west3,0.06893991914134515
+1275,Standard storage consumed by backups in Paris,europe-west9,0.0682888924866105
+195,Cloud Run functions (1st Gen) CPU (Request-based billing),europe-west1,0.06824729982037034
+69,Backup for GKE management in Paris,europe-west9,0.06753833226675414
+185,Cloud Run Functions Memory Allocation Time in europe-west3,europe-west3,0.06730623366436234
+1361,Vertex AI: Online/Batch Prediction Nvidia L4 GPU running in Netherlands,europe-west4,0.06726921777914294
+1355,Vertex AI: Online/Batch Prediction G2 Predefined Instance Core running in Netherlands,europe-west4,0.06726921777914294
+1356,Vertex AI: Online/Batch Prediction G2 Predefined Instance Ram running in Netherlands,europe-west4,0.06726921777914294
+1086,Read-Write Replica for Enterprise Edition in Iowa (us-central1),us-central1,0.06692372709684156
+980,Networking Cloud CDN Traffic Cache Data Transfer to Asia,global,0.06642984608425799
+902,Network Inter Region Data Transfer Out from Hong Kong to Singapore,asia-east2,0.06612778995692861
+930,Network Internet Data Transfer Out from Hong Kong to Apac(Excluding Korea and Indonesia),asia-east2,0.06612778995692861
+336,Commitment - dollar based v1: GCE for 1 year,asia-east2,0.06612778995692861
+943,Network Vpn Inter Region Data Transfer Out from Hong Kong to Jakarta,asia-east2,0.06612778995692861
+798,N2 Instance Core running in Hong Kong,asia-east2,0.06612778995692861
+805,N2 Instance Ram running in Hong Kong,asia-east2,0.06612778995692861
+347,Commitment - dollar based v1: GCE for 3 years,asia-east2,0.06612778995692861
+1297,Storage PD Capacity in Hong Kong,asia-east2,0.0661277899569286
+626,Imagen 3 Generation (output),us-central1,0.0661075954532463
+929,Network Internet Data Transfer Out from Frankfurt to South America,europe-west3,0.06605485717426156
+469,G2 Instance Ram running in Frankfurt,europe-west3,0.06539254433579661
+1055,Nvidia L4 GPU running in Frankfurt,europe-west3,0.06539254433579661
+466,G2 Instance Core running in Frankfurt,europe-west3,0.06539254433579661
+1173,SSD backed Local Storage in Frankfurt,europe-west3,0.0653925443357966
+915,Network Inter Zone Data Transfer Out,europe-west3,0.06529506935778581
+956,Networking Cloud Armor Enterprise Paygo: Enrollment,us-central1,0.06496312246773296
+1176,SSD backed PD Capacity in Frankfurt,europe-west3,0.0645510886099464
+71,BackupDR: Management - In GCP - Cloud SQL -  in europe-west9,europe-west9,0.06454352790971542
+153,Cloud Load Balancer Forwarding Rule Additional for Warsaw (europe-central2),europe-central2,0.06401852270035924
+163,Cloud Run Functions (1st Gen) CPU Time,europe-west1,0.06398556579384103
+698,Managed Notebooks Disk for GCE usage - SSD Persistent Disk in europe-west1,europe-west1,0.06388061575471408
+703,Managed Notebooks GPU for GCE usage - T4 in europe-west1,europe-west1,0.06388061575471408
+702,Managed Notebooks GPU Standard Management Fee,europe-west1,0.06388061575471408
+596,Global External Application Load Balancer Inbound Data Processing for Warsaw (europe-central2),europe-central2,0.0636827022671208
+951,Networking Cloud Armor Enterprise Annual: Protected Resource,us-central1,0.06311424970542867
+797,N2 Instance Core running in Frankfurt,europe-west3,0.0627478534222327
+804,N2 Instance Ram running in Frankfurt,europe-west3,0.0627478534222327
+613,Idle Min-Instance CPU Allocation Time,europe-west1,0.06252485271614593
+618,Idle Min-Instance Memory Allocation Time,europe-west1,0.06252485271614591
+1074,Prometheus Samples Ingested,europe-west3,0.06221881933012964
+53,Autopilot Kubernetes Clusters,europe-west9,0.062164258593558785
+691,Long Term Logical Storage,us,0.061016287403754116
+1174,SSD backed Local Storage in Netherlands,europe-west4,0.06031764587544447
+19,A2 Instance Ram running in Netherlands,europe-west4,0.06031764587544446
+18,A2 Instance Core running in Netherlands,europe-west4,0.06031764587544446
+1057,Nvidia Tesla A100 80GB GPU running in Netherlands,europe-west4,0.06031764587544446
+403,Default Backup SKU for VM (GCE and VMware) and File system data,europe-west9,0.05988896601261807
+138,Cloud Firestore Read Ops (named databases),europe,0.059824210677737674
+196,Cloud Run functions (1st Gen) Memory (Request-based billing),europe-west1,0.059478630383164775
+720,Memory Allocation Time (Always-on CPU) in europe-central2,europe-central2,0.05934261016000373
+109,CPU Allocation Time (Always-on CPU) in europe-central2,europe-central2,0.05934261016000373
+984,Networking Cloud CDN Traffic Cache Data Transfer to Other,global,0.05927605173185922
+1292,Storage Machine Image in Netherlands,europe-west4,0.059218919797851495
+487,Gemini 1.5 Pro Image Input (Long) - Predictions,europe-west4,0.0590598757240402
+59,Autopilot Pod Memory Requests (europe-west9),europe-west9,0.058915126554857054
+61,Autopilot Pod mCPU Requests (europe-west9),europe-west9,0.058915126554857054
+63,Autopilot SSD Pod Ephemeral Storage Requests (europe-west9),europe-west9,0.05891441851837097
+1283,Static Ip Charge in Warsaw,europe-central2,0.05880038846356413
+1090,Redis Capacity Basic M1 Warsaw,europe-central2,0.058496827901143994
+1043,Networking Service Directory API Calls,europe-central2,0.05846500743277939
+1088,Redis Capacity Basic M1 Frankfurt,europe-west3,0.05828646889886894
+166,Cloud Run Functions (1st Gen) Memory Time,europe-west1,0.05789713343042211
+201,Cloud Run functions CPU (Request-based billing) in europe-west3,europe-west3,0.05786345797198197
+27,Active Physical Storage (EU),europe,0.05727634855646594
+756,Metric Volume,europe-west3,0.056875864672290485
+141,Cloud Firestore Read Ops Paris,europe-west9,0.05662835037205322
+687,Log Storage cost,europe-west1,0.05641384579295003
+374,Compute optimized Ram running in Frankfurt,europe-west3,0.05631419983993842
+371,Compute optimized Core running in Frankfurt,europe-west3,0.05631419983993842
+197,Cloud Run functions (1st Gen) Min Instance CPU (Request-based billing),europe-west1,0.056247960998807224
+198,Cloud Run functions (1st Gen) Min Instance Memory (Request-based billing),europe-west1,0.056247960998807224
+560,Gemini Pro Text Input - Predictions,europe-west4,0.055747349646405917
+564,Gemini Pro Text Output - Predictions,europe-west4,0.055747349646405917
+694,Long-Term Physical Storage (EU),europe,0.0555522223966792
+753,Metadata storage,us-central1,0.05500978699741655
+147,Cloud Firestore Zonal Backup Storage Belgium,europe-west1,0.05500339019872814
+304,Cloud SQL for PostgreSQL: Zonal - Small instance in Warsaw,europe-central2,0.05483252675484065
+680,Licensing Fee for Windows Server 2025 Datacenter Edition on VM,europe-west1,0.0545359876320053
+610,Hyperdisk Balanced Storage Pools Advanced Capacity - St. Ghislain,europe-west1,0.054535987632005296
+105,C4A Arm Instance Core running in Belgium,europe-west1,0.053196504860452076
+106,C4A Arm Instance Ram running in Belgium,europe-west1,0.053196504860452076
+647,Internal Steps,europe-west9,0.053125376911253144
+103,C3 Instance Ram running in Belgium,europe-west1,0.053031449852020664
+101,C3 Instance Core running in Belgium,europe-west1,0.053031449852020664
+422,E2 Instance Core running in Frankfurt,europe-west3,0.05287393402707739
+429,E2 Instance Ram running in Frankfurt,europe-west3,0.05287393402707739
+168,Cloud Run Functions CPU Allocation Time in europe-west1,europe-west1,0.0528640874613747
+1117,Regional External Passthrough Network Load Balancer Outbound Data Processing for Warsaw (europe-central2),europe-central2,0.05267376107913324
+250,Cloud SQL for MySQL: Zonal - Low cost storage in Warsaw,europe-central2,0.05252456413781959
+1415,Workbench Instances RAM for GCE usage - N2 Instance RAM in europe-west1,europe-west1,0.05250604519642169
+1408,Workbench Instances CPU for GCE usage - N2 Instance Cores in europe-west1,europe-west1,0.05250604519642168
+194,"Cloud Run Network Internet Data Transfer Out Intercontinental (Excl Oceania, Africa and China)",europe-west3,0.05246503985188038
+960,Networking Cloud Armor Policy Regional,europe-central2,0.05244621576663654
+975,Networking Cloud Armor Rule Regional,europe-central2,0.05244621576663654
+1038,Networking Private Service Connect Partner Select End Point,europe-central2,0.05244621576663654
+159,Cloud Load Balancer Forwarding Rule Minimum for Warsaw (europe-central2),europe-central2,0.05244621576663654
+1381,Vertex AI: Training/Pipelines on N2 Instance Ram running in Netherlands,europe-west4,0.05235748545282346
+1379,Vertex AI: Training/Pipelines on N2 Instance Core running in Netherlands,europe-west4,0.052357485452823455
+206,Cloud Run functions Memory (Request-based billing) in europe-west3,europe-west3,0.05191346739972411
+900,Network Inter Region Data Transfer Out from Frankfurt to Americas,europe-west3,0.051880597913730446
+132,Cloud Firestore Entity Writes,europe,0.051799519545563305
+86,Balanced PD Capacity in Warsaw,europe-central2,0.051662717934256586
+184,Cloud Run Functions Memory Allocation Time in europe-west1,europe-west1,0.05139444825572898
+164,Cloud Run Functions (1st Gen) Idle Min-Instance CPU Allocation Time,europe-west1,0.051106889263510126
+165,Cloud Run Functions (1st Gen) Idle Min-Instance Memory Allocation Time,europe-west1,0.051106889263510126
+1396,Vertex Colab Storage for GCE usage - Balanced Persistent Disk in europe-west1,europe-west1,0.0509021823304749
+1389,Vertex Colab CPU for GCE usage - G2 Instance Cores in europe-west1,europe-west1,0.0509021823304749
+1391,Vertex Colab GPU for GCE usage - L4 in europe-west1,europe-west1,0.050902182330474895
+1394,Vertex Colab RAM for GCE usage - G2 Instance Ram in europe-west1,europe-west1,0.050902182330474895
+721,Memory Allocation Time (Always-on CPU) in europe-west1,europe-west1,0.05085651336950188
+361,Compute Flexible Committed Use Discounts - 1 Year,europe-west3,0.050776073002167285
+474,Gemini 1.5 Flash Text Input (Long) - Predictions,europe-west1,0.050737059238535435
+1107,Regional External Application Load Balancer Forwarding Rule Minimum for Frankfurt (europe-west3),europe-west3,0.050585347316480705
+962,Networking Cloud Armor Policy Regional,europe-west3,0.050585347316480705
+977,Networking Cloud Armor Rule Regional,europe-west3,0.050585347316480705
+1191,Services CPU (Instance-based billing) in europe-central2,europe-central2,0.05051702800280816
+1201,Services Memory (Instance-based billing) in europe-central2,europe-central2,0.050517028002808155
+367,Compute Flexible Committed Use Discounts - 3 Year,europe-west3,0.050010425163156874
+191,Cloud Run Network Internet Data Transfer Out Europe to Europe,europe-west3,0.049787508964805285
+1254,Spot Preemptible N1 Predefined Instance Ram running in Netherlands,europe-west4,0.04966421242639653
+1252,Spot Preemptible N1 Predefined Instance Core running in Netherlands,europe-west4,0.04966421242639653
+291,Cloud SQL for PostgreSQL: Zonal - Low cost storage in Warsaw,europe-central2,0.04959566445334056
+1291,Storage Machine Image in Frankfurt,europe-west3,0.049130732663542946
+1296,Storage PD Capacity in Frankfurt,europe-west3,0.04900425299678179
+1019,Networking Data Transfer for advanced data networking,europe-west1,0.04893476234310136
+294,Cloud SQL for PostgreSQL: Zonal - Micro instance in Warsaw,europe-central2,0.048851196383268874
+762,Micro Instance with burstable CPU running in Frankfurt,europe-west3,0.04864266884438302
+173,Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west3,europe-west3,0.04850767837308421
+177,Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west3,europe-west3,0.04850767837308421
+320,Cloud SQL: Backups in Warsaw,europe-central2,0.04827591383775691
+129,Cloud Composer Database Storage (europe-west4).,europe-west4,0.04815713520179099
+123,Cloud Composer Compute Memory (europe-west4),europe-west4,0.04815713520179099
+1225,Small Cloud Composer Environment Fee (europe-west4).,europe-west4,0.04815713520179099
+125,Cloud Composer Compute Storage (europe-west4),europe-west4,0.04815713520179099
+127,Cloud Composer Compute mCPUs (europe-west4),europe-west4,0.04815713520179099
+1150,Regional Standard Class A Operations,europe-central2,0.04779805834087939
+765,Monitoring API Requests,europe-west1,0.04770113967011735
+189,Cloud Run Network Internet Data Transfer Out Europe to Europe,europe-central2,0.047655169483992364
+666,Large Cloud Composer Environment Fee (europe-west1).,europe-west1,0.0476539207319275
+672,Licensing Fee for Red Hat Enterprise Linux 9 on VM with 9 to 127 VCPU,europe-west1,0.04749207542162361
+1231,Spot Preemptible Compute optimized Ram running in EMEA,europe-west1,0.04739318203553098
+1230,Spot Preemptible Compute optimized Core running in EMEA,europe-west1,0.04739318203553098
+1214,Services Min Instance CPU Tier 2 (Request-based billing),europe-central2,0.047176279873596925
+1209,Services Memory Tier 2 (Request-based billing),europe-central2,0.04717627987359691
+1199,Services CPU Tier 2  (Request-based billing),europe-central2,0.04717627987359691
+1219,Services Min Instance Memory Tier 2 (Request-based billing),europe-central2,0.04717627987359691
+296,Cloud SQL for PostgreSQL: Zonal - RAM in Frankfurt,europe-west3,0.04708137015374593
+94,BigQuery Governance Netherlands (europe-west4),europe-west4,0.04691013631520373
+1130,Regional Internal Application Load Balancer Proxy Instance Charge for Warsaw (europe-central2),europe-central2,0.04678355733889485
+770,Monitoring Uptime Checks,southamerica-east1,0.046773421574348446
+440,External IP Charge on a Standard VM,europe-west1,0.04671703513702898
+1167,Requests,europe-central2,0.04667695583285668
+200,Cloud Run functions CPU (Request-based billing) in europe-west1,europe-west1,0.04663026702572783
+761,Micro Instance with burstable CPU running in EMEA,europe-west1,0.04638991217709437
+131,Cloud Firestore Entity Deletes,europe,0.04632884744236623
+299,Cloud SQL for PostgreSQL: Zonal - RAM in Warsaw,europe-central2,0.04598813303884813
+314,Cloud SQL for PostgreSQL: Zonal - vCPU in Warsaw,europe-central2,0.04598813303884811
+215,Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west4,europe-west4,0.04598135622678842
+211,Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west4,europe-west4,0.045981356226788415
+946,Network Vpn Internet Data Transfer Out from EMEA to EMEA,europe-west1,0.04597388661808692
+1036,Networking Private Service Connect Consumer End Point,us-central1,0.045565177617120506
+821,N4 Instance Ram running in Belgium,europe-west1,0.04539675416554051
+819,N4 Instance Core running in Belgium,europe-west1,0.04539675416554051
+262,Cloud SQL for MySQL: Zonal - Standard storage in Warsaw,europe-central2,0.04534653574008528
+343,Commitment - dollar based v1: GCE for 1 year,europe-west3,0.04534134197636313
+136,Cloud Firestore Point-in-time Recovery Storage,europe,0.04530188017786083
+566,General Data Transfer Networking Traffic for Google Cloud Cross Region/Inter Region within Europe,europe,0.04522525648723939
+354,Commitment - dollar based v1: GCE for 3 years,europe-west3,0.04505254361982578
+1169,Requests,europe-west3,0.04503279365655331
+137,Cloud Firestore Read Ops,europe,0.04489576074937761
+441,Extreme PD Capacity,europe-west1,0.04462165168928958
+442,Extreme PD IOPS,europe-west1,0.04462165168928958
+791,N2 Custom Extended Instance Ram running in EMEA,europe-west1,0.044621651689289575
+1172,SSD backed Local Storage,europe-west1,0.044621651689289575
+894,Network Inter Region Data Transfer Out from EMEA to Sao Paulo,europe-west1,0.04451888503556083
+773,Monitoring Uptime Checks,us-west1,0.044469904034860765
+928,Network Internet Data Transfer Out from Frankfurt to EMEA,europe-west3,0.04394277264137305
+390,Custom Extended Instance Ram running in EMEA,europe-west1,0.04387558437481091
+895,Network Inter Region Data Transfer Out from EMEA to Singapore,europe-west1,0.043865100469160104
+205,Cloud Run functions Memory (Request-based billing) in europe-west1,europe-west1,0.043759339946178456
+1313,Streaming Insert,europe,0.043679396727662426
+373,Compute optimized Ram running in EMEA,europe-west1,0.043661955249732695
+370,Compute optimized Core running in EMEA,europe-west1,0.043661955249732695
+1369,Vertex AI: Training/Pipelines on Compute optimized Core running in Netherlands,europe-west4,0.04361205949570527
+1370,Vertex AI: Training/Pipelines on Compute optimized Ram running in Netherlands,europe-west4,0.04361205949570526
+57,Autopilot Pod CPU Requests (europe-west9),europe-west9,0.04313973899734064
+1091,Redis Capacity Basic M3 Belgium,europe-west1,0.043066318957329486
+394,Custom Instance Ram running in EMEA,europe-west1,0.043034679052332186
+391,Custom Instance Core running in EMEA,europe-west1,0.042592215908339635
+1289,Storage Machine Image,europe-west1,0.04247046938165116
+144,Cloud Firestore Storage,europe,0.04239612937735198
+265,Cloud SQL for MySQL: Zonal - vCPU in Warsaw,europe-central2,0.04213881395663622
+505,Gemini 1.5 Pro Text Output - Predictions,europe-west4,0.04203712359751013
+497,Gemini 1.5 Pro Text Input - Predictions,europe-west4,0.04203712359751013
+1410,Workbench Instances GPU for GCE usage - T4 in europe-west1,europe-west1,0.04202531895171482
+690,Long Term Logical Storage,europe,0.04190892406356909
+431,E2 Instance Ram running in Netherlands,europe-west4,0.04179657701675788
+40,Analysis,europe,0.04174339931815567
+1226,Small Instance with 1 VCPU running in EMEA,europe-west1,0.041728711208705756
+769,Monitoring Uptime Checks,europe-west1,0.041716699957986846
+470,G2 Instance Ram running in Netherlands,europe-west4,0.0414830159379694
+467,G2 Instance Core running in Netherlands,europe-west4,0.0414830159379694
+24,Active Logical Storage,europe,0.04120611473248842
+424,E2 Instance Core running in Netherlands,europe-west4,0.04117895323476296
+1056,Nvidia L4 GPU running in Netherlands,europe-west4,0.0408649566978142
+213,Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west1,europe-west1,0.040818820952224104
+209,Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west1,europe-west1,0.040818820952224104
+181,Cloud Run Functions Invocations,europe-west3,0.0406968039613446
+614,Idle Min-Instance CPU Allocation Time,europe-west4,0.04036454142568592
+619,Idle Min-Instance Memory Allocation Time,europe-west4,0.04036454142568592
+1349,Veo 3 Audio Video Generation,us-central1,0.04035222346087362
+311,Cloud SQL for PostgreSQL: Zonal - vCPU in Frankfurt,europe-west3,0.04015007124399752
+207,Cloud Run functions Memory (Request-based billing) in europe-west4,europe-west4,0.040060422718540475
+133,Cloud Firestore Entity Writes Paris,europe-west9,0.03986531452458979
+815,N2D AMD Instance Core running in EMEA,europe-west1,0.03982213780444494
+817,N2D AMD Instance Ram running in EMEA,europe-west1,0.03982213780444494
+803,N2 Instance Ram running in EMEA,europe-west1,0.03962818419163218
+796,N2 Instance Core running in EMEA,europe-west1,0.03962818419163218
+890,Network Inter Region Data Transfer Out from EMEA to Las Vegas,europe-west1,0.03937993518117108
+256,Cloud SQL for MySQL: Zonal - RAM in Warsaw,europe-central2,0.03931929461066287
+146,Cloud Firestore Zonal Backup Storage,europe,0.03926248894817002
+1227,Spans ingested,us,0.03909034446729333
+463,G2 Custom Instance Core running in Netherlands,europe-west4,0.0390107789773486
+464,G2 Custom Instance Ram running in Netherlands,europe-west4,0.0390107789773486
+512,Gemini 2.0 Flash Text Input - Predictions,europe-west1,0.03887659684297329
+1165,Regional Storage PD Capacity,europe-west1,0.03875673331760931
+974,Networking Cloud Armor Rule,us-central1,0.03859641345081582
+959,Networking Cloud Armor Policy,us-central1,0.038573942483334483
+919,Network Internet Data Transfer Out from EMEA to Africa,europe-west1,0.03851400158774611
+886,Network Inter Region Data Transfer Out from EMEA to Americas,europe-west1,0.03834629587180909
+897,Network Inter Region Data Transfer Out from EMEA to Virginia,europe-west1,0.03831273961931688
+1008,Networking Cloud Nat Gateway Uptime,europe-central2,0.038283304376647426
+990,Networking Cloud NAT IP Usage,europe-central2,0.038283304376647426
+1393,Vertex Colab RAM for GCE usage - E2 Instance Ram in europe-west1,europe-west1,0.03806548046881291
+1387,Vertex Colab CPU for GCE usage - E2 Instance Cores in europe-west1,europe-west1,0.038065480468812904
+896,Network Inter Region Data Transfer Out from EMEA to Sydney,europe-west1,0.03796259182704929
+924,Network Internet Data Transfer Out from EMEA to Middle East,europe-west1,0.03788028256372316
+355,Commitment - dollar based v1: GCE for 3 years,europe-west4,0.0376482182240204
+368,Compute Flexible Committed Use Discounts - 3 Year,europe-west4,0.03758776213069739
+362,Compute Flexible Committed Use Discounts - 1 Year,europe-west4,0.03758776213069739
+418,E2 Custom Instance Ram running in EMEA,europe-west1,0.037469932656231386
+415,E2 Custom Instance Core running in EMEA,europe-west1,0.037469932656231386
+154,Cloud Load Balancer Forwarding Rule Minimum Global,us-central1,0.03744339170457045
+898,Network Inter Region Data Transfer Out from Finland to Americas,europe-north1,0.03742813901378814
+849,Network Data Transfer Out via Carrier Peering Network - EMEA Based,europe-west1,0.03741102551236545
+1421,Workbench Instances Storage for GCE usage - Standard Persistent Disk in europe-west1,europe-west1,0.03738129072386523
+999,Networking Cloud Nat Data Processing,europe-central2,0.037277277477221406
+180,Cloud Run Functions Invocations,europe-west1,0.03722324107342991
+1259,Spot Preemptible N2D AMD Instance Core running in EMEA,europe-west1,0.037162581736719186
+1260,Spot Preemptible N2D AMD Instance Ram running in EMEA,europe-west1,0.03716258173671918
+1092,Redis Capacity Standard M1 Belgium,europe-west1,0.03705173295200902
+920,Network Internet Data Transfer Out from EMEA to Americas,europe-west1,0.03698439151174916
+344,Commitment - dollar based v1: GCE for 1 year,europe-west4,0.03697636500334106
+1395,Vertex Colab RAM for GCE usage - N1 Instance Ram in europe-west1,europe-west1,0.036964171537532606
+1390,Vertex Colab CPU for GCE usage - N1 Instance Cores in europe-west1,europe-west1,0.036964171537532606
+1392,Vertex Colab GPU for GCE usage - T4 in europe-west1,europe-west1,0.0369641715375326
+1175,SSD backed PD Capacity,europe-west1,0.03694939126108321
+717,Medium Cloud Composer Environment Fee (europe-west1).,europe-west1,0.03692636144693781
+1058,Nvidia Tesla P100 GPU running in Netherlands,europe-west4,0.036846753016043225
+1045,Networking Service Directory Registered Resource,europe-central2,0.03678216135187093
+1022,Networking Network Connectivity Center Spoke Hours Router Appliance Spoke,europe-west1,0.03673614751551431
+793,N2 Custom Instance Core running in Paris,europe-west9,0.03671098399804722
+795,N2 Custom Instance Ram running in Paris,europe-west9,0.03671098399804722
+1070,Prometheus Samples Ingested,europe-west1,0.036693547528838744
+124,Cloud Composer Compute Storage (europe-west1),europe-west1,0.03652331195441554
+126,Cloud Composer Compute mCPUs (europe-west1),europe-west1,0.03652331195441554
+128,Cloud Composer Database Storage (europe-west1).,europe-west1,0.03652331195441554
+122,Cloud Composer Compute Memory (europe-west1),europe-west1,0.03652331195441554
+149,Cloud Load Balancer Forwarding Rule Additional Global,us-central1,0.03645277803801901
+783,N1 Predefined Instance Core running in EMEA,europe-west1,0.036407447431149716
+787,N1 Predefined Instance Ram running in EMEA,europe-west1,0.036407447431149716
+954,Networking Cloud Armor Enterprise Paygo: Data Processing Fee for Network DDoS Protection,europe-west1,0.036158753025607
+925,Network Internet Data Transfer Out from EMEA to South America,europe-west1,0.03610344375657302
+913,Network Inter Zone Data Transfer Out,europe-north1,0.036055455620279384
+788,N1 Predefined Instance Ram running in Finland,europe-north1,0.036055455620279384
+350,Commitment - dollar based v1: GCE for 3 years,europe-north1,0.036055455620279384
+784,N1 Predefined Instance Core running in Finland,europe-north1,0.036055455620279384
+339,Commitment - dollar based v1: GCE for 1 year,europe-north1,0.036055455620279384
+214,Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west3,europe-west3,0.03601975097522198
+210,Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west3,europe-west3,0.03601975097522198
+679,Licensing Fee for Windows Server 2022 Datacenter Edition on VM,europe-west1,0.03595169404570935
+892,Network Inter Region Data Transfer Out from EMEA to Netherlands,europe-west1,0.03592366209005409
+1224,Small Cloud Composer Environment Fee (europe-west1).,europe-west1,0.035893748980872595
+923,Network Internet Data Transfer Out from EMEA to EMEA,europe-west1,0.035809457120906454
+1425,Zonal Kubernetes Clusters,europe-west1-d,0.03580162723269729
+495,Gemini 1.5 Pro Text Input - Predictions,europe-west1,0.03571421410139616
+503,Gemini 1.5 Pro Text Output - Predictions,europe-west1,0.03571421410139616
+171,Cloud Run Functions CPU Allocation Time in europe-west9,europe-west9,0.035684587671872416
+1102,Regional Balanced PD Capacity in Netherlands,europe-west4,0.03550510697024979
+1087,Redis Capacity Basic M1 Belgium,europe-west1,0.035211071493866576
+914,Network Inter Zone Data Transfer Out,europe-west1,0.035145114587077746
+490,Gemini 1.5 Pro Image Input - Predictions,europe-west4,0.03512419707677644
+921,Network Internet Data Transfer Out from EMEA to Australia,europe-west1,0.03473363676414468
+522,Gemini 2.0 Flash Text Output - Predictions,us-central1,0.0346994050502542
+515,Gemini 2.0 Flash Text Input - Predictions,us-central1,0.0346994050502542
+421,E2 Instance Core running in EMEA,europe-west1,0.03469316362724494
+428,E2 Instance Ram running in EMEA,europe-west1,0.034670726909164756
+888,Network Inter Region Data Transfer Out from EMEA to Dallas,europe-west1,0.03465479141294226
+99,C2D AMD Instance Core running in EMEA,europe-west1,0.034612490986362515
+100,C2D AMD Instance Ram running in EMEA,europe-west1,0.034612490986362515
+452,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-central2,0.03460560467273769
+705,ManagedZone,europe-west1-c,0.03457942659779392
+1400,Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west1,europe-west1,0.034555700429981254
+1397,Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west1,europe-west1,0.034555700429981254
+1276,Static Ip Charge,europe-west1,0.03449574908267909
+891,Network Inter Region Data Transfer Out from EMEA to Madrid,europe-west1,0.03448528842375725
+686,Log Retention cost,europe-west9,0.03447040168408095
+1295,Storage PD Capacity in Finland,europe-north1,0.03444465298525515
+493,Gemini 1.5 Pro Text Input (Long) - Predictions,europe-west4,0.03421329030266658
+811,N2D AMD Custom Instance Core running in EMEA,europe-west1,0.034056928462477286
+813,N2D AMD Custom Instance Ram running in EMEA,europe-west1,0.03405692846247728
+203,Cloud Run functions CPU (Request-based billing) in europe-west9,europe-west9,0.03395744247640934
+81,Balanced PD Capacity in Frankfurt,europe-west3,0.03394606527670109
+366,Compute Flexible Committed Use Discounts - 3 Year,europe-west1,0.033889954664005545
+360,Compute Flexible Committed Use Discounts - 1 Year,europe-west1,0.0338170329262143
+468,G2 Instance Ram running in Belgium,europe-west1,0.03375805207699955
+465,G2 Instance Core running in Belgium,europe-west1,0.03375805207699955
+1054,Nvidia L4 GPU running in Belgium,europe-west1,0.03375805207699955
+353,Commitment - dollar based v1: GCE for 3 years,europe-west1,0.03347728247098006
+876,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-central2,0.03347320681003966
+865,Network Intelligence Center Network Analyzer Resource Hours,europe-central2,0.03347320681003966
+342,Commitment - dollar based v1: GCE for 1 year,europe-west1,0.03342352777784042
+1280,Static Ip Charge in Hong Kong,asia-east2,0.03337471741483091
+854,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-central2,0.033239152437890385
+1399,Vertex Colab Storage for GCE usage - SSD Persistent Disk in europe-west4,europe-west4,0.033127840286979945
+1402,Vertex Colab Storage for GCE usage - Standard Persistent Disk in europe-west4,europe-west4,0.033127840286979945
+42,Analysis (europe-west1),europe-west1,0.033116394477126894
+701,Managed Notebooks Disk for GCE usage -- Balanced Persistent Disk in europe-west1,europe-west1,0.03297937595478801
+481,Gemini 1.5 Flash Text Output (Long) - Predictions,europe-west4,0.03297846186406747
+25,Active Logical Storage (europe-west1),europe-west1,0.032965995361040445
+1315,Streaming Insert (europe-west9),europe-west9,0.03294227181096704
+932,Network Internet Data Transfer Out from Netherlands to EMEA,europe-west4,0.03282750239685328
+887,Network Inter Region Data Transfer Out from EMEA to Columbus,europe-west1,0.0327538637147695
+79,Balanced PD Capacity,europe-west1,0.03273419822596469
+1253,Spot Preemptible N1 Predefined Instance Ram running in EMEA,europe-west1,0.03269086458071469
+1251,Spot Preemptible N1 Predefined Instance Core running in EMEA,europe-west1,0.03269086458071469
+1026,Networking Private Nat Gateway Uptime,europe-central2,0.03229475395415235
+186,Cloud Run Functions Memory Allocation Time in europe-west9,europe-west9,0.032167775604807394
+172,Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west1,europe-west1,0.03214417302546763
+176,Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west1,europe-west1,0.032144173025467626
+1119,Regional External Proxy Network Load Balancer Forwarding Rule Minimum for Paris (europe-west9),europe-west9,0.03205676449792205
+1016,Networking Cloud VPN Tunnel Europewest1,europe-west1,0.032016640917257505
+1294,Storage PD Capacity,europe-west1,0.03196350669856334
+412,Dual-Region Standard Class A Operations,eur4,0.03181900494885128
+116,CPU Allocation Time (Jobs) in europe-west9,europe-west9,0.03180723760024791
+965,Networking Cloud Armor Requests,europe-central2,0.031721867402660364
+1233,Spot Preemptible E2 Custom Instance Ram running in Paris,europe-west9,0.031593395767237464
+1232,Spot Preemptible E2 Custom Instance Core running in Paris,europe-west9,0.031593395767237464
+501,Gemini 1.5 Pro Text Output (Long) - Predictions,europe-west4,0.031259361239126926
+208,Cloud Run functions Memory (Request-based billing) in europe-west9,europe-west9,0.03121441296574102
+399,DNS Query (port 53),europe-west1-c,0.03112884510677903
+949,Network Vpn Internet Data Transfer Out from Zurich to EMEA,europe-west6,0.031050337891843683
+922,Network Internet Data Transfer Out from EMEA to China,europe-west1,0.03097786711742086
+1326,T2D AMD Instance Ram running in Paris,europe-west9,0.030831737901160724
+1325,T2D AMD Instance Core running in Paris,europe-west9,0.030831737901160724
+945,Network Vpn Internet Data Transfer Out from EMEA to APAC,europe-west1,0.030798237659920562
+699,Managed Notebooks Disk for GCE usage - Standard Persistent Disk in europe-west1,europe-west1,0.03068937222779817
+706,ManagedZone,europe-west1-d,0.030644965661115225
+416,E2 Custom Instance Core running in Netherlands,europe-west4,0.03060501267016059
+419,E2 Custom Instance Ram running in Netherlands,europe-west4,0.03060501267016059
+918,Network Internet Data Transfer Out from Belgium to Apac(Excluding Korea and Indonesia),europe-west1,0.03056529392478834
+1367,Vertex AI: Training/Pipelines on A2 Instance Core running in Netherlands,europe-west4,0.03053732760630728
+1368,Vertex AI: Training/Pipelines on A2 Instance Ram running in Netherlands,europe-west4,0.03053732760630728
+1382,Vertex AI: Training/Pipelines on Nvidia Tesla A100 GPU running in Netherlands,europe-west4,0.030537327606307278
+1359,Vertex AI: Online/Batch Prediction N1 Predefined Instance Ram running in EMEA for AI Platform,europe-west1,0.030499261085223214
+1358,Vertex AI: Online/Batch Prediction N1 Predefined Instance Core running in EMEA for AI Platform,europe-west1,0.030499261085223214
+794,N2 Custom Instance Ram running in EMEA,europe-west1,0.03038804946316475
+792,N2 Custom Instance Core running in EMEA,europe-west1,0.03038804946316475
+321,Cloud Speech-to-Text Audio Length Standard,global,0.030294813788094392
+1286,Storage Image,europe-west1,0.030278816853906744
+20,AI Pipeline job: Managed Pipeline job count,europe-west1,0.0302460003870588
+1059,Nvidia Tesla T4 GPU running in EMEA,europe-west1,0.030211272283751867
+983,Networking Cloud CDN Traffic Cache Data Transfer to North America,global,0.030112912042950562
+183,Cloud Run Functions Invocations,europe-west9,0.030075710315545515
+1127,Regional Internal Application Load Balancer Proxy Instance Charge for Finland (europe-north1),europe-north1,0.029961034211032373
+187,Cloud Run Functions Network Internet Data Transfer Out Europe to Europe,europe-west9,0.02996048459793597
+1380,Vertex AI: Training/Pipelines on N2 Instance Ram running in EMEA,europe-west1,0.029902890613917463
+1377,Vertex AI: Training/Pipelines on N2 Instance Core running in EMEA,europe-west1,0.029902890613917463
+1417,Workbench Instances Storage for GCE usage - Balanced Persistent Disk in europe-west1,europe-west1,0.029741066895407727
+120,Cloud Composer 3 database storage (europe-west1),europe-west1,0.029709415722777893
+1250,Spot Preemptible Micro Instance with burstable CPU running in EMEA,europe-west1,0.029685311031602414
+170,Cloud Run Functions CPU Allocation Time in europe-west4,europe-west4,0.029671728232766544
+121,Cloud Composer 3 standard milli DCU-hours (europe-west1),europe-west1,0.029657789462566923
+1372,Vertex AI: Training/Pipelines on E2 Instance Ram running in EMEA,europe-west1,0.029603996268653194
+1371,Vertex AI: Training/Pipelines on E2 Instance Core running in EMEA,europe-west1,0.029603996268653194
+704,ManagedZone,europe-west1-b,0.029498456175997157
+443,Feature Store optimized online serving node in europe-west4,europe-west4,0.02947084690059344
+289,Cloud SQL for PostgreSQL: Zonal - Low cost storage in Frankfurt,europe-west3,0.029383339831187523
+1416,Workbench Instances RAM for GCE usage - N2D AMD Instance RAM in europe-west1,europe-west1,0.029359954665221233
+1409,Workbench Instances CPU for GCE usage - N2D AMD Instance Cores in europe-west1,europe-west1,0.029359954665221233
+692,Long Term Logical Storage (europe-west1),europe-west1,0.029247381880782578
+130,Cloud Composer Network Inter Zone Data Transfer Out,europe-west1,0.02923504479046473
+1242,Spot Preemptible E2 Instance Ram running in EMEA,europe-west1,0.029119527853673857
+1414,Workbench Instances RAM for GCE usage - N1 Instance RAM in europe-west1,europe-west1,0.029060978594009104
+1234,Spot Preemptible E2 Instance Core running in EMEA,europe-west1,0.029032431032198713
+812,N2D AMD Custom Instance Core running in Paris,europe-west9,0.02899607769058022
+814,N2D AMD Custom Instance Ram running in Paris,europe-west9,0.02899607769058022
+248,Cloud SQL for MySQL: Zonal - Low cost storage in Frankfurt,europe-west3,0.02894873627059725
+1385,Vertex AI: Training/Pipelines on SSD backed PD Capacity,europe-west1,0.028858901165526238
+1404,Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west1,europe-west1,0.028854637062234522
+1411,Workbench Instances RAM for GCE usage - E2 Instance RAM in europe-west1,europe-west1,0.02885463706223452
+607,Hyperdisk Balanced Capacity in Paris,europe-west9,0.028839486452262496
+822,N4 Instance Ram running in Paris,europe-west9,0.028839486452262496
+820,N4 Instance Core running in Paris,europe-west9,0.028839486452262496
+609,Hyperdisk Balanced IOPS in Paris,europe-west9,0.028839486452262496
+612,Hyperdisk Balanced Throughput in Paris,europe-west9,0.028839486452262496
+693,Long Term Logical Storage (europe-west9),europe-west9,0.028823832593227593
+1279,Static Ip Charge in Frankfurt,europe-west3,0.02871292839450784
+1124,Regional Internal Application Load Balancer Outbound Data Processing for Belgium (europe-west1),europe-west1,0.028669998548675597
+252,Cloud SQL for MySQL: Zonal - Micro instance in Frankfurt,europe-west3,0.028547006855115728
+893,Network Inter Region Data Transfer Out from EMEA to Paris,europe-west1,0.028444010129569923
+749,Metadata storage,europe-west1,0.02843527960952089
+671,Licensing Fee for Red Hat Enterprise Linux 8 on VM with up to 8 VCPU,europe-west9,0.0284007152068218
+1037,Networking Private Service Connect Interfaces Consumer Data Processing,europe-west1,0.02835684305392006
+260,Cloud SQL for MySQL: Zonal - Standard storage in Frankfurt,europe-west3,0.028292450223387354
+397,Custom RAM M1 Paris,europe-west9,0.028233638366495995
+389,Custom Core M1 Paris,europe-west9,0.028233638366495995
+719,Memory Allocation Time,europe-west9,0.02819756953300308
+972,Networking Cloud Armor Requests Regional,europe-west1,0.02816844866295732
+1407,Workbench Instances CPU for GCE usage - N1 Instance Cores in europe-west1,europe-west1,0.02815738849576065
+1314,Streaming Insert (europe-west1),europe-west1,0.028154775038671084
+435,Embeddings for Text - Predictions,europe-west1,0.02810759545832381
+751,Metadata storage,europe-west4,0.028037144621131205
+790,N1 Predefined Instance Ram running in Netherlands,europe-west4,0.028027009196936858
+786,N1 Predefined Instance Core running in Netherlands,europe-west4,0.028027009196936858
+1118,Regional External Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),europe-west1,0.02802342608027325
+668,Licensing Fee for Google Cloud Dataproc (CPU cost),europe-west9,0.027989572508691198
+709,ManagedZone,europe-west10-c,0.027862701601102057
+471,GCP Storage Data Transfer between Northern America and Middle East,us,0.02785847326610343
+26,Active Logical Storage (europe-west9),europe-west9,0.027727155152264038
+202,Cloud Run functions CPU (Request-based billing) in europe-west4,europe-west4,0.027665609101332787
+1122,Regional Internal Application Load Balancer Inbound Data Processing for Belgium (europe-west1),europe-west1,0.027565229242442733
+1255,Spot Preemptible N2 Instance Core running in EMEA,europe-west1,0.02740256583685299
+1257,Spot Preemptible N2 Instance Ram running in EMEA,europe-west1,0.02740256583685299
+801,N2 Instance Core running in Paris,europe-west9,0.027378471287974382
+723,Memory Allocation Time (Always-on CPU) in europe-west4,europe-west4,0.027269787135869767
+112,CPU Allocation Time (Always-on CPU) in europe-west4,europe-west4,0.027269787135869767
+375,Compute optimized Ram running in Zurich,europe-west6,0.027255236686530092
+356,Commitment - dollar based v1: GCE for 3 years,europe-west6,0.027255236686530092
+345,Commitment - dollar based v1: GCE for 1 year,europe-west6,0.02725523668653009
+372,Compute optimized Core running in Zurich,europe-west6,0.02725523668653009
+483,Gemini 1.5 Flash Text Output - Predictions,europe-west1,0.027236481384953378
+477,Gemini 1.5 Flash Text Input - Predictions,europe-west1,0.027236481384953378
+1288,Storage Image in Paris,europe-west9,0.02721692785942785
+662,Jobs Memory in europe-west3,europe-west3,0.027206241528219037
+711,ManagedZone,europe-west12-b,0.027164255972583817
+808,N2 Instance Ram running in Paris,europe-west9,0.027143555881449507
+1106,Regional External Application Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),europe-west1,0.027139323843599076
+916,Network Inter Zone Data Transfer Out,europe-west4,0.026910286707981367
+708,ManagedZone,europe-west10-b,0.026786450907717387
+659,Jobs CPU in europe-west3,europe-west3,0.026770597356638653
+43,Analysis (europe-west9),europe-west9,0.026693669692788812
+1089,Redis Capacity Basic M1 Paris,europe-west9,0.02668989731192065
+707,ManagedZone,europe-west10-a,0.026633835313471455
+563,Gemini Pro Text Output - Predictions,europe-west3,0.026618572922468723
+559,Gemini Pro Text Input - Predictions,europe-west3,0.02661857292246872
+630,Instant Snapshot operations in all regions,europe-west9,0.0265931103882756
+911,Network Inter Region Data Transfer Out from Paris to Sao Paulo,europe-west9,0.026537719384613676
+750,Metadata storage,europe-west3,0.02650020353932172
+1112,Regional External Passthrough Network Load Balancer Inbound Data Processing for Frankfurt (europe-west3),europe-west3,0.026496781139171074
+673,Licensing Fee for Red Hat Enterprise Linux 9 on VM with up to 8 VCPU,europe-west9,0.0263580774946654
+1200,Services CPU Tier 2  (Request-based billing),europe-west3,0.026345556961138838
+1067,Prometheus Samples Ingested,europe-north1,0.02634285479680015
+472,GCP Storage Data Transfer between Northern America and Oceania,us,0.02604217502103538
+1210,Services Memory Tier 2 (Request-based billing),europe-west3,0.02602461010009608
+1050,Notebooks CPU Management Fee,europe-west1-b,0.02599787545427712
+1131,Regional Internal Passthrough Network Load Balancer Inbound Data Processing for Belgium (europe-west1),europe-west1,0.025966657379388684
+104,C3 Instance Ram running in Paris,europe-west9,0.025933170124462578
+102,C3 Instance Core running in Paris,europe-west9,0.025933170124462578
+1078,Prometheus Samples Ingested,europe-west9,0.02577227996345823
+1222,Services NVIDIA L4 GPU with no zonal redundancy in europe-west4,europe-west4,0.0257391847676503
+475,Gemini 1.5 Flash Text Input (Long) - Predictions,europe-west4,0.025521587238884372
+97,Bucket Tagging Storage,europe-west3,0.025190798800373525
+1020,Networking Data Transfer for traffic between Cloud and Hybrid,europe-west1,0.025091870604210652
+1093,Redis Capacity Standard M1 Paris,europe-west9,0.02508175990688742
+847,Network Data Transfer GCP Replication within Europe,eur4,0.025072167096744067
+674,Licensing Fee for SQL Server 2019 Standard for Cloud SQL on VM with up to 4 VCPU,europe-west1,0.02502715959421927
+398,DNS Query (port 53),europe-west1-b,0.02501511909209605
+1374,Vertex AI: Training/Pipelines on N1 Predefined Instance Core running in Netherlands,europe-west4,0.025007324728865233
+1061,Nvidia Tesla T4 GPU running in Netherlands,europe-west4,0.02495273741634825
+901,Network Inter Region Data Transfer Out from Frankfurt to EMEA,europe-west3,0.024917152852858587
+948,Network Vpn Internet Data Transfer Out from Paris to EMEA,europe-west9,0.024875308136347214
+912,Network Inter Region Data Transfer Out from Paris to Singapore,europe-west9,0.024851217411575064
+908,Network Inter Region Data Transfer Out from Paris to Las Vegas,europe-west9,0.024851217411575064
+710,ManagedZone,europe-west12-a,0.02483794505207177
+1152,Regional Standard Class A Operations,europe-west3,0.024779059794349467
+1282,Static Ip Charge in Paris,europe-west9,0.024774729434224506
+1133,Regional Internal Passthrough Network Load Balancer Outbound Data Processing for Belgium (europe-west1),europe-west1,0.024769691687717192
+608,Hyperdisk Balanced IOPS in Belgium,europe-west1,0.02456053747898293
+606,Hyperdisk Balanced Capacity in Belgium,europe-west1,0.02456053747898293
+611,Hyperdisk Balanced Throughput in Belgium,europe-west1,0.024560537478982927
+432,E2 Instance Ram running in Paris,europe-west9,0.02451246362786922
+425,E2 Instance Core running in Paris,europe-west9,0.02436906365744362
+1376,Vertex AI: Training/Pipelines on N1 Predefined Instance Ram running in Netherlands,europe-west4,0.024318175784929646
+879,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-southwest1,0.023974300557767822
+455,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-southwest1,0.023974300557767822
+857,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-southwest1,0.02397430055776782
+868,Network Intelligence Center Network Analyzer Resource Hours,europe-southwest1,0.02397430055776782
+357,Commitment - dollar based v1: GCE for 3 years,europe-west9,0.023921870517878266
+818,N2D AMD Instance Ram running in Paris,europe-west9,0.023919321910241844
+346,Commitment - dollar based v1: GCE for 1 year,europe-west9,0.02388765772842214
+816,N2D AMD Instance Core running in Paris,europe-west9,0.02387764960461501
+400,DNS Query (port 53),europe-west1-d,0.02383423297268442
+1030,Networking Private Service Connect Consumer Data Processing,europe-west1,0.023808298478102397
+1137,Regional Internal Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),europe-west1,0.023752053347798924
+379,Count of samples for Lyria2 music generation model,us-central1,0.023742075953636234
+1267,Standard Storage Frankfurt,europe-west3,0.02369333996014198
+1178,SSD backed PD Capacity in Paris,europe-west9,0.02360081888441573
+1301,Storage PD Capacity in Paris,europe-west9,0.023600213009446654
+1136,Regional Internal Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),europe-west1,0.023580482414454484
+926,Network Internet Data Transfer Out from Frankfurt to Americas,europe-west3,0.02340473861180277
+1220,Services Min Instance Memory Tier 2 (Request-based billing),europe-west3,0.023385005816917662
+1215,Services Min Instance CPU Tier 2 (Request-based billing),europe-west3,0.023385005816917662
+156,Cloud Load Balancer Forwarding Rule Minimum for Frankfurt (europe-west3),europe-west3,0.02323564418619608
+1193,Services CPU (Instance-based billing) in europe-west3,europe-west3,0.02321728937819617
+150,Cloud Load Balancer Forwarding Rule Additional for Belgium (europe-west1),europe-west1,0.023108139122451344
+937,Network Internet Data Transfer Out from Paris to EMEA,europe-west9,0.023096429832860255
+600,Global External Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),europe-west1,0.02302024118911957
+602,Global External Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),europe-west1,0.023020241189119568
+1156,Regional Standard Class B Operations,europe-west3,0.022923927763685566
+889,Network Inter Region Data Transfer Out from EMEA to Frankfurt,europe-west1,0.022900878910665858
+1300,Storage PD Capacity in Netherlands,europe-west4,0.022692731547156317
+906,Network Inter Region Data Transfer Out from Paris to Finland,europe-west9,0.022671305204929278
+605,HSM symmetric cryptographic operations,europe-west4,0.02264221452816785
+594,Global External Application Load Balancer Inbound Data Processing for Frankfurt (europe-west3),europe-west3,0.022593133926689005
+1163,Regional Standard Snapshot Early Deletion in St. Ghislain,europe-west1,0.022580019757375096
+712,ManagedZone,europe-west12-c,0.022535118701138713
+760,Metric Volume,us,0.022518027048019886
+363,Compute Flexible Committed Use Discounts - 1 Year,europe-west9,0.022516285405119126
+1085,RAM Time Streaming Belgium,europe-west1,0.02251403049683834
+682,Local Disk Time PD Standard Belgium,europe-west1,0.02251403049683834
+1203,Services Memory (Instance-based billing) in europe-west3,europe-west3,0.022496731990275583
+395,Custom Instance Ram running in Netherlands,europe-west4,0.022491403965461416
+392,Custom Instance Core running in Netherlands,europe-west4,0.022491403965461416
+1304,Storage PD Snapshot,europe-west1,0.022484901112838702
+369,Compute Flexible Committed Use Discounts - 3 Year,europe-west9,0.022359698224664916
+810,N2D AMD Custom Extended Instance Ram running in Paris,europe-west9,0.022318059408154317
+84,Balanced PD Capacity in Paris,europe-west9,0.022268969452912565
+1287,Storage Image in Netherlands,europe-west4,0.02217531807126068
+1108,Regional External Application Load Balancer Forwarding Rule Minimum for Paris (europe-west9),europe-west9,0.02215919934102965
+917,Network Inter Zone Data Transfer Out,europe-west9,0.02211119563100075
+1126,Regional Internal Application Load Balancer Proxy Instance Charge for Belgium (europe-west1),europe-west1,0.022083306573789013
+175,Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west9,europe-west9,0.02196261642115591
+179,Cloud Run Functions Idle Min-Instance Memory Allocation Time in europe-west9,europe-west9,0.021962616421155906
+328,Coldline Storage Belgium (Early Delete),europe-west1,0.021902372071527457
+1114,Regional External Passthrough Network Load Balancer Outbound Data Processing for Belgium (europe-west1),europe-west1,0.021773051051375926
+1431,vCPU Time Streaming Belgium,europe-west1,0.021597144199957095
+1094,Redis Capacity Standard M2 Paris,europe-west9,0.021534023369261125
+1103,Regional Balanced PD Capacity in Paris,europe-west9,0.02152852992333175
+96,Bucket Tagging Storage,europe-west1,0.021457135209842115
+939,Network Internet Data Transfer Out from Paris to South America,europe-west9,0.02139999503549174
+417,E2 Custom Instance Core running in Paris,europe-west9,0.021276972740562304
+420,E2 Custom Instance Ram running in Paris,europe-west9,0.021276972740562304
+1018,Networking Cloud VPN Tunnel Europewest9,europe-west9,0.021250661377168384
+851,Network Intelligence Center Connectivity Tests Runs,us-central1,0.02122566147448333
+832,Nearline Storage Europe Multi-region (Early Delete),europe,0.02116090798083864
+1096,Redis Cluster Node Default Paris,europe-west9,0.021090521787013195
+1097,Redis Standard Node Capacity M2 Paris,europe-west9,0.021090521787013195
+1046,Networking Service Directory Registered Resource,europe-west1,0.020953747412033843
+1344,VM state: suspended RAM in Frankfurt,europe-west3,0.02094508014664948
+1384,Vertex AI: Training/Pipelines on Nvidia Tesla T4 GPU running in Netherlands,europe-west4,0.02094167839451289
+1386,Vertex AI: Training/Pipelines on SSD backed PD Capacity in Netherlands,europe-west4,0.02094167839451289
+1111,Regional External Passthrough Network Load Balancer Inbound Data Processing for Belgium (europe-west1),europe-west1,0.020899672463783155
+1363,Vertex AI: Online/Batch Prediction Nvidia Tesla T4 GPU running in EMEA for AI Platform,europe-west1,0.02080515668321265
+1101,Regional Archive Snapshot Retrieval in Paris,europe-west9,0.020766960618132567
+1135,Regional Internal Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),europe-west1,0.0206848354208652
+1100,Regional Archive Snapshot Data Storage in Paris,europe-west9,0.02059585360074552
+330,Coldline Storage Europe Multi-region (Early Delete),europe,0.02057895288467088
+665,LLM Grounding Web Search - Predictions,europe-west9,0.020403167725080606
+1320,Synthetic Monitor Executions,europe-west1,0.020399682956029983
+957,Networking Cloud Armor Enterprise Paygo: Protected Resource,europe-west1,0.020346642373168584
+952,Networking Cloud Armor Enterprise Paygo: Data Processing Fee for Load Balancer,europe-west1,0.020270299239726557
+542,Gemini 2.5 Flash Lite Text Input - Predictions,europe-west1,0.02026756879798994
+544,Gemini 2.5 Flash Lite Text Output - Predictions,europe-west1,0.02026756879798994
+1166,Regional Storage PD Capacity in Paris,europe-west9,0.020219280214481026
+454,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-north2,0.020060640730921526
+1033,Networking Private Service Connect Consumer End Point,europe-west1,0.020058345906711128
+329,Coldline Storage Europe Multi-region,europe,0.019992997484824603
+1388,Vertex Colab CPU for GCE usage - E2 Instance Cores in europe-west4,europe-west4,0.019912278543558475
+1293,Storage Machine Image in Paris,europe-west9,0.019910829681658294
+1095,Redis Capacity Standard M3 Paris,europe-west9,0.01990833477644161
+1110,Regional External Application Load Balancer Outbound Data Processing for Paris (europe-west9),europe-west9,0.0198143692893603
+76,BackupDR: Storage - In GCP - Long-Term - Standard - in europe-central2,europe-central2,0.01980371577036471
+72,BackupDR: Management - In GCP - GCE VM,europe-central2,0.019803715770364706
+1266,Standard Storage Finland/Netherlands Dual-region,eur4,0.019801358568084328
+161,Cloud NGFW Standard Rules: Data Processing Fee,europe-west4,0.019690282692791383
+934,Network Internet Data Transfer Out from Paris to Americas,europe-west9,0.019675711577061248
+841,Network Data Transfer GCP Inter Region within Europe,europe-west1,0.019610230024591477
+973,Networking Cloud Armor Requests Regional,europe-west9,0.01953381209229842
+971,Networking Cloud Armor Requests,global,0.01948274283723954
+484,Gemini 1.5 Flash Text Output - Predictions,europe-west4,0.01945500565658712
+557,Gemini 3.0 Pro Text Input - Predictions,europe-west4,0.019452904553889993
+664,LB connections using large TLS keys,europe-west1,0.019443332526478996
+301,Cloud SQL for PostgreSQL: Zonal - Small instance in EMEA,europe-west1,0.019420767170245774
+1223,Shuffle chargeable data processed for Paris,europe-west9,0.019326675617652906
+83,Balanced PD Capacity in Netherlands,europe-west4,0.019297223781922664
+904,Network Inter Region Data Transfer Out from Paris to Americas,europe-west9,0.019178018206477916
+938,Network Internet Data Transfer Out from Paris to Middle East,europe-west9,0.019148561300782737
+1212,Services Min Instance CPU (Request-based billing),europe-west4,0.01914546348682085
+1217,Services Min Instance Memory (Request-based billing),europe-west4,0.01914546348682085
+222,Cloud SQL for MySQL: Regional - 4 vCPU + 15GB RAM in EMEA,europe-west1,0.01910612718902396
+242,Cloud SQL for MySQL: Zonal - 4 vCPU + 15GB RAM in EMEA,europe-west1,0.019106127189023957
+307,Cloud SQL for PostgreSQL: Zonal - Standard storage in Netherlands,europe-west4,0.019103967578031546
+297,Cloud SQL for PostgreSQL: Zonal - RAM in Netherlands,europe-west4,0.019103967578031546
+312,Cloud SQL for PostgreSQL: Zonal - vCPU in Netherlands,europe-west4,0.019103967578031546
+961,Networking Cloud Armor Policy Regional,europe-west1,0.019085578568608996
+976,Networking Cloud Armor Rule Regional,europe-west1,0.019085578568608996
+846,Network Data Transfer GCP Multi-region within Northern America,us,0.018989730882344312
+1115,Regional External Passthrough Network Load Balancer Outbound Data Processing for Frankfurt (europe-west3),europe-west3,0.018967546786978207
+825,NVIDIA L4 GPU with zonal redundancy in europe-west1,europe-west1,0.018874317849563893
+986,Networking Cloud DNS Routing Policy Query,us-central1,0.018862756339738503
+1197,Services CPU (Request-based billing),europe-west4,0.018832371378344776
+759,Metric Volume,europe-west9,0.018797017187041114
+155,Cloud Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),europe-west1,0.0187615772302161
+478,Gemini 1.5 Flash Text Input - Predictions,europe-west4,0.018759709743480166
+1148,Regional SSD backed PD Capacity,europe-west1,0.018672492155559137
+1430,vCPU Time Batch Paris,europe-west9,0.018530069287457915
+1084,RAM Time Paris,europe-west9,0.01853006928745791
+683,Local Disk Time PD Standard Paris,europe-west9,0.01853006928745791
+1357,Vertex AI: Online/Batch Prediction Management fee on N1 Instance Core in EMEA,europe-west1,0.01849406110587404
+1040,Networking Private Service Connect Partner Select End Point,europe-west3,0.01844771791603521
+1239,Spot Preemptible E2 Instance Core running in Paris,europe-west9,0.01842231104671104
+824,NVIDIA L4 GPU with no zonal redundancy in europe-west4,europe-west4,0.01833052906135526
+327,Coldline Storage Belgium,europe-west1,0.018306607254050585
+688,Log Storage cost,europe-west9,0.01807560378250381
+325,Coldline Data Retrieval,europe,0.018033885519650836
+142,Cloud Firestore Read Ops Paris (named databases),europe-west9,0.01797356394888148
+979,Networking Cloud Armor Rule Regional,europe-west9,0.01795683518549272
+964,Networking Cloud Armor Policy Regional,europe-west9,0.017956835185492716
+1104,Regional Coldline Class A Operations,europe-west1,0.017953330468321226
+241,Cloud SQL for MySQL: Zonal - 32 vCPU + 208GB RAM in EMEA,europe-west1,0.017882054423845738
+221,Cloud SQL for MySQL: Regional - 32 vCPU + 208GB RAM in EMEA,europe-west1,0.017882054423845734
+1031,Networking Private Service Connect Consumer Data Processing,europe-west4,0.017816505334205927
+1041,Networking Private Service Connect Partner Select End Point,europe-west4,0.017816505334205923
+519,Gemini 2.0 Flash Text Output - Predictions,europe-west1,0.01769364524601208
+724,Memory Allocation Time (Always-on CPU) in europe-west9,europe-west9,0.017655579655903673
+113,CPU Allocation Time (Always-on CPU) in europe-west9,europe-west9,0.017655579655903673
+1247,Spot Preemptible E2 Instance Ram running in Paris,europe-west9,0.017590571313834635
+1177,SSD backed PD Capacity in Netherlands,europe-west4,0.017585616002957168
+1277,Static Ip Charge,global,0.017559134425712285
+305,Cloud SQL for PostgreSQL: Zonal - Standard storage in EMEA,europe-west1,0.017538099031183238
+1153,Regional Standard Class A Operations,europe-west4,0.017528589352160256
+700,Managed Notebooks Disk for GCE usage - Standard Persistent Disk in europe-west4,europe-west4,0.017524678752139793
+1155,Regional Standard Class B Operations,europe-west1,0.017384021697178054
+556,Gemini 3.0 Pro Image Input - Predictions,europe-west4,0.01736202127221314
+17, Gemini 2.5 Pro Input Text Caching Storage,europe-west4,0.01736196353507933
+14, Gemini 2.5 Pro Input Image Caching Storage,europe-west4,0.017361963535079322
+251,Cloud SQL for MySQL: Zonal - Micro instance in EMEA,europe-west1,0.01732972219982512
+332,Commitment - dollar based v1: Cloud SQL database europe-west1 for 1 year,europe-west1,0.017305293727797953
+1121,Regional HNS Standard Class B Operations,europe-west1,0.01729982693281284
+1151,Regional Standard Class A Operations,europe-west1,0.017259671378385254
+1120,Regional HNS Standard Class A Operations,europe-west1,0.0172130858982421
+1383,Vertex AI: Training/Pipelines on Nvidia Tesla P100 GPU running in EMEA,europe-west1,0.017191552207521804
+226,Cloud SQL for MySQL: Regional - Enterprise Plus N RAM in EMEA,europe-west1,0.017166155420344352
+228,Cloud SQL for MySQL: Regional - Enterprise Plus N vCPU in EMEA,europe-west1,0.017166155420344352
+230,Cloud SQL for MySQL: Regional - Enterprise Plus Standard Storage in EMEA,europe-west1,0.01716615542034435
+224,Cloud SQL for MySQL: Regional - Enterprise Plus Data Cache Storage in EMEA,europe-west1,0.01716615542034435
+1170,Requests,europe-west9,0.017158442376905732
+217,Cloud SQL Committed Use Discounts - europe-west1 - 3 Year,europe-west1,0.01712926225421075
+2, Gemini 2.0 Flash Input Text Caching,europe-west4,0.01708680788815611
+1053,Number of queries with enterprise web grounding.,europe-west4,0.01708680788815611
+13, Gemini 2.5 Pro Input Image Caching (Long),europe-west4,0.01708680788815611
+3, Gemini 2.0 Flash Input Text Caching Storage,europe-west4,0.01708680788815611
+936,Network Internet Data Transfer Out from Paris to Australia,europe-west9,0.017084093072054895
+861,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-west6,0.01706590848230283
+883,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-west6,0.01706590848230283
+1004,Networking Cloud Nat Data Processing,europe-west6,0.01706590848230283
+1013,Networking Cloud Nat Gateway Uptime,europe-west6,0.01706590848230283
+459,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-west6,0.01706590848230283
+1017,Networking Cloud VPN Tunnel Europewest6,europe-west6,0.01706590848230283
+872,Network Intelligence Center Network Analyzer Resource Hours,europe-west6,0.01706590848230283
+1420,Workbench Instances Storage for GCE usage - SSD Persistent Disk in europe-west1,europe-west1,0.01703868500016846
+777,Multi-Region Standard Class A Operations,europe,0.01699453081327109
+1310,Storage PD Snapshot in Paris,europe-west9,0.01696805927150547
+620,Idle Min-Instance Memory Allocation Time,europe-west9,0.01686575811738843
+944,Network Vpn Inter Region Data Transfer Out from Jakarta to Singapore,asia-southeast2,0.016856419189715328
+1207,Services Memory (Request-based billing),europe-west4,0.01684743678396887
+1194,Services CPU (Instance-based billing) in europe-west4,europe-west4,0.016780656001108313
+1204,Services Memory (Instance-based billing) in europe-west4,europe-west4,0.016780656001108313
+157,Cloud Load Balancer Forwarding Rule Minimum for Netherlands (europe-west4),europe-west4,0.016775016223168758
+269,Cloud SQL for PostgreSQL: Regional - Enterprise Plus N vCPU in EMEA,europe-west1,0.01669211728864839
+267,Cloud SQL for PostgreSQL: Regional - Enterprise Plus N RAM in EMEA,europe-west1,0.01669211728864839
+271,Cloud SQL for PostgreSQL: Regional - Enterprise Plus Standard Storage in EMEA,europe-west1,0.01669211728864839
+615,Idle Min-Instance CPU Allocation Time,europe-west9,0.016670846026961974
+754,Metric Volume,europe-central2,0.016657223522568425
+848,Network Data Transfer GCP Replication within Europe,europe,0.016603060570205413
+274,Cloud SQL for PostgreSQL: Regional - Micro instance in EMEA,europe-west1,0.0165619296113098
+247,Cloud SQL for MySQL: Zonal - Low cost storage in EMEA,europe-west1,0.016558592316938903
+1375,Vertex AI: Training/Pipelines on N1 Predefined Instance Ram running in EMEA,europe-west1,0.016362552935145394
+1373,Vertex AI: Training/Pipelines on N1 Predefined Instance Core running in EMEA,europe-west1,0.016362552935145394
+1343,Training - NVIDIA T4 in Belgium,europe-west1,0.016362552935145394
+845,Network Data Transfer GCP Multi-region within Europe,europe,0.016260920457306156
+1278,Static Ip Charge in Finland,europe-north1,0.016205281137702084
+509,Gemini 2.0 Flash Image Input (Long) - Predictions,europe-west4,0.016164095856800217
+259,Cloud SQL for MySQL: Zonal - Standard storage in EMEA,europe-west1,0.016095949358352735
+279,Cloud SQL for PostgreSQL: Regional - Standard storage in EMEA,europe-west1,0.016049967373151054
+263,Cloud SQL for MySQL: Zonal - vCPU in EMEA,europe-west1,0.016015276563128965
+254,Cloud SQL for MySQL: Zonal - RAM in EMEA,europe-west1,0.016015276563128965
+1113,Regional External Passthrough Network Load Balancer Inbound Data Processing for Paris (europe-west9),europe-west9,0.015957236451334848
+779,Multi-Region Standard Class B Operations,europe,0.0159067926940393
+767,Monitoring API Requests,europe-west9,0.015906645696639556
+623,Imagen 3 Generation (output),europe-west4,0.015882341396832107
+520,Gemini 2.0 Flash Text Output - Predictions,europe-west4,0.015882341396832107
+510,Gemini 2.0 Flash Text Input (Long) - Predictions,europe-west4,0.015882341396832107
+516,Gemini 2.0 Flash Text Output (Long) - Predictions,europe-west4,0.015882341396832103
+0, Gemini 2.0 Flash Image Input - Predictions,europe-west4,0.015882341396832103
+288,Cloud SQL for PostgreSQL: Zonal - Low cost storage in EMEA,europe-west1,0.0158419147254747
+292,Cloud SQL for PostgreSQL: Zonal - Micro instance in EMEA,europe-west1,0.015791774422636254
+258,Cloud SQL for MySQL: Zonal - Small instance in EMEA,europe-west1,0.015753278915633447
+1116,Regional External Passthrough Network Load Balancer Outbound Data Processing for Paris (europe-west9),europe-west9,0.015708909292651913
+275,Cloud SQL for PostgreSQL: Regional - RAM in EMEA,europe-west1,0.015698306083803803
+282,Cloud SQL for PostgreSQL: Regional - vCPU in EMEA,europe-west1,0.015698306083803803
+237,Cloud SQL for MySQL: Regional - vCPU in EMEA,europe-west1,0.01567282202227721
+233,Cloud SQL for MySQL: Regional - RAM in EMEA,europe-west1,0.01567282202227721
+1039,Networking Private Service Connect Partner Select End Point,europe-west1,0.015596429642650546
+316,Cloud SQL for SQL Server: Regional - Standard storage in EMEA,europe-west1,0.015580047518142976
+317,Cloud SQL for SQL Server: Regional - vCPU in EMEA,europe-west1,0.015580047518142976
+315,Cloud SQL for SQL Server: Regional - RAM in EMEA,europe-west1,0.015580047518142973
+235,Cloud SQL for MySQL: Regional - Standard storage in EMEA,europe-west1,0.015567695034904003
+1264,Standard Storage Europe Multi-region,europe,0.015561588623750247
+858,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-west1,0.015473839553371149
+1308,Storage PD Snapshot in Frankfurt,europe-west3,0.015457347563316313
+880,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-west1,0.015410818958270818
+869,Network Intelligence Center Network Analyzer Resource Hours,europe-west1,0.015409060679177163
+681,Licensing Fee for Windows Server 2025 Datacenter Edition on VM,europe-west9,0.01533219783589997
+1149,Regional Standard Class A Operations,europe,0.015271032365188784
+1322,Synthetic Monitor Executions,us-central1,0.015216482528658159
+333,Commitment - dollar based v1: Cloud SQL database europe-west1 for 3 years,europe-west1,0.015208880973437967
+1263,Standard Storage Belgium,europe-west1,0.015182503033580215
+1206,Services Memory (Request-based billing),europe-west1,0.015177874378698726
+1309,Storage PD Snapshot in Netherlands,europe-west4,0.015164976108806613
+295,Cloud SQL for PostgreSQL: Zonal - RAM in EMEA,europe-west1,0.015146346630059551
+310,Cloud SQL for PostgreSQL: Zonal - vCPU in EMEA,europe-west1,0.015146346630059551
+1265,Standard Storage Finland,europe-north1,0.015100548484347652
+239,Cloud SQL for MySQL: Zonal - 2 vCPU + 7.5GB RAM in EMEA,europe-west1,0.01505719007242923
+219,Cloud SQL for MySQL: Regional - 2 vCPU + 7.5GB RAM in EMEA,europe-west1,0.01505719007242923
+667,Large Text Embedding Model - Predictions,europe-west1,0.015049046058763633
+231,Cloud SQL for MySQL: Regional - Extended support vCPU v57 in Belgium,europe-west1,0.015048708455799862
+828,Nearline Data Retrieval,europe-west9,0.015036247389050744
+152,Cloud Load Balancer Forwarding Rule Additional for Paris (europe-west9),europe-west9,0.014986753364897942
+1001,Networking Cloud Nat Data Processing,europe-west1,0.014917641918249153
+513,Gemini 2.0 Flash Text Input - Predictions,europe-west4,0.014822962567551416
+1323,Synthetic Monitor Executions,us-east4,0.014801698002438683
+598,Global External Application Load Balancer Outbound Data Processing for Frankfurt (europe-west3),europe-west3,0.01476021026416317
+436,Embeddings for Text - Predictions,europe-west4,0.014746032962756901
+1196,Services CPU (Request-based billing),europe-west1,0.014659298805579743
+992,Networking Cloud NAT IP Usage,europe-west1,0.014629205853596047
+48,Archive Storage Europe Multi-region (Early Delete),europe,0.0145858234048825
+47,Archive Storage Europe Multi-region,europe,0.0145858234048825
+439,External IP Charge on a Flex Instance,europe-west1,0.014575045674739471
+1010,Networking Cloud Nat Gateway Uptime,europe-west1,0.014505087998857833
+661,Jobs Memory in europe-west1,europe-west1,0.014345031621899984
+273,Cloud SQL for PostgreSQL: Regional - Low cost storage in EMEA,europe-west1,0.014269789452593228
+489,Gemini 1.5 Pro Image Input - Predictions,europe-west3,0.014252026768489011
+850,Network Data Transfer Out via Carrier Peering Network - EMEA Based,europe-west9,0.014250208210592478
+558,Gemini 3.0 Pro Text Output - Predictions,europe-west4,0.014205170725593064
+935,Network Internet Data Transfer Out from Paris to Apac(Excluding Korea and Indonesia),europe-west9,0.014189719789752009
+1011,Networking Cloud Nat Gateway Uptime,europe-west3,0.014170291677356764
+1319,Synthetic Monitor Executions,asia-southeast1,0.014156758468192122
+549,Gemini 2.5 Pro Image Input - Predictions,europe-west4,0.01410273902170539
+12, Gemini 2.5 Pro Input Image Caching,europe-west4,0.01410273902170539
+1211,Services Min Instance CPU (Request-based billing),europe-west1,0.014055495027772234
+1216,Services Min Instance Memory (Request-based billing),europe-west1,0.014055495027772234
+1134,Regional Internal Passthrough Network Load Balancer Outbound Data Processing for Paris (europe-west9),europe-west9,0.014037850166132737
+16, Gemini 2.5 Pro Input Text Caching (Long),europe-west4,0.01403700151573524
+554,Gemini 2.5 Pro Thinking Text Output (Long) - Predictions,europe-west4,0.01403700151573524
+552,Gemini 2.5 Pro Text Output (Long) - Predictions,europe-west4,0.01403700151573524
+550,Gemini 2.5 Pro Text Input (Long) - Predictions,europe-west4,0.01403700151573524
+15, Gemini 2.5 Pro Input Text Caching,europe-west4,0.01403700151573524
+658,Jobs CPU in europe-west1,europe-west1,0.014004101840306425
+831,Nearline Storage Europe Multi-region,europe,0.013986332264041895
+182,Cloud Run Functions Invocations,europe-west4,0.01386968764548351
+1143,Regional Nearline Class A Operations,europe-west1,0.013808755480552314
+548,Gemini 2.5 Pro Image Input (Long) - Predictions,europe-west4,0.013799922394954927
+461,Flex Instance Core Hours EMEA,europe-west1,0.013788855220068364
+462,Flex Instance RAM EMEA,europe-west1,0.013788855220068364
+456,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-west1,0.013771336797915694
+46,Archive Storage Belgium (Early Delete),europe-west1,0.013701129110479968
+302,Cloud SQL for PostgreSQL: Zonal - Small instance in Finland,europe-north1,0.013661300030670244
+306,Cloud SQL for PostgreSQL: Zonal - Standard storage in Finland,europe-north1,0.013661300030670242
+993,Networking Cloud NAT IP Usage,europe-west3,0.013656330952797172
+381,Cross Regional Internal Application Load Balancer Proxy Instance Charge for Paris (europe-west9),europe-west9,0.013647524601073479
+21,Active HSM symmetric key versions,europe-north1,0.013610344920701728
+93,BigQuery Governance Belgium (europe-west1),europe-west1,0.013596139158924233
+829,Nearline Storage Belgium,europe-west1,0.01354912886400667
+437,Embeddings for Text - Predictions,europe-west9,0.013488280360215961
+500,Gemini 1.5 Pro Text Output (Long) - Predictions,europe-west3,0.01329514585278791
+1348,Veo 24fps generation output,us-central1,0.012989478601524976
+134,Cloud Firestore Entity Writes Paris (named databases),europe-west9,0.012958848256317037
+995,Networking Cloud NAT IP Usage,europe-west6,0.01286777688547367
+318,Cloud SQL: Backups in Finland,europe-north1,0.012791969860368508
+713,ManagedZone,europe-west9-a,0.012790400461803133
+985,Networking Cloud Cdn Cache Lookups,global,0.012774194697925057
+1002,Networking Cloud Nat Data Processing,europe-west3,0.012701124562620627
+1269,Standard Storage Netherlands,europe-west4,0.012671115758035624
+23,Active HSM symmetric key versions,europe-west4,0.012658087125337716
+158,Cloud Load Balancer Forwarding Rule Minimum for Paris (europe-west9),europe-west9,0.012642903610494085
+547,Gemini 2.5 Flash Thinking Text Output - Predictions,europe-west4,0.012617909401869952
+1132,Regional Internal Passthrough Network Load Balancer Inbound Data Processing for Paris (europe-west9),europe-west9,0.01260638890011385
+290,Cloud SQL for PostgreSQL: Zonal - Low cost storage in Paris,europe-west9,0.012453492012021864
+300,Cloud SQL for PostgreSQL: Zonal - Serverless Exports in Paris,europe-west9,0.012445273911236622
+933,Network Internet Data Transfer Out from Paris to Africa,europe-west9,0.012331111700589105
+249,Cloud SQL for MySQL: Zonal - Low cost storage in Paris,europe-west9,0.012302863791506491
+253,Cloud SQL for MySQL: Zonal - Micro instance in Paris,europe-west9,0.012297750553097684
+1157,Regional Standard Class B Operations,europe-west4,0.012292829974923935
+293,Cloud SQL for PostgreSQL: Zonal - Micro instance in Paris,europe-west9,0.0122355673555372
+905,Network Inter Region Data Transfer Out from Paris to EMEA,europe-west9,0.012196350347543622
+982,Networking Cloud CDN Traffic Cache Data Transfer to Europe,global,0.01217126418848094
+334,Commitment - dollar based v1: Cloud SQL database europe-west9 for 1 year,europe-west9,0.012153281252258273
+551,Gemini 2.5 Pro Text Input - Predictions,europe-west4,0.012110694516684367
+408,Download Worldwide Destinations (excluding Asia & Australia),europe-west1,0.012043167391688278
+856,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-north2,0.01203860872773801
+867,Network Intelligence Center Network Analyzer Resource Hours,europe-north2,0.01203860872773801
+878,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-north2,0.01203860872773801
+496,Gemini 1.5 Pro Text Input - Predictions,europe-west3,0.011970801218609562
+504,Gemini 1.5 Pro Text Output - Predictions,europe-west3,0.011970801218609562
+492,Gemini 1.5 Pro Text Input (Long) - Predictions,europe-west3,0.01197080121860956
+843,Network Data Transfer GCP Inter Region within Europe,europe-west4,0.01191195030249314
+1098,Regional Archive Class A Operations,europe-west1,0.011845570061804308
+192,Cloud Run Network Internet Data Transfer Out Europe to Europe,europe-west9,0.011797349592549343
+220,Cloud SQL for MySQL: Regional - 2 vCPU + 7.5GB RAM in Paris,europe-west9,0.011771929812466572
+240,Cloud SQL for MySQL: Zonal - 2 vCPU + 7.5GB RAM in Paris,europe-west9,0.011771929812466572
+1261,Spot Preemptible N4 Instance Core running in Belgium,europe-west1,0.011749523606892168
+1262,Spot Preemptible N4 Instance Ram running in Belgium,europe-west1,0.011749523606892168
+1034,Networking Private Service Connect Consumer End Point,europe-west4,0.011623386717867053
+909,Network Inter Region Data Transfer Out from Paris to Madrid,europe-west9,0.01157763531441297
+727,Memory Allocation Time (Jobs) in europe-west9,europe-west9,0.011516379392435754
+270,Cloud SQL for PostgreSQL: Regional - Enterprise Plus N vCPU in Paris,europe-west9,0.011493814510926955
+266,Cloud SQL for PostgreSQL: Regional - Enterprise Plus Data Cache Storage in Paris,europe-west9,0.011493814510926953
+285,Cloud SQL for PostgreSQL: Zonal - Enterprise Plus Data Cache Storage in Paris,europe-west9,0.011493814510926953
+286,Cloud SQL for PostgreSQL: Zonal - Enterprise Plus N RAM in Paris,europe-west9,0.011493814510926953
+287,Cloud SQL for PostgreSQL: Zonal - Enterprise Plus N vCPU in Paris,europe-west9,0.011493814510926952
+272,Cloud SQL for PostgreSQL: Regional - Enterprise Plus Standard Storage in Paris,europe-west9,0.011493814510926952
+268,Cloud SQL for PostgreSQL: Regional - Enterprise Plus N RAM in Paris,europe-west9,0.011493814510926952
+303,Cloud SQL for PostgreSQL: Zonal - Small instance in Paris,europe-west9,0.011394621705852362
+223,Cloud SQL for MySQL: Regional - 4 vCPU + 15GB RAM in Paris,europe-west9,0.011339935430382975
+406,Download Worldwide Destinations (excluding Asia & Australia),europe,0.011306371971140209
+261,Cloud SQL for MySQL: Zonal - Standard storage in Paris,europe-west9,0.011271354841263499
+365,Compute Flexible Committed Use Discounts - 3 Year,europe-north2,0.011265054147594884
+359,Compute Flexible Committed Use Discounts - 1 Year,europe-north2,0.011265054147594884
+1129,Regional Internal Application Load Balancer Proxy Instance Charge for Paris (europe-west9),europe-west9,0.011206689942998766
+555,Gemini 2.5 Pro Thinking Text Output - Predictions,europe-west4,0.011180853770353605
+553,Gemini 2.5 Pro Text Output - Predictions,europe-west4,0.011180853770353605
+775,Multi-Region Nearline Class A Operations,europe,0.011154652390518237
+319,Cloud SQL: Backups in Paris,europe-west9,0.011128501030338371
+881,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-west3,0.011115381214747096
+859,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-west3,0.011115381214747096
+1145,Regional Nearline Class B Operations,europe-west1,0.011083826930145996
+507,Gemini 2.0 Flash Audio Input - Predictions,europe-west4,0.011082492230436761
+331,Commitment - dollar based v1: Cloud SQL database europe-north1 for 1 year,europe-north1,0.011067737080918497
+280,Cloud SQL for PostgreSQL: Regional - Standard storage in Finland,europe-north1,0.011053309519765037
+283,Cloud SQL for PostgreSQL: Regional - vCPU in Finland,europe-north1,0.011053309519765036
+276,Cloud SQL for PostgreSQL: Regional - RAM in Finland,europe-north1,0.011053309519765036
+870,Network Intelligence Center Network Analyzer Resource Hours,europe-west3,0.011047106384813895
+457,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-west3,0.011019224990057806
+236,Cloud SQL for MySQL: Regional - Standard storage in Paris,europe-west9,0.01096794945323315
+308,Cloud SQL for PostgreSQL: Zonal - Standard storage in Paris,europe-west9,0.010957977467395144
+216,Cloud Run functions Min-Instance Memory (Request-based billing) in europe-west9,europe-west9,0.010884783033355485
+212,Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west9,europe-west9,0.010884783033355485
+1329,Text query operation for interacting with Dialogflow CX agents,europe-west1,0.010801767934661043
+218,Cloud SQL Committed Use Discounts - europe-west9 - 3 Year,europe-west9,0.01077489617602697
+227,Cloud SQL for MySQL: Regional - Enterprise Plus N RAM in Paris,europe-west9,0.01068889064869729
+225,Cloud SQL for MySQL: Regional - Enterprise Plus Data Cache Storage in Paris,europe-west9,0.01068889064869729
+229,Cloud SQL for MySQL: Regional - Enterprise Plus N vCPU in Paris,europe-west9,0.01068889064869729
+313,Cloud SQL for PostgreSQL: Zonal - vCPU in Paris,europe-west9,0.01064317762583794
+298,Cloud SQL for PostgreSQL: Zonal - RAM in Paris,europe-west9,0.01064317762583794
+234,Cloud SQL for MySQL: Regional - RAM in Paris,europe-west9,0.010610624849129408
+238,Cloud SQL for MySQL: Regional - vCPU in Paris,europe-west9,0.010610624849129408
+967,Networking Cloud Armor Requests,europe-west1,0.01052225915800833
+486,Gemini 1.5 Pro Image Input (Long) - Predictions,europe-west3,0.010471166129667846
+715,ManagedZone,europe-west9-c,0.01044958980681742
+119,Cloud CDN Europe Intra-Region Cache Fill,global,0.010406414327705518
+232,Cloud SQL for MySQL: Regional - Extended support vCPU v57 in Paris,europe-west9,0.01037223279605198
+380,Cross Regional Internal Application Load Balancer Proxy Instance Charge for Belgium (europe-west1),europe-west1,0.010367677037713017
+257,Cloud SQL for MySQL: Zonal - Serverless Exports in Paris,europe-west9,0.010199605769048601
+335,Commitment - dollar based v1: Cloud SQL database europe-west9 for 3 years,europe-west9,0.010195620994533246
+1272,Standard Storage US Multi-region,us,0.010108747642545638
+326,Coldline Data Retrieval,europe-west1,0.010107031921613894
+1105,Regional Coldline Class B Operations,europe-west1,0.010107031921613892
+1327,Tensorboard storage,europe-west1,0.010061932948975382
+660,Jobs CPU in europe-west9,europe-west9,0.010045301767993113
+281,Cloud SQL for PostgreSQL: Regional - Standard storage in Paris,europe-west9,0.00993346505539911
+284,Cloud SQL for PostgreSQL: Regional - vCPU in Paris,europe-west9,0.00993346505539911
+277,Cloud SQL for PostgreSQL: Regional - RAM in Paris,europe-west9,0.00993346505539911
+776,Multi-Region Nearline Class A Operations,europe-west1,0.009872700157518281
+714,ManagedZone,europe-west9-b,0.009849881570150668
+188,Cloud Run Network Inter Region Data Transfer Out Europe to Europe,europe-west9,0.0098270263102295
+1027,Networking Private Nat Gateway Uptime,europe-west1,0.009821126976207638
+430,E2 Instance Ram running in Madrid,europe-southwest1,0.009759716950201837
+423,E2 Instance Core running in Madrid,europe-southwest1,0.009759716950201837
+341,Commitment - dollar based v1: GCE for 1 year,europe-southwest1,0.009759716950201837
+352,Commitment - dollar based v1: GCE for 3 years,europe-southwest1,0.009759716950201834
+597,Global External Application Load Balancer Outbound Data Processing for Belgium (europe-west1),europe-west1,0.009741495953305698
+604,HSM symmetric cryptographic operations,europe-west1,0.009686328779177982
+22,Active HSM symmetric key versions,europe-west1,0.009686328779177982
+1328,Text interactions with Vertex AI Conversation - Chat Experience,europe-west1,0.009667972373998468
+322,Cloud Speech-to-Text Recognition,eu,0.009664825333338718
+255,Cloud SQL for MySQL: Zonal - RAM in Paris,europe-west9,0.009592855932958614
+264,Cloud SQL for MySQL: Zonal - vCPU in Paris,europe-west9,0.009592855932958614
+476,Gemini 1.5 Flash Text Input (Long) - Predictions,europe-west9,0.009525638253972048
+1147,Regional Nearline Class B Operations,europe-west9,0.009488289028220373
+987,Networking Cloud Load Balancing Features User Defined Header,europe-west1,0.009470320759334147
+1208,Services Memory (Request-based billing),europe-west9,0.009406579109858367
+458,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-west4,0.009399630833916355
+482,Gemini 1.5 Flash Text Output (Long) - Predictions,europe-west9,0.009397321555224322
+1192,Services CPU (Instance-based billing) in europe-west1,europe-west1,0.009331238292630238
+410,Download Worldwide Destinations (excluding Asia & Australia),europe-west4,0.009326809526240834
+1158,Regional Standard Class B Operations,europe-west9,0.009298184395342945
+565,Gemini Pro Text Output - Predictions,europe-west9,0.009282182455616779
+1202,Services Memory (Instance-based billing) in europe-west1,europe-west1,0.009266227762041234
+98,Bucket Tagging Storage,europe-west9,0.009224951591456337
+834,Nearline Storage Paris,europe-west9,0.009214153950592104
+1198,Services CPU (Request-based billing),europe-west9,0.009157310172589658
+151,Cloud Load Balancer Forwarding Rule Additional for Frankfurt (europe-west3),europe-west3,0.00915392258489263
+246,Cloud SQL for MySQL: Zonal - Extended support vCPU v57 in Paris,europe-west9,0.00908928922758905
+1284,Static Ip Charge in Zurich,europe-west6,0.00902072691349529
+409,Download Worldwide Destinations (excluding Asia & Australia),europe-west3,0.009018454015140663
+663,Jobs Memory in europe-west9,europe-west9,0.008996703580680561
+884,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-west9,0.008956996560289181
+1003,Networking Cloud Nat Data Processing,europe-west4,0.008949807979016336
+873,Network Intelligence Center Network Analyzer Resource Hours,europe-west9,0.008945678536164526
+1281,Static Ip Charge in Netherlands,europe-west4,0.008914302989826144
+460,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-west9,0.008892647557813951
+862,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-west9,0.008888404033788341
+1042,Networking Private Service Connect Partner Select End Point,europe-west9,0.008887871993521495
+413,Dual-Region Standard Class A Operations,europe,0.008886105643117172
+1128,Regional Internal Application Load Balancer Proxy Instance Charge for Frankfurt (europe-west3),europe-west3,0.008868615212591222
+1005,Networking Cloud Nat Data Processing,europe-west9,0.008840283249700643
+860,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-west4,0.008839295205961665
+1205,Services Memory (Instance-based billing) in europe-west9,europe-west9,0.008817723649902373
+414,Dual-Region Standard Class B Operations,europe,0.008799201072302356
+1195,Services CPU (Instance-based billing) in europe-west9,europe-west9,0.008753296745295026
+1014,Networking Cloud Nat Gateway Uptime,europe-west9,0.008734329317130434
+996,Networking Cloud NAT IP Usage,europe-west9,0.008726454912234031
+882,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-west4,0.008711462836975397
+871,Network Intelligence Center Network Analyzer Resource Hours,europe-west4,0.008711462836975397
+839,Network Data Transfer GCP Inter Region within Europe,europe,0.008662284124890958
+193,"Cloud Run Network Internet Data Transfer Out Intercontinental (Excl Oceania, Africa and China)",europe-west1,0.008585981129810984
+652,Jobs,europe-central2,0.008574635994883922
+1024,Networking Private Nat Data Processing,europe-west1,0.008542423146170592
+1012,Networking Cloud Nat Gateway Uptime,europe-west4,0.008488073169702171
+80,Balanced PD Capacity in Finland,europe-north1,0.008462902663823418
+1303,Storage PD Capacity in Zurich,europe-west6,0.008291787381995788
+278,Cloud SQL for PostgreSQL: Regional - Serverless Exports in Paris,europe-west9,0.008257150325082521
+1123,Regional Internal Application Load Balancer Inbound Data Processing for Paris (europe-west9),europe-west9,0.0082505122329847
+528,Gemini 2.5 Flash GA Text Input - Predictions,europe-west9,0.008250354379494505
+535,Gemini 2.5 Flash GA Thinking Text Output - Predictions,europe-west9,0.008250354379494503
+531,Gemini 2.5 Flash GA Text Output (Thinking On) - Predictions,europe-west9,0.008250354379494503
+426,E2 Instance Core running in Stockholm,europe-north2,0.00822082682653594
+433,E2 Instance Ram running in Stockholm,europe-north2,0.00822082682653594
+826,Nearline Data Retrieval,europe-west1,0.008204144526004148
+830,Nearline Storage Belgium (Early Delete),europe-west1,0.008178547544685475
+907,Network Inter Region Data Transfer Out from Paris to Frankfurt,europe-west9,0.008133971128306458
+244,Cloud SQL for MySQL: Zonal - Extended support vCPU v56 in Belgium,europe-west1,0.008085260464727356
+835,Nearline Storage Paris (Early Delete),europe-west9,0.007983158536498343
+833,Nearline Storage Netherlands,europe-west4,0.007979576240972874
+1218,Services Min Instance Memory (Request-based billing),europe-west9,0.007955532517283686
+1213,Services Min Instance CPU (Request-based billing),europe-west9,0.007936472838877169
+45,Archive Storage Belgium,europe-west1,0.007918556031862747
+162,Cloud NGFW Standard Rules: Data Processing Fee,europe-west9,0.007840927190156444
+1146,Regional Nearline Class B Operations,europe-west4,0.007650806262206764
+827,Nearline Data Retrieval,europe-west4,0.007650806262206762
+968,Networking Cloud Armor Requests,europe-west3,0.007642239168631269
+994,Networking Cloud NAT IP Usage,europe-west4,0.007552333366286575
+963,Networking Cloud Armor Policy Regional,europe-west4,0.00754602734325557
+978,Networking Cloud Armor Rule Regional,europe-west4,0.00754602734325557
+1268,Standard Storage Frankfurt Dual-region,europe-west3,0.007487871204051917
+601,Global External Proxy Network Load Balancer Inbound Data Processing for Paris (europe-west9),europe-west9,0.007445099000263093
+1324,Synthetic Monitor Executions,us-west1,0.00742950322376643
+502,Gemini 1.5 Pro Text Output (Long) - Predictions,europe-west9,0.007395609334463988
+1270,Standard Storage Paris,europe-west9,0.007343894832129128
+587,GenerateContent output token count for Gemini 1.5 Flash when input is longer than 128k tokens,global,0.007291309697307216
+595,Global External Application Load Balancer Inbound Data Processing for Paris (europe-west9),europe-west9,0.007259329187027274
+823,NVIDIA L4 GPU with no zonal redundancy in europe-west1,europe-west1,0.007243274705276827
+1154,Regional Standard Class A Operations,europe-west9,0.007208521519978638
+6, Gemini 2.5 Flash GA Input Image Caching (Long),europe-west1,0.007149920087035987
+588,GenerateContent output token count for Gemini 1.5 Flash when input is up to 128k tokens,global,0.007141856012044141
+1125,Regional Internal Application Load Balancer Outbound Data Processing for Paris (europe-west9),europe-west9,0.0071218023388312
+479,Gemini 1.5 Flash Text Input - Predictions,europe-west9,0.007011786544905561
+485,Gemini 1.5 Flash Text Output - Predictions,europe-west9,0.007011786544905561
+561,Gemini Pro Text Input - Predictions,europe-west9,0.006971303162187529
+10, Gemini 2.5 Flash Input Audio Caching ,europe-west1,0.006845525110488228
+524,Gemini 2.5 Flash GA Image Input (Long) - Predictions,europe-west1,0.006845525110488228
+593,Global External Application Load Balancer Inbound Data Processing for Belgium (europe-west1),europe-west1,0.006826300377657775
+599,Global External Application Load Balancer Outbound Data Processing for Paris (europe-west9),europe-west9,0.006815610187221504
+1035,Networking Private Service Connect Consumer End Point,europe-west9,0.0067972217999768495
+453,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),europe-north1,0.0067213357679778325
+438,Embeddings for Text - Predictions,us-central1,0.006609616032688013
+657,Jobs,us-central1,0.006360627306527553
+603,Global External Proxy Network Load Balancer Outbound Data Processing for Paris (europe-west9),europe-west9,0.006332141651776103
+411,Download Worldwide Destinations (excluding Asia & Australia),europe-west9,0.0063261689078629255
+1321,Synthetic Monitor Executions,southamerica-east1,0.006311425690327614
+1228,Spans ingested,us-east1,0.0062398194731989425
+1009,Networking Cloud Nat Gateway Uptime,europe-north1,0.006162248090450251
+160,Cloud NGFW Standard Rules: Data Processing Fee,europe-west1,0.006069393476490086
+583,GenerateContent input token count for Gemini 1.5 Flash when input is longer than 128k tokens,global,0.006034638702892048
+324,Cloud Speech-to-Text Recognition,europe-west4,0.005999432651176952
+494,Gemini 1.5 Pro Text Input (Long) - Predictions,europe-west9,0.005993329589128888
+506,Gemini 1.5 Pro Text Output - Predictions,europe-west9,0.005993329589128888
+498,Gemini 1.5 Pro Text Input - Predictions,europe-west9,0.005993329589128888
+628,Imagen 4 Generation (output),us-central1,0.005948393845192202
+1025,Networking Private Nat Data Processing,europe-west9,0.005923257112892502
+1029,Networking Private Nat Gateway Uptime,europe-west9,0.005910749842120745
+488,Gemini 1.5 Pro Image Input (Long) - Predictions,europe-west9,0.005884128163672046
+1044,Networking Service Directory API Calls,europe-west1,0.005869244422229602
+970,Networking Cloud Armor Requests,europe-west9,0.005770052963719508
+1144,Regional Nearline Class A Operations,europe-west9,0.0056693994733164575
+584,GenerateContent input token count for Gemini 1.5 Flash when input is up to 128k tokens,global,0.005523336908751376
+991,Networking Cloud NAT IP Usage,europe-north1,0.005481029137582549
+855,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,europe-north1,0.005481029137582549
+1051,Notebooks GPU Standard Management Fee,europe-west1-b,0.005411944765903086
+1021,Networking Data Transfer for traffic between Cloud and Hybrid,europe-west9,0.005406495943088842
+5, Gemini 2.5 Flash GA Input Image Caching,europe-west1,0.005400570267040779
+523,Gemini 2.5 Flash GA Audio Input - Predictions,europe-west1,0.005400570267040779
+877,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,europe-north1,0.005286165482233302
+866,Network Intelligence Center Network Analyzer Resource Hours,europe-north1,0.005286165482233302
+807,N2 Instance Ram running in Netherlands,europe-west4,0.005276374704186398
+800,N2 Instance Core running in Netherlands,europe-west4,0.005276374704186398
+655,Jobs,europe-west3,0.0052294869471887035
+8, Gemini 2.5 Flash GA Input Text Caching (Long),europe-west1,0.005184522094294987
+85,Balanced PD Capacity in Stockholm,europe-north2,0.005123207031168772
+1032,Networking Private Service Connect Consumer Data Processing,europe-west9,0.005046643832260426
+525,Gemini 2.5 Flash GA Image Input - Predictions,europe-west1,0.005036154845442578
+28,Active software symmetric key versions,europe-central2,0.00499089120639075
+340,Commitment - dollar based v1: GCE for 1 year,europe-north2,0.004965256814773415
+351,Commitment - dollar based v1: GCE for 3 years,europe-north2,0.004965256814773415
+245,Cloud SQL for MySQL: Zonal - Extended support vCPU v57 in Belgium,europe-west1,0.004964242766289362
+95,Bucket Tagging Storage,eu,0.004787875142180381
+590,GenerateContent output token count for Gemini 1.5 Pro when input is up to 128k tokens,global,0.0047865533960616624
+243,Cloud SQL for MySQL: Zonal - Extended support g1-small v57 in Belgium,europe-west1,0.004743835532332972
+491,Gemini 1.5 Pro Image Input - Predictions,europe-west9,0.004718821552381349
+844,Network Data Transfer GCP Inter Region within Europe,europe-west9,0.004695398226093278
+7, Gemini 2.5 Flash GA Input Text Caching,europe-west1,0.004609050073305822
+526,Gemini 2.5 Flash GA Text Input (Long) - Predictions,europe-west1,0.004609050073305822
+532,Gemini 2.5 Flash GA Thinking Text Output (Long) - Predictions,europe-west1,0.004609050073305822
+530,Gemini 2.5 Flash GA Text Output (Thinking On) - Predictions,europe-west1,0.004609050073305822
+527,Gemini 2.5 Flash GA Text Input - Predictions,europe-west1,0.004609050073305822
+529,Gemini 2.5 Flash GA Text Output (Thinking On and Long) - Predictions,europe-west1,0.004609050073305822
+1221,Services NVIDIA L4 GPU with no zonal redundancy in europe-west1,europe-west1,0.004515652399507249
+586,GenerateContent input token count for Gemini 1.5 Pro when input is up to 128k tokens,global,0.00443008999741369
+533,Gemini 2.5 Flash GA Thinking Text Output - Predictions,europe-west1,0.004303975236065283
+1378,Vertex AI: Training/Pipelines on N2 Instance Core running in Finland,europe-north1,0.004268565825628008
+654,Jobs,europe-west2,0.003959622122766993
+1073,Prometheus Samples Ingested,europe-west2,0.003903143786872049
+1183,Secret version replica storage,europe-central2,0.0038683600466963416
+653,Jobs,europe-west1,0.0037903029310410717
+1047,Networking Service Directory Registered Resource,europe-west9,0.0037529138614250785
+383,Cross Regional Internal Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),europe-west1,0.003737555779907309
+752,Metadata storage,europe-west9,0.003674726154392464
+386,Cryptographic operations with a software symmetric key,europe-central2,0.00356090566820474
+1162,Regional Standard Snapshot Early Deletion in Paris,europe-west9,0.00345008238271878
+385,Cross Regional Internal Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),europe-west1,0.0034018301162706613
+33,Active software symmetric key versions,europe-west3,0.0033842121408738505
+651,Jobs,asia-northeast1,0.003355313073378157
+1271,Standard Storage Paris Dual-region,europe-west9,0.003104041652046145
+950,Networking Cloud Armor Enterprise Annual: Data Processing Fee for Network DDoS Protection,europe-west9,0.0030766810557483195
+1256,Spot Preemptible N2 Instance Core running in Paris,europe-west9,0.0029624015240657235
+1258,Spot Preemptible N2 Instance Ram running in Paris,europe-west9,0.0029624015240657235
+309,Cloud SQL for PostgreSQL: Zonal - Standard storage in Warsaw,europe-central2,0.002945805945104446
+517,Gemini 2.0 Flash Text Output (Long) - Predictions,europe-west9,0.002927459968482929
+1138,Regional Kubernetes Clusters,europe-central2,0.002872330402700214
+656,Jobs,europe-west6,0.002771819131048937
+863,Network Intelligence Center Network Analyzer Resource Hours,asia-east2,0.0026360896690493683
+450,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),asia-east2,0.0026360896690493683
+852,Network Intelligence Center Internet to Google Cloud Performance Resource Hours,asia-east2,0.002636089669049368
+997,Networking Cloud Nat Data Processing,asia-east2,0.002636089669049368
+874,Network Intelligence Center Topology and Google Cloud Performance Resource Hours,asia-east2,0.002636089669049368
+1006,Networking Cloud Nat Gateway Uptime,asia-east2,0.002636089669049368
+988,Networking Cloud NAT IP Usage,asia-east2,0.002636089669049368
+537,Gemini 2.5 Flash Ga Thinking Text Output - Predictions,europe-west1,0.0024735262126220426
+536,Gemini 2.5 Flash Ga Text Output (Thinking On and Long) - Predictions,europe-west1,0.0024735262126220426
+627,Imagen 4 Generation (output),europe-west1,0.0023867642301978716
+578,Generate content output token count Gemini 2.5 Pro Experimental long input text,global,0.002382636656962502
+579,Generate content output token count Gemini 2.5 Pro Experimental short input text,global,0.002382636656962502
+569,Generate content cached input token count gemini 2.5 pro preview short input,global,0.002382636656962502
+568,Generate content cached input token count gemini 2.5 pro preview long input,global,0.0023826366569625014
+570,Generate content input token count Gemini 2.5 Pro Experimental long input text,global,0.0023826366569625014
+9, Gemini 2.5 Flash GA Input Text Caching Storage,europe-west1,0.0023220994478741043
+82,Balanced PD Capacity in Madrid,europe-southwest1,0.0023208406623993583
+576,Generate content input token count gemini 2.5 flash long input text,global,0.0023051713690528074
+589,GenerateContent output token count for Gemini 1.5 Pro when input is longer than 128k tokens,global,0.002295424281251849
+585,GenerateContent input token count for Gemini 1.5 Pro when input is longer than 128k tokens,global,0.002295424281251849
+384,Cross Regional Internal Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),europe-west1,0.0022934361294943747
+1273,Standard Storage Warsaw,europe-central2,0.0022704665837840377
+145,Cloud Firestore Storage Paris (named databases),europe-west9,0.0022447722325357952
+1236,Spot Preemptible E2 Instance Core running in Frankfurt,europe-west3,0.0021722860761667967
+1244,Spot Preemptible E2 Instance Ram running in Frankfurt,europe-west3,0.0021722860761667967
+778,Multi-Region Standard Class A Operations,europe-west9,0.002169123640934617
+624,Imagen 3 Generation (output),europe-west9,0.002153789276470948
+521,Gemini 2.0 Flash Text Output - Predictions,europe-west9,0.002153789276470948
+511,Gemini 2.0 Flash Text Input (Long) - Predictions,europe-west9,0.002153789276470948
+514,Gemini 2.0 Flash Text Input - Predictions,europe-west9,0.0021537892764709474
+650,Issued Certificate Count (Enterprise),europe-west1,0.0021409818313624144
+382,Cross Regional Internal Proxy Network Load Balancer Forwarding Rule Additional for Belgium (europe-west1),europe-west1,0.0021236100352686614
+582,GenerateContent audio input token count for Gemini 2.0 Flash,global,0.0021107264453860772
+387,Cryptographic operations with a software symmetric key,europe-west1,0.002045898088022232
+572,Generate content input token count Gemini 2.5 Pro input audio,global,0.002021038601877994
+955,Networking Cloud Armor Enterprise Paygo: Data Processing Fee for Network DDoS Protection,europe-west9,0.002012582312717126
+840,Network Data Transfer GCP Inter Region within Europe,europe-central2,0.001952609267800604
+1187,Secret version replica storage,europe-west3,0.0019063451270949915
+31,Active software symmetric key versions,europe-west1,0.0018202160071946539
+567,Generate content cached input token count gemini 2.5 flash input short text,global,0.0018153257171939494
+87,BidiGenerateContent audio input token count for Gemini 2.0 Flash Live,global,0.0017328309146946272
+89,BidiGenerateContent text input token count for Gemini 2.0 Flash Live,global,0.0017328309146946272
+91,BidiGenerateContent text output token count for Gemini 2.0 Flash Live,global,0.0017328309146946272
+545,Gemini 2.5 Flash Lite Text Output - Predictions,europe-west9,0.001677849509440529
+543,Gemini 2.5 Flash Lite Text Input - Predictions,europe-west9,0.0016778495094405285
+637,Inter-region data delivery from EMEA to EMEA,europe-west3,0.0016253533214203666
+571,Generate content input token count Gemini 2.5 Pro Experimental short input text,global,0.0016065997371224952
+625,Imagen 3 Generation (output),global,0.001571213653558185
+592,GenerateContent text output token count for Gemini 2.0 Flash,global,0.0015702430470914868
+774,Monthly Active CA (Enterprise),europe-west1,0.001559867709755703
+323,Cloud Speech-to-Text Recognition,europe-west3,0.0015409375229583186
+577,Generate content input token count gemini 2.5 flash short input text,global,0.00153751654953903
+1332,Tier 2 Monthly Active Users,us-east1,0.0015368274647920227
+534,Gemini 2.5 Flash GA Thinking Text Output - Predictions,europe-west4,0.0015215260280542929
+591,GenerateContent text input token count for Gemini 2.0 Flash,global,0.0014799551741863334
+1181,Secret access operations,europe-west4,0.0013733700354252728
+88,BidiGenerateContent audio input token count for Gemini 2.5 Flash 001,global,0.0013549353840031772
+90,BidiGenerateContent text input token count for Gemini 2.5 Flash 001,global,0.001354935384003177
+92,BidiGenerateContent text output token count for Gemini 2.5 Flash 001,global,0.001354935384003177
+1179,Secret access operations,europe-west1,0.001349692439296275
+581,Generate content output token count gemini 2.5 flash short input text,global,0.001341616937788997
+1188,Secret version replica storage,europe-west4,0.0013383697703219892
+735,Message Delivery Basic,europe-west1,0.001308173414795897
+580,Generate content output token count Gemini 2.5 Pro short output text,global,0.001302834425597439
+36,Active software symmetric key versions,europe-west9,0.0013019245877756535
+1180,Secret access operations,europe-west3,0.0013005834355403565
+953,Networking Cloud Armor Enterprise Paygo: Data Processing Fee for Load Balancer,europe-west9,0.001248298800506403
+1185,Secret version replica storage,europe-west1,0.0012257204851583118
+1312,Storage PD Snapshot in Warsaw,europe-central2,0.001220667574582637
+388,Cryptographic operations with a software symmetric key,europe-west9,0.001199546764036848
+405,Download China,europe-west9,0.0011444821639724117
+404,Download Australia,europe-west9,0.0011444821639724114
+70,Backup for GKE: Network Data Transfer GCP Inter Region within Europe,europe-west1,0.0011176169184858708
+1160,Regional Standard Snapshot Early Deletion in Frankfurt,europe-west3,0.0010984662227358224
+1164,Regional Standard Snapshot Early Deletion in Warsaw,europe-central2,0.0010713972859780975
+1052,Number of queries with enterprise web grounding.,europe-west1,0.0010657057366984292
+573,Generate content input token count Gemini 2.5 Pro short input text,global,0.0010634330335039207
+1, Gemini 2.0 Flash Image Input - Predictions,europe-west9,0.00103048367072091
+1290,Storage Machine Image in European Union,eu,0.0010096609801512615
+738,Message Delivery Basic,europe-west3,0.0009815526081184064
+969,Networking Cloud Armor Requests,europe-west4,0.0009782238770453535
+1182,Secret access operations,europe-west9,0.0009624656516606004
+1241,Spot Preemptible E2 Instance Core running in Warsaw,europe-central2,0.0009305289993294789
+1249,Spot Preemptible E2 Instance Ram running in Warsaw,europe-central2,0.0009305289993294789
+748,Message Delivery to BigQuery,europe-west9,0.0008916654165857311
+1190,Secret version replica storage,europe-west9,0.0008544407787212969
+574,Generate content input token count gemini 2.5 flash lite long input text,global,0.0008305628172824886
+1307,Storage PD Snapshot in Finland,europe-north1,0.0008302826100581279
+636,Inter-region data delivery from EMEA to EMEA,europe-west2,0.000822893729567379
+1246,Spot Preemptible E2 Instance Ram running in Netherlands,europe-west4,0.0008122085937225513
+1159,Regional Standard Snapshot Early Deletion in Eemshaven,europe-west4,0.0008122085937225513
+1238,Spot Preemptible E2 Instance Core running in Netherlands,europe-west4,0.0008122085937225513
+575,Generate content input token count gemini 2.5 flash lite short input text,global,0.000801966913645074
+407,Download Worldwide Destinations (excluding Asia & Australia),europe-central2,0.0007963116030261869
+899,Network Inter Region Data Transfer Out from Finland to Frankfurt,europe-north1,0.0007310358323039206
+1243,Spot Preemptible E2 Instance Ram running in Finland,europe-north1,0.0007240186679416623
+1161,Regional Standard Snapshot Early Deletion in Hamina,europe-north1,0.0007240186679416623
+1235,Spot Preemptible E2 Instance Core running in Finland,europe-north1,0.0007240186679416623
+781,Multi-regional Snapshot download within Europe,eu,0.0007215120061598492
+1305,Storage PD Snapshot in European Union,eu,0.0007124058654855423
+1318,Subscriptions message backlog,europe-west9,0.0007034789870142261
+742,Message Delivery Basic,europe-west9,0.0007022920232308233
+746,Message Delivery Basic,us-east4,0.000685467673265925
+1336,Topics message backlog,europe-west1,0.0006848924105089257
+29,Active software symmetric key versions,europe-north1,0.0006551741916099401
+643,Inter-region data delivery from North America to EMEA,us-east4,0.0006365636978259617
+638,Inter-region data delivery from EMEA to EMEA,europe-west9,0.0006206840489077502
+480,Gemini 1.5 Flash Text Input - Predictions,us-central1,0.0006170915737983301
+737,Message Delivery Basic,europe-west2,0.0005881543719622694
+1340,Tpu-v2 Accelerator Europe,europe-west4,0.0005701086814882725
+1342,Tpu-v3 Accelerator Europe,europe-west4,0.0005701086814882725
+1341,Tpu-v2 Preemptible Accelerator Europe,europe-west4,0.0005612756362596977
+1306,Storage PD Snapshot in European Union,europe,0.0005541880655938888
+1317,Subscriptions message backlog,europe-west1,0.0005402848619522681
+736,Message Delivery Basic,europe-west12,0.0005394489505706535
+745,Message Delivery Basic,us-east1,0.0005274559174881158
+642,Inter-region data delivery from North America to EMEA,us-east1,0.0005117033955651264
+540,Gemini 2.5 Flash Lite Audio Input - Predictions,europe-west9,0.0004926508140964091
+508,Gemini 2.0 Flash Audio Input - Predictions,europe-west9,0.00046592811894613
+1186,Secret version replica storage,europe-west2,0.00044942107793425045
+41,Analysis,us,0.0004346806692588623
+744,Message Delivery Basic,us-central2,0.0004238251144764262
+1333,Tier 2 Monthly Active Users,us-east7,0.00041653119311873827
+1339,Topics message backlog,europe-west9,0.0004115375919316056
+641,Inter-region data delivery from North America to EMEA,us-central2,0.00040764732412858104
+836,Network CDN Cache Fill from Europe to Asia Pacific,global,0.00040499664500108636
+782,Multi-regional Snapshot upload within Europe,eu,0.0003975066127533181
+11, Gemini 2.5 Flash Lite Input Text Caching,europe-west9,0.00036334853542973353
+1338,Topics message backlog,europe-west4,0.0003605906376861417
+739,Message Delivery Basic,europe-west4,0.0003605906376861417
+1331,Tier 2 Monthly Active Users,us-central2,0.0003592162390798255
+34,Active software symmetric key versions,europe-west4,0.00030025815019443287
+1311,Storage PD Snapshot in Turin,europe-west12,0.00029469555531083435
+634,Inter-region data delivery from Australia to EMEA,australia-southeast1,0.0002927313286829725
+1299,Storage PD Capacity in London,europe-west2,0.0002810211948640909
+635,Inter-region data delivery from Australia to EMEA,australia-southeast2,0.00026199454956610534
+1048,Neural Translation Model Predictions,global,0.00024740458679987703
+640,Inter-region data delivery from North America to EMEA,us-central1,0.00024312536360850137
+743,Message Delivery Basic,us-central1,0.00023359910805093256
+541,Gemini 2.5 Flash Lite Image Input - Predictions,europe-west9,0.00020947916015513892
+645,Inter-region data delivery from North America to EMEA,us-west3,0.00019761340513863902
+1049,Neural Translation Model Predictions In Translation V3,global,0.00019433363275809355
+377,Confidential Computing Instance Core,europe-west9,0.0001874697247205633
+631,Inter-region data delivery from Asia Pacific to EMEA,asia-northeast1,0.00018192980155620737
+632,Inter-region data delivery from Asia Pacific to EMEA,asia-northeast2,0.0001809789412015858
+838,Network CDN Europe Intra-Region Cache Fill,global,0.00017993717106158349
+1337,Topics message backlog,europe-west3,0.00016005388191606175
+648,Internet data delivery from EMEA to EMEA,europe-central2,0.00014629337517547018
+546,Gemini 2.5 Flash Lite Thinking Text Output - Predictions,europe-west9,0.00014053944258699477
+4, Gemini 2.0 Flash Input Text Caching Storage,europe-west9,0.00014053944258699474
+35,Active software symmetric key versions,europe-west8,0.00013794880386227437
+763,Micro Instance with burstable CPU running in Netherlands,europe-west4,0.00013521393439479187
+44,Archive Data Retrieval,europe-north1,0.00013001566153386852
+1099,Regional Archive Class B Operations,europe-north1,0.00012486392028956497
+32,Active software symmetric key versions,europe-west10,0.00012384017472549395
+1316,Subscriptions message backlog,europe-southwest1,0.00010242044900364752
+538,Gemini 2.5 Flash Image Output - Predictions,europe-central2,9.339018839105532e-05
+1248,Spot Preemptible E2 Instance Ram running in Stockholm,europe-north2,7.919001438388821e-05
+1240,Spot Preemptible E2 Instance Core running in Stockholm,europe-north2,7.919001438388821e-05
+927,Network Internet Data Transfer Out from Frankfurt to Apac(Excluding Korea and Indonesia),europe-west3,7.148602902987246e-05
+639,Inter-region data delivery from North America to EMEA,northamerica-northeast1,7.081784655714227e-05
+30,Active software symmetric key versions,europe-southwest1,7.064851138058895e-05
+376,Confidential Computing Instance Core,europe-west1,6.764664772660982e-05
+378,Confidential Computing Instance RAM,europe-west1,6.764664772660981e-05
+758,Metric Volume,europe-west6,6.732561944413457e-05
+1330,Tier 2 Monthly Active Users,us-central1,5.581548879661132e-05
+1189,Secret version replica storage,europe-west8,5.217738163701123e-05
+649,Internet data delivery from EMEA to EMEA,europe-west3,5.123558083314105e-05
+1237,Spot Preemptible E2 Instance Core running in Madrid,europe-southwest1,5.04709238439604e-05
+1245,Spot Preemptible E2 Instance Ram running in Madrid,europe-southwest1,5.0470923843960394e-05
+837,Network CDN Cache Fill from Europe to North America,global,4.9637150333659745e-05
+1184,Secret version replica storage,europe-southwest1,4.716630337289843e-05
+910,Network Inter Region Data Transfer Out from Paris to Netherlands,europe-west9,4.502791966432498e-05
+966,Networking Cloud Armor Requests,europe-southwest1,3.3182257953163904e-05
+1000,Networking Cloud Nat Data Processing,europe-north1,3.276354408542015e-05
+1335,Topics message backlog,europe-southwest1,2.279344017238376e-05
+842,Network Data Transfer GCP Inter Region within Europe,europe-west2,2.212852537825856e-05
+747,Message Delivery Basic,us-west1,2.0014314933151218e-05
+644,Inter-region data delivery from North America to EMEA,us-west1,1.9021800647957167e-05
+885,Network Inter Region Data Transfer Out from EMEA to Americas,europe,1.901178750696037e-05
+1071,Prometheus Samples Ingested,europe-west10,1.4160539350503932e-05
+1076,Prometheus Samples Ingested,europe-west6,1.327714080823373e-05
+1077,Prometheus Samples Ingested,europe-west8,5.198841510646352e-06
+1083,Queries,global,4.998404827661055e-06
+741,Message Delivery Basic,europe-west8,4.802506158207366e-06
+734,Message Delivery Basic,europe-southwest1,4.417972154552357e-06
+1334,Topics message backlog,europe-north1,4.408232958217875e-06
+733,Message Delivery Basic,europe-north1,3.75294906152009e-06
+732,Message Delivery Basic,europe-central2,3.5530825671207576e-06
+633,Inter-region data delivery from Asia Pacific to EMEA,asia-southeast1,3.1519092163474853e-06
+780,Multi-regional Archive Snapshot Data Storage in the European Union,eu,3.066829440198822e-06
+731,Message Delivery Basic,asia-southeast1,2.8717377573609466e-06
+1072,Prometheus Samples Ingested,europe-west12,2.7416181972783015e-06
+730,Message Delivery Basic,africa-south1,2.581287101536209e-06
+1069,Prometheus Samples Ingested,europe-southwest1,2.4429134671782595e-06
+1080,Prometheus Samples Ingested,me-west1,1.2240395840190232e-06
+740,Message Delivery Basic,europe-west6,1.0558216521379936e-06
+539,Gemini 2.5 Flash Image Output - Predictions,us-east7,5.576020039214531e-07
+1068,Prometheus Samples Ingested,europe-north2,4.3508547652153975e-07
+1079,Prometheus Samples Ingested,me-central2,3.4854008494100994e-07
+1081,Prometheus Samples Ingested,us-east4,2.385839867155723e-07
+1082,Prometheus Samples Ingested,us-east5,2.3080407410528186e-07
+1350,Vertex AI Search: Search API Request Count - LLM Add-on,europe-west1,0.0
+1028,Networking Private Nat Gateway Uptime,europe-west3,0.0

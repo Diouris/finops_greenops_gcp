@@ -1,0 +1,349 @@
+,sku_description,sku_Unit,sku_Costatlist_by_sku,sku_Usage_by_sku
+204,N2 Instance Core running in EMEA,seconds,428885.3388146334,24626774276.81214
+128,Commitment - dollar based v1: GCE for 1 year,seconds,197640.98260935833,88560378190.59026
+147,E2 Instance Core running in EMEA,seconds,185512.3088352435,11319695264.721632
+129,Commitment - dollar based v1: GCE for 3 years,seconds,137706.56558001123,82469948470.4504
+151,E2 Instance Core running in Paris,seconds,88557.50746051851,6061841552.705087
+141,Custom Instance Core running in EMEA,seconds,84376.162916228,3428136206.5419135
+132,Compute optimized Core running in EMEA,seconds,71658.81751319522,2478693631.72959
+13,Autopilot Pod mCPU Requests (europe-west1),seconds,62112.27383663964,686070560145.0144
+264,Regional Kubernetes Clusters,seconds,59309.95550692179,639206807.4695625
+198,N1 Predefined Instance Core running in EMEA,seconds,57335.72744913454,3466725265.0851135
+209,N2 Instance Core running in Paris,seconds,50748.919286501776,2394685682.8032217
+14,Autopilot Pod mCPU Requests (europe-west9),seconds,49642.83677445476,190608992454.26874
+271,Services CPU (Instance-based billing) in europe-west9,seconds,39883.85382656468,2098230186.122869
+268,Services CPU (Instance-based billing) in europe-west1,seconds,38329.118923243295,2144349855.4050915
+84,Cloud SQL for MySQL: Regional - vCPU in EMEA,seconds,35650.5869085454,119001808.54922175
+278,Small Cloud Composer Environment Fee (europe-west1).,seconds,33818.027033935825,172877727.1699078
+130,Compute Flexible Committed Use Discounts - 1 Year,seconds,32018.17830703553,106402842.12490594
+45,Cloud Load Balancer Forwarding Rule Minimum Global,seconds,30637.332154690666,1610455851.4851122
+41,Cloud Load Balancer Forwarding Rule Additional for Belgium (europe-west1),seconds,26402.722745831514,4214955354.128424
+234,Networking Network Connectivity Center Spoke Hours VPC Network Spoke,seconds,25842.061353306908,324612580.60565454
+237,Networking Private Service Connect Partner Select End Point,seconds,23486.62811384573,3809932948.820476
+118,Cloud SQL for PostgreSQL: Zonal - vCPU in Paris,seconds,22792.236034047364,88101608.27053559
+346,vCPU Time Batch Paris,seconds,21242.37821630086,1048104263.6044618
+98,Cloud SQL for MySQL: Zonal - vCPU in EMEA,seconds,21114.891799908644,107760041.3354166
+246,Nvidia Tesla T4 GPU running in EMEA,seconds,18977.26828169194,94424783.87781502
+345,Zonal Kubernetes Clusters,seconds,18513.700961808587,212100427.94031572
+306,T2D AMD Instance Core running in Paris,seconds,17922.43910397012,721314466.414225
+9,Autopilot Kubernetes Clusters,seconds,17445.55491079155,179507654.15770063
+212,N2D AMD Custom Instance Core running in Paris,seconds,16653.34334298903,839022332.2161041
+32,CPU Allocation Time (Always-on CPU) in europe-west9,seconds,15472.493511987363,899186249.4018823
+131,Compute Flexible Committed Use Discounts - 3 Year,seconds,14953.84642177503,52174952.01258789
+223,Networking Cloud Armor Policy,seconds,14835.335316963223,3008105526.138291
+214,N2D AMD Instance Core running in Paris,seconds,14737.946547796064,1213275114.0685744
+298,Static Ip Charge,seconds,13532.219536439092,1927866882.8537178
+146,E2 Custom Instance Core running in Paris,seconds,13246.542922204955,729930341.5682268
+225,Networking Cloud Armor Rule,seconds,13125.142062178824,13324059722.373234
+158,Firewall Policy coverage for regular Firewall Policies (with less or equal to 500 attributes),seconds,13067.91377066667,1386508278.150236
+37,Cloud Composer 3 standard milli DCU-hours (europe-west1),seconds,12874.46474843265,426446125802.33636
+200,N1 Predefined Instance Core running in Frankfurt,seconds,12499.847299088022,579139052.2215528
+228,Networking Cloud Nat Gateway Uptime,seconds,12180.960535735974,14523383127.115023
+46,Cloud Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),seconds,12102.783610826426,630871975.607951
+258,Regional Internal Application Load Balancer Proxy Instance Charge for Belgium (europe-west1),seconds,11952.471100455356,18687503.924021058
+227,Networking Cloud NAT IP Usage,seconds,11616.661091536313,3134738252.776845
+316,Vertex AI: Online/Batch Prediction Nvidia H100 80gb GPU running in Netherlands,seconds,11376.596374569091,1970052.6513155245
+315,Vertex AI: Online/Batch Prediction N1 Predefined Instance Core running in EMEA for AI Platform,seconds,11116.620555226558,900670848.4454322
+230,Networking Cloud VPN Tunnel Europewest1,seconds,10422.59742446787,274415583.67863333
+144,E2 Custom Instance Core running in EMEA,seconds,10381.712475190383,653296693.4556041
+25,C3 Instance Core running in Paris,seconds,10170.221011097896,490376981.1141005
+106,Cloud SQL for PostgreSQL: Regional - vCPU in Paris,seconds,10002.102043343071,21715713.016452312
+217,NVIDIA L4 GPU with no zonal redundancy in europe-west1,seconds,9759.536550556257,50963329.95204403
+40,Cloud Load Balancer Forwarding Rule Additional Global,seconds,8679.986935678355,1220648632.8378875
+38,Cloud Composer Compute mCPUs (europe-west1),seconds,8674.976965989465,72216226659.99467
+281,Spot Preemptible Compute optimized Core running in EMEA,seconds,8431.824127570882,1005259804.2128955
+235,Networking Private Nat Gateway Uptime,seconds,7415.781099527475,208946905.00659826
+236,Networking Private Service Connect Consumer End Point,seconds,7129.254303080576,1088530610.653794
+232,Networking Cloud VPN Tunnel Europewest9,seconds,7064.334008990528,103009760.34909005
+148,E2 Instance Core running in Frankfurt,seconds,6984.293116535099,627832124.8732289
+127,Commitment - dollar based v1: Cloud SQL database europe-west9 for 3 years,seconds,6738.637575566577,2337405479.1218133
+157,Feature Store optimized online serving node in europe-west4,seconds,5550.466938838875,17414290.905530985
+99,Cloud SQL for MySQL: Zonal - vCPU in Paris,seconds,5201.568503307821,14465919.456611171
+104,Cloud SQL for PostgreSQL: Regional - vCPU in EMEA,seconds,5172.228353760479,17836857.074876297
+24,C3 Instance Core running in Belgium,seconds,5037.951129241705,183725824.40207508
+49,Cloud Load Balancer Forwarding Rule Minimum for Paris (europe-west9),seconds,4887.413666278085,211631321.6570687
+266,Secret version replica storage,seconds,4853.353534149479,118710670134.26427
+218,NVIDIA L4 GPU with no zonal redundancy in europe-west4,seconds,4788.41636059288,24142933.226690155
+251,Read-Write Replica for Enterprise Edition in Iowa (us-central1),seconds,4659.129761616297,26775528.87141429
+70,Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west3,seconds,4587.431812709333,1179325292.0946944
+125,Commitment - dollar based v1: Cloud SQL database europe-west1 for 3 years,seconds,4509.657930456782,1590364925.9071798
+19,Backup for GKE management in Paris,seconds,4338.777022810085,5294670634.242543
+171,Jobs CPU in europe-west1,seconds,3919.60123421172,181781602.85427454
+6,Active software symmetric key versions,seconds,3900.451585214424,82298456953.71498
+275,Services Min Instance CPU Tier 2 (Request-based billing),seconds,3900.3780076435705,1133151161.253771
+11,Autopilot Pod CPU Requests (europe-west1),seconds,3878.311446350789,20555031369.233723
+341,Workbench Instances CPU for GCE usage - N1 Instance Cores in europe-west1,seconds,3739.8650304493985,126708168.04290977
+179,Licensing Fee for Red Hat Enterprise Linux 9 on VM with up to 8 VCPU,seconds,3686.5555044498224,322522561.0864483
+153,E2 Instance Core running in Warsaw,seconds,3671.0523723866568,222978696.80460718
+274,Services Min Instance CPU (Request-based billing),seconds,3623.842416347205,1465721174.5313761
+222,Networking Cloud Armor Enterprise Paygo: Protected Resource,seconds,3558.2616355143214,43219316.08665859
+261,Regional Internal Application Load Balancer Proxy Instance Charge for Paris (europe-west9),seconds,3467.5571732570456,3090977.6341713313
+72,Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west9,seconds,3413.4168060520756,1264087953.0761635
+210,N2 Instance Core running in Warsaw,seconds,3394.3378595651748,154914048.30534062
+199,N1 Predefined Instance Core running in Finland,seconds,3327.5767276397723,135565274.8438704
+221,Networking Cloud Armor Enterprise Paygo: Enrollment,seconds,3231.395419306326,13374624.63007932
+205,N2 Instance Core running in Frankfurt,seconds,3201.941252879949,111996981.3394339
+213,N2D AMD Instance Core running in EMEA,seconds,3109.386558571821,212102533.17775866
+82,Cloud SQL for MySQL: Regional - Extended support vCPU v57 in Belgium,seconds,3033.684062749863,241292.11473368955
+63,Cloud Run functions (1st Gen) Min Instance CPU (Request-based billing),seconds,2964.7276764602034,3322048605.017112
+159,Flex Instance Core Hours EMEA,seconds,2938.812488485859,77977514.78021549
+294,Spot Preemptible N2 Instance Core running in EMEA,seconds,2916.9408990385064,1611268456.77725
+269,Services CPU (Instance-based billing) in europe-west3,seconds,2900.993352377094,131594536.11780073
+344,Workbench Instances GPU for GCE usage - T4 in europe-west1,seconds,2863.1490728490767,8208921.675514496
+75,Cloud SQL for MySQL: Regional - 2 vCPU + 7.5GB RAM in EMEA,seconds,2785.2467824312253,1550352.0198491602
+12,Autopilot Pod CPU Requests (europe-west9),seconds,2742.841953976823,5538788008.9861555
+224,Networking Cloud Armor Policy Regional,seconds,2721.87790849519,537617300.0836484
+193,Micro Instance with burstable CPU running in EMEA,seconds,2710.1109662870613,435022566.3262762
+242,Nvidia L4 GPU running in Frankfurt,seconds,2608.973510592559,8191468.323492549
+272,Services CPU (Request-based billing),seconds,2496.2552323695563,106777852.89280204
+216,N4 Instance Core running in Paris,seconds,2493.1649667834495,118351012.37791091
+303,Static Ip Charge in Paris,seconds,2422.914818844001,282950654.98859245
+85,Cloud SQL for MySQL: Regional - vCPU in Paris,seconds,2363.9677349939648,1976914.1276199156
+347,vCPU Time Streaming Belgium,seconds,2356.0182044301696,14447333.77761301
+69,Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west1,seconds,2253.8481667262176,910820608.725713
+338,Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west1,seconds,2244.4687285013747,132759783.76602608
+115,Cloud SQL for PostgreSQL: Zonal - vCPU in EMEA,seconds,2187.686997116598,15205582.56217907
+180,Licensing Fee for SQL Server 2019 Standard for Cloud SQL on VM with up to 4 VCPU,seconds,2137.6381884129546,4949227.830710795
+29,CPU Allocation Time (Always-on CPU) in europe-west1,seconds,2129.7817209373347,122308376.03169842
+233,Networking Network Connectivity Center Spoke Hours Router Appliance Spoke,seconds,2070.4451266917845,35247854.464709416
+52,Cloud Run Functions (1st Gen) Idle Min-Instance CPU Allocation Time,seconds,2054.9467522806617,1821512367.688479
+16,Autopilot Spot Pod mCPU Requests (europe-west1),seconds,2033.6985493787038,51066014744.404655
+279,Small Cloud Composer Environment Fee (europe-west4).,seconds,1989.1977770651306,8030774.07729815
+177,Licensing Fee for Red Hat Enterprise Linux 8 on VM with up to 8 VCPU,seconds,1986.8670681577871,186236471.9004155
+18,Backup for GKE management in Belgium,seconds,1928.4810871416544,2127250528.7658358
+280,Small Instance with 1 VCPU running in EMEA,seconds,1811.260538356288,86899005.27647851
+270,Services CPU (Instance-based billing) in europe-west4,seconds,1775.434290733621,102640784.55812038
+197,Monthly Active CA (Enterprise),seconds,1769.08231098912,8676215.372126158
+170,Idle Min-Instance CPU Allocation Time (tier 2),seconds,1724.9848108680208,533140069.8583466
+262,Regional Internal Application Load Balancer Proxy Instance Charge for Warsaw (europe-central2),seconds,1637.2304617890734,5919603.101772345
+248,Nvidia Tesla T4 GPU running in Netherlands,seconds,1625.6749666141843,7094264.780355746
+169,Idle Min-Instance CPU Allocation Time,seconds,1613.3035531718358,675406612.5710366
+93,Cloud SQL for MySQL: Zonal - Extended support vCPU v57 in Paris,seconds,1605.1748327479877,144590.33611150127
+162,G2 Instance Core running in Frankfurt,seconds,1484.2258409195626,66047818.9551787
+61,Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west9,seconds,1407.6733873597889,614402523.4635528
+243,Nvidia L4 GPU running in Netherlands,seconds,1380.5797635026618,4039347.425814873
+111,Cloud SQL for PostgreSQL: Zonal - Small instance in EMEA,seconds,1337.7423888689307,416268.4253057727
+59,Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west3,seconds,1328.7204246440704,371404844.8012027
+86,Cloud SQL for MySQL: Zonal - 2 vCPU + 7.5GB RAM in EMEA,seconds,1319.4195893875685,1519868.8609104848
+226,Networking Cloud Armor Rule Regional,seconds,1280.4026175450274,1283844496.0520425
+30,CPU Allocation Time (Always-on CPU) in europe-west3,seconds,1192.816209120661,50248645.40772661
+140,Custom Core M1 Paris,seconds,1146.8694420206118,28330605.371858686
+83,Cloud SQL for MySQL: Regional - Extended support vCPU v57 in Paris,seconds,1095.7845471495907,129119.29453705241
+105,Cloud SQL for PostgreSQL: Regional - vCPU in Finland,seconds,1039.2296936476148,81959.43289568945
+174,Large Cloud Composer Environment Fee (europe-west1).,seconds,982.4742177154017,2490726.2006385997
+255,Regional External Application Load Balancer Forwarding Rule Minimum for Paris (europe-west9),seconds,981.1524973702087,46257975.783136085
+202,N2 Custom Instance Core running in EMEA,seconds,980.6666985094646,45029820.36157364
+113,Cloud SQL for PostgreSQL: Zonal - Small instance in Paris,seconds,944.0719583604578,162906.64346685022
+39,Cloud Composer Compute mCPUs (europe-west4),seconds,933.5834005456484,15107788356.33976
+110,Cloud SQL for PostgreSQL: Zonal - Micro instance in Warsaw,seconds,925.2198784364091,568274.8438467138
+27,CPU Allocation Time,seconds,887.065588668318,42743014.55840198
+320,Vertex AI: Ray on Vertex/Pipelines on N1 Predefined Instance Core running in EMEA,seconds,878.8638553188109,63691298.43125098
+318,Vertex AI: Online/Batch Prediction Nvidia Tesla A100 GPU running in Netherlands,seconds,869.2649420810696,481668.0640456416
+101,Cloud SQL for PostgreSQL: Regional - Enterprise Plus N vCPU in EMEA,seconds,864.9211453998698,170156.9404737985
+263,Regional Internal Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),seconds,863.8564236155964,45424631.283939935
+74,Cloud SQL Committed Use Discounts - europe-west9 - 3 Year,seconds,860.5081508636583,724627.3063777745
+250,Online/Batch Prediction N1 Predefined Instance Core running in EMEA for AI Platform or Vertex AI,seconds,830.7274195657454,26386583.38203257
+259,Regional Internal Application Load Balancer Proxy Instance Charge for Finland (europe-north1),seconds,830.5157174882844,615473.0653307774
+335,Vertex Colab CPU for GCE usage - N1 Instance Cores in europe-west1,seconds,815.4633966705798,58724132.32515844
+124,Commitment - dollar based v1: Cloud SQL database europe-west1 for 1 year,seconds,806.2284711526993,100611330.06269002
+203,N2 Custom Instance Core running in Paris,seconds,782.1381595009177,27094902.76443611
+126,Commitment - dollar based v1: Cloud SQL database europe-west9 for 1 year,seconds,769.6685485194319,112530270.76591556
+164,GKE Enterprise,seconds,765.7741220283239,115288352.51846673
+33,CPU Allocation Time (Jobs) in europe-west1,seconds,754.959159399783,37806420.388584934
+143,Custom Instance Core running in Warsaw,seconds,750.1247969340296,33022840.51867738
+239,Notebooks CPU Management Fee,seconds,733.996131349787,261407821.907285
+277,Services NVIDIA L4 GPU with no zonal redundancy in europe-west4,seconds,690.8122313702152,3716233.6535387593
+117,Cloud SQL for PostgreSQL: Zonal - vCPU in Netherlands,seconds,688.8479172668275,96884.71845691149
+120,Cloud SQL for SQL Server: Regional - vCPU in EMEA,seconds,671.196073646453,3348632.426427028
+73,Cloud SQL Committed Use Discounts - europe-west1 - 3 Year,seconds,662.7193276492603,487367.8521539205
+68,Cloud Run functions CPU (Request-based billing) in europe-west9,seconds,655.0055209599474,25464241.5450853
+312,Vertex AI: Online/Batch Prediction A3 Predefined Instance Core running in Netherlands,seconds,650.1569741028657,66574429.692294315
+253,Regional External Application Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),seconds,636.8472791667555,33458952.070675425
+339,Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west3,seconds,610.7376075559201,25005254.98881027
+66,Cloud Run functions CPU (Request-based billing) in europe-west3,seconds,589.034728159731,16822306.232275717
+65,Cloud Run functions CPU (Request-based billing) in europe-west1,seconds,573.9657776508301,18422198.003899198
+150,E2 Instance Core running in Netherlands,seconds,566.0894345632706,33947692.1488155
+323,Vertex AI: Training/Pipelines on E2 Instance Core running in EMEA,seconds,490.6894230862992,52788501.13580381
+76,Cloud SQL for MySQL: Regional - 2 vCPU + 7.5GB RAM in Paris,seconds,467.0092238111792,83502.81935439742
+276,Services NVIDIA L4 GPU with no zonal redundancy in europe-west1,seconds,464.732204953451,1979152.0197218761
+137,Cross Regional Internal Application Load Balancer Proxy Instance Charge for Paris (europe-west9),seconds,449.8248256520724,320575.0426834125
+109,Cloud SQL for PostgreSQL: Zonal - Micro instance in Paris,seconds,445.2958544748828,428160.03756180045
+108,Cloud SQL for PostgreSQL: Zonal - Micro instance in EMEA,seconds,444.50321488082767,642458.9622323397
+337,Vertex Colab GPU for GCE usage - T4 in europe-west1,seconds,439.71339842135154,2045324.2956957659
+112,Cloud SQL for PostgreSQL: Zonal - Small instance in Finland,seconds,438.9616494778301,81049.13714714465
+94,Cloud SQL for MySQL: Zonal - Micro instance in EMEA,seconds,436.16286136751575,1821963.765144939
+273,Services CPU Tier 2  (Request-based billing),seconds,404.832020718935,9807289.760081697
+241,Nvidia L4 GPU running in Belgium,seconds,393.2980637008727,1023971.3306405994
+31,CPU Allocation Time (Always-on CPU) in europe-west4,seconds,381.0222782927418,19486313.634880207
+78,Cloud SQL for MySQL: Regional - 4 vCPU + 15GB RAM in EMEA,seconds,378.4970316729931,27381.210297810292
+47,Cloud Load Balancer Forwarding Rule Minimum for Frankfurt (europe-west3),seconds,376.9572689863566,15535268.110117694
+103,Cloud SQL for PostgreSQL: Regional - Micro instance in EMEA,seconds,370.9262669329793,424847.13478613197
+71,Cloud Run functions Min-Instance CPU (Request-based billing) in europe-west4,seconds,369.5155523128431,121626439.2572959
+160,G2 Custom Instance Core running in Netherlands,seconds,354.0092552118141,14821576.595873188
+142,Custom Instance Core running in Netherlands,seconds,352.50206049720845,16980206.286199573
+326,Vertex AI: Training/Pipelines on N2 Instance Core running in EMEA,seconds,347.71815979150415,26308615.10534567
+95,Cloud SQL for MySQL: Zonal - Micro instance in Frankfurt,seconds,344.6271140802664,1296334.6039128422
+192,Medium Cloud Composer Environment Fee (europe-west1).,seconds,338.8230250876479,897987.3165032673
+254,Regional External Application Load Balancer Forwarding Rule Minimum for Frankfurt (europe-west3),seconds,335.04140329803755,14487506.590581292
+201,N1 Predefined Instance Core running in Netherlands,seconds,333.5144460669339,16758016.200279037
+191,ManagedZone,seconds,330.6335175675661,13910988.161857016
+249,Nvidia Tesla T4 GPU running in Warsaw,seconds,329.6280505452909,1235897.2603920952
+163,G2 Instance Core running in Netherlands,seconds,325.8952813108778,20518544.814941887
+139,Cross Regional Internal Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),seconds,325.6338718056213,18222711.06728623
+288,Spot Preemptible E2 Instance Core running in Paris,seconds,321.32414569147585,68500542.4662833
+330,Vertex AI: Training/Pipelines on Nvidia Tesla P100 GPU running in EMEA,seconds,321.15977795991694,505760.42623688024
+50,Cloud Load Balancer Forwarding Rule Minimum for Warsaw (europe-central2),seconds,313.0594381604922,14269687.71006165
+23,C2D AMD Instance Core running in EMEA,seconds,310.0212375176909,38499256.1218232
+28,CPU Allocation Time (Always-on CPU) in europe-central2,seconds,303.1966461166394,13691056.83253475
+92,Cloud SQL for MySQL: Zonal - Extended support vCPU v57 in Belgium,seconds,299.60045519573947,51905.362183225036
+123,Commitment - dollar based v1: Cloud SQL database europe-north1 for 1 year,seconds,285.73234615689597,2768163.1970701357
+252,Redis Cluster Node Default Paris,seconds,281.7472335407286,1524677.1235362063
+57,Cloud Run Functions CPU Allocation Time in europe-west9,seconds,275.24314847170797,10757352.348157352
+89,Cloud SQL for MySQL: Zonal - 4 vCPU + 15GB RAM in EMEA,seconds,267.9697553680847,28457.95934963744
+283,Spot Preemptible E2 Instance Core running in EMEA,seconds,267.61416237697114,78155859.61343925
+317,Vertex AI: Online/Batch Prediction Nvidia L4 GPU running in Netherlands,seconds,265.18383656703725,890687.9086950666
+100,Cloud SQL for MySQL: Zonal - vCPU in Warsaw,seconds,249.55160590910654,46511.89095104455
+55,Cloud Run Functions CPU Allocation Time in europe-west3,seconds,246.6003671714184,8088566.097760893
+240,Notebooks GPU Standard Management Fee,seconds,238.12173232921305,9897222.3796672
+114,Cloud SQL for PostgreSQL: Zonal - Small instance in Warsaw,seconds,227.32896275621826,99932.62138403057
+87,Cloud SQL for MySQL: Zonal - 2 vCPU + 7.5GB RAM in Paris,seconds,217.74902668918998,37496.451673975804
+58,Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west1,seconds,207.93778641637485,97814578.53778198
+122,Cloud Speech-to-Text Recognition,seconds,206.23653173686535,896821.593082762
+145,E2 Custom Instance Core running in Netherlands,seconds,201.25772582071392,14639832.243865624
+229,Networking Cloud VPN Tunnel Asiasoutheast2,seconds,199.34349507796006,5316291.751355
+267,Services CPU (Instance-based billing) in europe-central2,seconds,199.0747621746367,6391252.714272019
+208,N2 Instance Core running in Netherlands,seconds,184.83758054258996,6265554.754069526
+138,Cross Regional Internal Proxy Network Load Balancer Forwarding Rule Additional for Belgium (europe-west1),seconds,183.6043967392705,22083930.568535805
+36,CPU Allocation Time (tier 2),seconds,177.2077956742865,5140732.541614949
+207,N2 Instance Core running in Jakarta,seconds,168.72544932130106,6567246.77213844
+96,Cloud SQL for MySQL: Zonal - Micro instance in Paris,seconds,168.21586188817844,141503.77370884627
+15,Autopilot Spot Pod CPU Requests (europe-west1),seconds,160.64631892453338,1670365727.0582983
+309,Tpu-v3 Accelerator Europe,seconds,156.90949616445064,26317.476176249445
+134,Compute optimized Core running in Zurich,seconds,146.86590036083467,6035642.842729072
+183,Licensing Fee for Windows Server 2019 Datacenter Edition (CPU cost),seconds,144.21231851776545,5892727.981232015
+296,Spot Preemptible N2D AMD Instance Core running in EMEA,seconds,143.99795396600106,15346307.9718335
+311,Vertex AI: Online/Batch Prediction A2 Instance Core running in Netherlands,seconds,138.04475059455905,10193653.718172336
+300,Static Ip Charge in Frankfurt,seconds,137.1551260253213,17746889.9556114
+331,Vertex AI: Training/Pipelines on Nvidia Tesla T4 GPU running in Netherlands,seconds,131.62045477896848,1432754.2579153946
+324,Vertex AI: Training/Pipelines on N1 Predefined Instance Core running in EMEA,seconds,130.72692398743078,10499720.936252791
+325,Vertex AI: Training/Pipelines on N1 Predefined Instance Core running in Netherlands,seconds,127.27925551789173,10859699.27576579
+43,Cloud Load Balancer Forwarding Rule Additional for Paris (europe-west9),seconds,125.36682934791658,19354314.3638183
+97,Cloud SQL for MySQL: Zonal - Small instance in EMEA,seconds,119.42816328922937,749758.7636441812
+299,Static Ip Charge in Finland,seconds,118.31199682328203,13764357.078981038
+304,Static Ip Charge in Warsaw,seconds,117.9284479166218,13669887.05963573
+186,Managed Notebooks CPU Management Fee,seconds,112.65646060969044,7234919.055359073
+302,Static Ip Charge in Netherlands,seconds,112.65012471392272,12649393.972970907
+3, Gemini 2.5 Pro Input Text Caching Storage,seconds,108.01082800746067,110942604923.33109
+220,Networking Cloud Armor Enterprise Annual: Protected Resource,seconds,101.47192194781422,4803369.049720703
+185,Licensing Fee for Windows Server 2025 Datacenter Edition on VM,seconds,98.49331667848278,3322157.2519918997
+313,Vertex AI: Online/Batch Prediction G2 Predefined Instance Core running in Netherlands,seconds,93.68335665877783,13430046.947891751
+187,Managed Notebooks CPU for GCE usage - N1 Highmem Cores in europe-west1,seconds,91.08132664783676,6326715.136864103
+54,Cloud Run Functions CPU Allocation Time in europe-west1,seconds,90.62342496664729,3734984.5916428496
+161,G2 Instance Core running in Belgium,seconds,89.6762741723244,5325011.694151147
+5,Active HSM symmetric key versions,seconds,85.14420072893483,66521115.04934726
+48,Cloud Load Balancer Forwarding Rule Minimum for Netherlands (europe-west4),seconds,77.63491004848264,4192679.489568557
+265,Reservation Throughput Capacity Allocated Europe,seconds,72.81903500382091,13787926.115875332
+292,Spot Preemptible N1 Predefined Instance Core running in EMEA,seconds,69.28554943365629,12541983.638095202
+194,Micro Instance with burstable CPU running in Frankfurt,seconds,67.33251499895727,10862420.798943143
+102,Cloud SQL for PostgreSQL: Regional - Enterprise Plus N vCPU in Paris,seconds,64.90936796516817,45703.690012265724
+206,N2 Instance Core running in Hong Kong,seconds,62.74339206917362,3147254.220935087
+215,N4 Instance Core running in Belgium,seconds,61.76187619184293,4367813.470476963
+310,Training - NVIDIA T4 in Belgium,seconds,59.22031812471725,469787.8497323607
+314,Vertex AI: Online/Batch Prediction Management fee on N1 Instance Core in EMEA,seconds,58.998058238938015,26442376.75204879
+154,External IP Charge on a Flex Instance,seconds,58.990536109232096,36342971.03313625
+196,Micro Instance with burstable CPU running in Warsaw,seconds,58.97822202653152,7147932.380586165
+135,Confidential Computing Instance Core,seconds,52.235477455571456,12787142.27369153
+172,Jobs CPU in europe-west3,seconds,51.85368580577984,2278843.758510909
+152,E2 Instance Core running in Stockholm,seconds,49.66735660344156,3958088.7648513364
+307,Tpu-v2 Accelerator Europe,seconds,44.01885963775155,26928.15552864242
+189,Managed Notebooks GPU Standard Management Fee,seconds,43.64852928863734,296678.95152636216
+190,Managed Notebooks GPU for GCE usage - T4 in europe-west1,seconds,43.61327691214333,288227.0701770217
+67,Cloud Run functions CPU (Request-based billing) in europe-west4,seconds,41.78445098699171,1532532.1490310186
+282,Spot Preemptible E2 Custom Instance Core running in Paris,seconds,37.15524342501293,6718536.956174884
+7,AlloyDB Instance vCPU Cores in Paris,seconds,35.978195086360024,917423.5199358126
+231,Networking Cloud VPN Tunnel Europewest6,seconds,35.88761586005953,855552.1026310803
+17,Autopilot T4 Premium (europe-west1),seconds,35.88258299277211,1621433770.1981788
+116,Cloud SQL for PostgreSQL: Zonal - vCPU in Frankfurt,seconds,29.92730031122153,25744.341744256253
+8,Autopilot Accelerator CPU Premium (europe-west1),seconds,28.591602657869206,15577226111.453554
+181,Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM with 18 to 49 VCPU (CPU cost),seconds,28.27250613247222,1431980.4953515532
+188,Managed Notebooks CPU for GCE usage - N1 Standard Cores in europe-west1,seconds,27.50931631134843,1870512.882795637
+182,Licensing Fee for Ubuntu Pro 22.04 LTS (Jammy Jellyfish) on VM with up to 1 GPU (GPU cost),seconds,27.258580154945186,1176523.886572767
+51,Cloud Run Functions (1st Gen) CPU Time,seconds,27.079660411747035,2513520.076010199
+149,E2 Instance Core running in Madrid,seconds,26.59659604081947,1313573.6083228025
+184,Licensing Fee for Windows Server 2022 Datacenter Edition on VM,seconds,24.862753717137373,1594063.0281534307
+168,Hyperdisk Balanced Throughput in Paris,seconds,22.775352042844464,680610540.8396477
+62,Cloud Run functions (1st Gen) CPU (Request-based billing),seconds,22.727191149570697,1855615.864002349
+34,CPU Allocation Time (Jobs) in europe-west3,seconds,20.561972479263652,1153873.0453282408
+244,Nvidia Tesla A100 80GB GPU running in Netherlands,seconds,19.295364662125152,15783.642241357717
+343,Workbench Instances CPU for GCE usage - N2D AMD Instance Cores in europe-west1,seconds,18.772641518646484,1140487.39370102
+342,Workbench Instances CPU for GCE usage - N2 Instance Cores in europe-west1,seconds,18.236023609698822,892239.3627887266
+178,Licensing Fee for Red Hat Enterprise Linux 9 on VM with 9 to 127 VCPU,seconds,18.022997033744016,2688885.267793077
+167,Hyperdisk Balanced Throughput in Belgium,seconds,17.931469422111984,535293383.1679487
+175,Licensing Fee for Google Cloud Dataproc (CPU cost),seconds,16.664394220517522,4050574.567429643
+305,Static Ip Charge in Zurich,seconds,15.36971363921148,2463207.9002826274
+44,Cloud Load Balancer Forwarding Rule Additional for Warsaw (europe-central2),seconds,14.104298713291342,3530823.0267987256
+166,Hyperdisk Balanced IOPS in Paris,seconds,13.578031360538656,2666375377.188016
+260,Regional Internal Application Load Balancer Proxy Instance Charge for Frankfurt (europe-west3),seconds,13.361109054774648,93560.47508382286
+293,Spot Preemptible N1 Predefined Instance Core running in Netherlands,seconds,11.324127106108712,2191387.0204604445
+121,Cloud Speech-to-Text Audio Length Standard,seconds,9.6214488076685,29717.057833397263
+79,Cloud SQL for MySQL: Regional - 4 vCPU + 15GB RAM in Paris,seconds,9.39902513406718,20153.66387026277
+247,Nvidia Tesla T4 GPU running in Frankfurt,seconds,9.097188400376846,79173.53520847097
+155,External IP Charge on a Standard VM,seconds,9.063149296560521,16236620.335887985
+165,Hyperdisk Balanced IOPS in Belgium,seconds,8.747863877906399,2476099912.839135
+156,Extreme PD IOPS,seconds,8.549513217138298,277182206.445032
+173,Jobs CPU in europe-west9,seconds,8.162916934033024,137562.09774399732
+60,Cloud Run Functions Idle Min-Instance CPU Allocation Time in europe-west4,seconds,7.265994815621745,3181069.018196398
+238,Networking Service Directory Registered Resource,seconds,7.020093353793247,1888669.273392303
+295,Spot Preemptible N2 Instance Core running in Paris,seconds,6.845265669962038,1504605.5003803452
+329,Vertex AI: Training/Pipelines on Nvidia Tesla A100 GPU running in Netherlands,seconds,6.18233932498297,10413.048569830373
+301,Static Ip Charge in Hong Kong,seconds,5.983812738930178,1167293.8346311986
+336,Vertex Colab GPU for GCE usage - L4 in europe-west1,seconds,5.256949878189529,17036.240036596562
+332,Vertex Colab CPU for GCE usage - E2 Instance Cores in europe-west1,seconds,4.511239071189849,631445.2227146884
+308,Tpu-v2 Preemptible Accelerator Europe,seconds,4.372183364938638,12678.898204363652
+1, Gemini 2.5 Flash GA Input Text Caching Storage,seconds,3.971465861964136,19253268719.910667
+22,Bucket Tagging Storage,seconds,3.921587340511355,812685426.4802547
+319,Vertex AI: Online/Batch Prediction Nvidia Tesla T4 GPU running in EMEA for AI Platform,seconds,3.8935969284407537,49987.83721829556
+256,Regional External Proxy Network Load Balancer Forwarding Rule Minimum for Belgium (europe-west1),seconds,3.807718172675572,263354.01227135124
+133,Compute optimized Core running in Frankfurt,seconds,3.586628907725734,147506.74399715007
+35,CPU Allocation Time (Jobs) in europe-west9,seconds,3.144878585867752,54019.97575188416
+80,Cloud SQL for MySQL: Regional - Enterprise Plus N vCPU in EMEA,seconds,3.0551034753084867,46949.04468916809
+285,Spot Preemptible E2 Instance Core running in Frankfurt,seconds,2.9756745092252284,963536.9569047908
+284,Spot Preemptible E2 Instance Core running in Finland,seconds,2.775843984070158,1186614.032471218
+21,BigQuery Governance Netherlands (europe-west4),seconds,2.444135213805643,48630.8873968382
+10,Autopilot L4 Premium (europe-west1),seconds,2.3374479967504764,122424344.12754762
+290,Spot Preemptible E2 Instance Core running in Warsaw,seconds,1.9539122279727312,992201.9914877169
+77,Cloud SQL for MySQL: Regional - 32 vCPU + 208GB RAM in EMEA,seconds,1.9122081548148904,537.5576551242717
+4,A2 Instance Core running in Netherlands,seconds,1.7715555626674018,134619.04728580886
+136,Cross Regional Internal Application Load Balancer Proxy Instance Charge for Belgium (europe-west1),seconds,1.7224024017888273,35810.69009434588
+26,C4A Arm Instance Core running in Belgium,seconds,1.6601967613094448,217878.8419705104
+287,Spot Preemptible E2 Instance Core running in Netherlands,seconds,1.4206680869314028,429586.40355595405
+245,Nvidia Tesla P100 GPU running in Netherlands,seconds,1.2679584384863836,2198.796266553142
+334,Vertex Colab CPU for GCE usage - G2 Instance Cores in europe-west1,seconds,1.147106021609549,94006.109098751
+64,Cloud Run functions CPU (Request-based billing) in europe-central2,seconds,1.1434283312086042,33206.290794467764
+20,BigQuery Governance Belgium (europe-west1),seconds,1.1146691963596052,26889.003417160417
+88,Cloud SQL for MySQL: Zonal - 32 vCPU + 208GB RAM in EMEA,seconds,1.0728515495128947,556.6418959935478
+297,Spot Preemptible N4 Instance Core running in Belgium,seconds,1.0498090760541627,343080.01620164094
+90,Cloud SQL for MySQL: Zonal - Extended support g1-small v57 in Belgium,seconds,0.9513180887866372,41734.76072285818
+321,Vertex AI: Training/Pipelines on A2 Instance Core running in Netherlands,seconds,0.8730508263243171,113425.07039929452
+291,Spot Preemptible Micro Instance with burstable CPU running in EMEA,seconds,0.5350592601533499,519683.92784249084
+211,N2D AMD Custom Instance Core running in EMEA,seconds,0.4711535314462107,62907.17105646242
+81,Cloud SQL for MySQL: Regional - Enterprise Plus N vCPU in Paris,seconds,0.4661946589040795,7278.246333474612
+289,Spot Preemptible E2 Instance Core running in Stockholm,seconds,0.4115619543690923,171911.56907552396
+56,Cloud Run Functions CPU Allocation Time in europe-west4,seconds,0.3643446444743041,16291.935671663003
+328,Vertex AI: Training/Pipelines on N2 Instance Core running in Netherlands,seconds,0.337585905191471,15671.557234326267
+0, Gemini 2.0 Flash Input Text Caching Storage,seconds,0.32970358075797807,2527787301.2655435
+119,Cloud SQL for PostgreSQL: Zonal - vCPU in Warsaw,seconds,0.2690268596330932,11282.316391703574
+107,Cloud SQL for PostgreSQL: Zonal - Enterprise Plus N vCPU in Paris,seconds,0.2656632586210955,5009.961857767607
+322,Vertex AI: Training/Pipelines on Compute optimized Core running in Netherlands,seconds,0.2441781347739777,12567.39363096526
+91,Cloud SQL for MySQL: Zonal - Extended support vCPU v56 in Belgium,seconds,0.2301498953483842,5215.054206788873
+176,Licensing Fee for Red Hat Enterprise Linux 8 on VM with 9 to 127 VCPU,seconds,0.2205361741904722,51026.8744313087
+53,Cloud Run Functions CPU Allocation Time in europe-central2,seconds,0.1654491780224201,4662.169085076048
+195,Micro Instance with burstable CPU running in Netherlands,seconds,0.1336970569638336,11841.589002147964
+219,NVIDIA L4 GPU with zonal redundancy in europe-west1,seconds,0.1202611338713715,126.98585637973287
+340,Workbench Instances CPU for GCE usage - E2 Instance Cores in europe-west4,seconds,0.1135670834132249,20155.26618914816
+286,Spot Preemptible E2 Instance Core running in Madrid,seconds,0.1026631643733525,32205.282664964332
+2, Gemini 2.5 Pro Input Image Caching Storage,seconds,0.0641429324704412,86393212.00115067
+42,Cloud Load Balancer Forwarding Rule Additional for Frankfurt (europe-west3),seconds,0.0571306274987235,17300.146340225914
+257,Regional External Proxy Network Load Balancer Forwarding Rule Minimum for Paris (europe-west9),seconds,0.0366203443244423,2698.125011992787
+333,Vertex Colab CPU for GCE usage - E2 Instance Cores in europe-west4,seconds,0.0181141448224051,2136.7698491367432
+327,Vertex AI: Training/Pipelines on N2 Instance Core running in Finland,seconds,0.0155499514822806,2186.707936853713

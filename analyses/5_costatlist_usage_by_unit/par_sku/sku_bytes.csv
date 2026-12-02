@@ -1,0 +1,155 @@
+,sku_description,sku_Unit,sku_Costatlist_by_sku,sku_Usage_by_sku
+40,Log Storage cost,bytes,247053.52204510997,597777928558326.4
+82,Network Inter Zone Data Transfer Out,bytes,64104.13314155294,7570181872424243.0
+0,Analysis,bytes,35419.37820998294,5759143433252853.0
+123,Networking Cloud Nat Data Processing,bytes,33597.922475276195,777849677947314.8
+153,Vended Logs Storage,bytes,33121.814746698205,141661422542677.44
+88,Network Internet Data Transfer Out from EMEA to EMEA,bytes,29415.57518620645,358492887967040.8
+1,Analysis (europe-west1),bytes,25656.02359639054,3771580269321392.5
+20,Download Worldwide Destinations (excluding Asia & Australia),bytes,23002.51728115612,271326699914759.56
+2,Analysis (europe-west9),bytes,21782.687850872215,2376590369376393.5
+43,Metric Volume,bytes,14688.142816361002,32569600807.762753
+102,Network Internet Data Transfer Out from Paris to EMEA,bytes,14622.83196388749,134579483226782.14
+111,Network Vpn Internet Data Transfer Out from EMEA to EMEA,bytes,13424.618666341967,180521283228261.84
+126,Networking Private Nat Data Processing,bytes,10854.990457819347,280469062525242.88
+120,Networking Cloud CDN Traffic Cache Data Transfer to Europe,bytes,4564.888567226374,56934437009599.58
+127,Networking Private Service Connect Consumer Data Processing,bytes,4535.0895101904025,460431214575318.4
+10,Cloud Run Network Internet Data Transfer Out Europe to Europe,bytes,3948.551918347807,42042235447584.76
+124,Networking Data Transfer for advanced data networking,bytes,3017.2060651262555,166048073802857.44
+145,Regional Internal Passthrough Network Load Balancer Outbound Data Processing for Belgium (europe-west1),bytes,1884.538934948039,243806526640809.28
+125,Networking Data Transfer for traffic between Cloud and Hybrid,bytes,1541.2527459081725,79600570729223.55
+128,Networking Private Service Connect Interfaces Consumer Data Processing,bytes,1156.5587705986227,317791215660339.44
+135,Regional External Passthrough Network Load Balancer Outbound Data Processing for Belgium (europe-west1),bytes,1099.5928842573257,136299483695259.81
+132,Regional External Passthrough Network Load Balancer Inbound Data Processing for Belgium (europe-west1),bytes,915.912890369225,127081090311030.69
+30,Global External Application Load Balancer Outbound Data Processing for Paris (europe-west9),bytes,889.7750492662605,108352115643614.88
+51,Network Data Transfer GCP Multi-region within Europe,bytes,852.9889405109408,44526844167240.56
+143,Regional Internal Passthrough Network Load Balancer Inbound Data Processing for Belgium (europe-west1),bytes,810.6000058548062,111456180706665.22
+12,Cloud SQL for MySQL: Zonal - Serverless Exports in Paris,bytes,646.2044170728796,856868282099.4417
+137,Regional External Passthrough Network Load Balancer Outbound Data Processing for Paris (europe-west9),bytes,628.756047686003,71806374795324.67
+41,Message Delivery Basic,bytes,525.9591356280198,14602577814134.904
+26,Global External Application Load Balancer Inbound Data Processing for Paris (europe-west9),bytes,448.0285521992629,55796710706329.17
+45,Multi-regional Snapshot upload within Europe,bytes,441.5160413747992,26502438627083.973
+53,Network Data Transfer GCP Replication within Europe,bytes,432.89245710637783,22537833050955.004
+54,Network Data Transfer Out via Carrier Peering Network - EMEA Based,bytes,431.9588664893159,8711183748993.529
+44,Multi-regional Snapshot download within Europe,bytes,353.2124611253609,17082480124385.965
+74,Network Inter Region Data Transfer Out from Paris to EMEA,bytes,338.8946084052099,17402416506683.309
+55,Network Inter Region Data Transfer Out from EMEA to Americas,bytes,310.7557887493436,6984658956416.967
+85,Network Internet Data Transfer Out from EMEA to Americas,bytes,291.87419763809,2584225575926.5737
+62,Network Inter Region Data Transfer Out from EMEA to Paris,bytes,276.02040501232125,16045907941878.766
+98,Network Internet Data Transfer Out from Paris to Africa,bytes,239.65904183375088,2323185097257.341
+134,Regional External Passthrough Network Load Balancer Inbound Data Processing for Paris (europe-west9),bytes,226.72059041694936,25282276510890.164
+42,Message Delivery to BigQuery,bytes,179.3833467371204,4233061494322.7266
+50,Network Data Transfer GCP Inter Region within Europe,bytes,148.97200539696834,7675986625482.894
+84,Network Internet Data Transfer Out from EMEA to Africa,bytes,143.62328388465517,1084875168073.3167
+31,Global External Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),bytes,136.03737669130942,19072557256326.254
+100,Network Internet Data Transfer Out from Paris to Apac(Excluding Korea and Indonesia),bytes,127.95060898244253,1468067993126.2737
+28,Global External Application Load Balancer Outbound Data Processing for Belgium (europe-west1),bytes,118.04632873312572,14896499387184.072
+7,Cloud NGFW Standard Rules: Data Processing Fee,bytes,103.34544055216652,4504778337801.413
+93,Network Internet Data Transfer Out from Frankfurt to EMEA,bytes,96.5438082685115,775699139462.614
+90,Network Internet Data Transfer Out from EMEA to South America,bytes,87.13319653162907,479028290355.24225
+152,Streaming Insert (europe-west9),bytes,86.52509836813056,1370102587350.25
+151,Streaming Insert (europe-west1),bytes,82.82792449172084,1298375774060.2175
+33,Global External Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),bytes,78.9603818748118,10941250998641.92
+99,Network Internet Data Transfer Out from Paris to Americas,bytes,77.9945230934885,698068326491.3768
+24,Global External Application Load Balancer Inbound Data Processing for Belgium (europe-west1),bytes,64.77190156229022,8858540065038.074
+144,Regional Internal Passthrough Network Load Balancer Inbound Data Processing for Paris (europe-west9),bytes,54.79822414394135,5922225832797.554
+113,Network Vpn Internet Data Transfer Out from Paris to EMEA,bytes,51.94894428966555,488935540591.6456
+83,Network Internet Data Transfer Out from Belgium to Apac(Excluding Korea and Indonesia),bytes,51.42190605365205,415199916116.944
+117,Networking Cloud Armor Enterprise Paygo: Data Processing Fee for Network DDoS Protection,bytes,49.91422554179535,865057276758.7964
+37,Inter-region data delivery from EMEA to EMEA,bytes,46.92346388542011,2419346223918.463
+104,Network Internet Data Transfer Out from Paris to South America,bytes,40.28168386502192,230054623817.4224
+38,Inter-region data delivery from North America to EMEA,bytes,34.103711526861495,475864956585.3973
+146,Regional Internal Passthrough Network Load Balancer Outbound Data Processing for Paris (europe-west9),bytes,28.470850734774366,3882729105048.703
+118,Networking Cloud CDN Traffic Cache Data Transfer to Asia,bytes,25.165485909871645,302656519698.1507
+122,Networking Cloud CDN Traffic Cache Data Transfer to Other,bytes,22.325816157186406,202040249916.1147
+73,Network Inter Region Data Transfer Out from Paris to Americas,bytes,21.856284633942305,519077325591.3856
+46,Nearline Data Retrieval,bytes,21.54690847829973,2268917987112.116
+150,Streaming Insert,bytes,17.511143302329184,374198754780.1867
+6,Cloud Composer Network Inter Zone Data Transfer Out,bytes,16.748565048907526,1702961106228.2805
+129,Regional Archive Snapshot Retrieval in Paris,bytes,14.279776044059929,274503687514.17023
+58,Network Inter Region Data Transfer Out from EMEA to Frankfurt,bytes,13.669680909067145,674213016846.6864
+49,Network CDN Europe Intra-Region Cache Fill,bytes,9.843407967359706,1060388146406.4893
+86,Network Internet Data Transfer Out from EMEA to Australia,bytes,8.906050432597013,62935744255.681
+4,Backup for GKE: Network Data Transfer GCP Inter Region within Europe,bytes,7.184281977194955,379497816280.88965
+32,Global External Proxy Network Load Balancer Inbound Data Processing for Paris (europe-west9),bytes,7.086150145846932,884176789586.8785
+29,Global External Application Load Balancer Outbound Data Processing for Frankfurt (europe-west3),bytes,7.082147129747013,685847252671.5846
+131,Regional External Application Load Balancer Outbound Data Processing for Paris (europe-west9),bytes,6.32621958672202,730479002948.0015
+89,Network Internet Data Transfer Out from EMEA to Middle East,bytes,4.415938481721757,35443582161.83224
+21,GCP Storage Data Transfer between Northern America and Middle East,bytes,3.5941217611660767,13806760100.000237
+78,Network Inter Region Data Transfer Out from Paris to Madrid,bytes,2.552590806364423,151371345084.18826
+148,Regional Internal Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),bytes,2.531660132871707,318989135280.2788
+149,Shuffle chargeable data processed for Paris,bytes,2.278546287814524,189148439614.25647
+25,Global External Application Load Balancer Inbound Data Processing for Frankfurt (europe-west3),bytes,2.168053208097107,190735996920.45224
+22,GCP Storage Data Transfer between Northern America and Oceania,bytes,1.9265315001168075,6718798326.43076
+63,Network Inter Region Data Transfer Out from EMEA to Sao Paulo,bytes,1.8102728286431804,14424639420.563221
+70,Network Inter Region Data Transfer Out from Frankfurt to EMEA,bytes,1.7995994950445462,20157979350.328415
+107,Network Internet Data Transfer Out from Warsaw to EMEA,bytes,1.6856602502946607,15743849715.536919
+112,Network Vpn Internet Data Transfer Out from Jakarta to APAC,bytes,1.523102491521421,8116752998.228617
+76,Network Inter Region Data Transfer Out from Paris to Frankfurt,bytes,1.473500601723816,73945494451.53458
+101,Network Internet Data Transfer Out from Paris to Australia,bytes,1.4036806993562927,7962250129.221912
+141,Regional Internal Application Load Balancer Outbound Data Processing for Belgium (europe-west1),bytes,1.384004331343168,192926865097.35538
+147,Regional Internal Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),bytes,1.2404724388630468,159384093573.88684
+121,Networking Cloud CDN Traffic Cache Data Transfer to North America,bytes,1.1215330669303984,16147747012.19234
+23,General Data Transfer Networking Traffic for Google Cloud Cross Region/Inter Region within Europe,bytes,1.0889769338449247,57669120205.29651
+47,Network CDN Cache Fill from Europe to Asia Pacific,bytes,1.0529743892761445,35683136484.96142
+11,"Cloud Run Network Internet Data Transfer Out Intercontinental (Excl Oceania, Africa and China)",bytes,1.0314191852300778,9073891423.516876
+64,Network Inter Region Data Transfer Out from EMEA to Singapore,bytes,1.0210438017418897,14955876113.99179
+17,Cross Regional Internal Proxy Network Load Balancer Outbound Data Processing for Belgium (europe-west1),bytes,0.9879401154518584,156737172103.94635
+94,Network Internet Data Transfer Out from Frankfurt to South America,bytes,0.9311576966415496,4823642558.278293
+97,Network Internet Data Transfer Out from Netherlands to EMEA,bytes,0.8425748870249506,9141889635.794819
+66,Network Inter Region Data Transfer Out from EMEA to Virginia,bytes,0.8333765056583774,17797166332.99266
+52,Network Data Transfer GCP Multi-region within Northern America,bytes,0.752144463068817,11167655271.888048
+15,Coldline Data Retrieval,bytes,0.704454192139161,43869473056.10523
+18,Download Australia,bytes,0.704365959452531,3851448267.477432
+19,Download China,bytes,0.5458264535918548,2862387166.9924893
+116,Networking Cloud Armor Enterprise Paygo: Data Processing Fee for Load Balancer,bytes,0.5393832674590198,9467872237.121822
+13,Cloud SQL for PostgreSQL: Regional - Serverless Exports in Paris,bytes,0.4983789758651277,14492707487.543167
+114,Network Vpn Internet Data Transfer Out from Zurich to EMEA,bytes,0.4422654748744115,4024184730.5596433
+139,Regional Internal Application Load Balancer Inbound Data Processing for Belgium (europe-west1),bytes,0.4335660464444612,57803463880.25532
+108,Network Vpn Inter Region Data Transfer Out from Hong Kong to Jakarta,bytes,0.3961626854717816,2399338105.0746694
+110,Network Vpn Internet Data Transfer Out from EMEA to APAC,bytes,0.3454975203446709,644409611.7341181
+67,Network Inter Region Data Transfer Out from Finland to Americas,bytes,0.2943163432806161,6778435435.289875
+96,Network Internet Data Transfer Out from Jakarta to Apac(Excluding Korea and Indonesia),bytes,0.2482535372322863,1718064688.2025018
+39,Internet data delivery from EMEA to EMEA,bytes,0.2148591965840291,1999349648.3221612
+142,Regional Internal Application Load Balancer Outbound Data Processing for Paris (europe-west9),bytes,0.2063425601089146,22243649605.228626
+59,Network Inter Region Data Transfer Out from EMEA to Las Vegas,bytes,0.19743342987571771,4610078240.959486
+140,Regional Internal Application Load Balancer Inbound Data Processing for Paris (europe-west9),bytes,0.1864469577407984,23183595136.02162
+72,Network Inter Region Data Transfer Out from Jakarta to Singapore,bytes,0.17496182769136281,1968509835.6690037
+103,Network Internet Data Transfer Out from Paris to Middle East,bytes,0.1524381433042824,1282188769.5092633
+115,Networking Cloud Armor Enterprise Annual: Data Processing Fee for Network DDoS Protection,bytes,0.1419951939588394,3735739555.705167
+60,Network Inter Region Data Transfer Out from EMEA to Madrid,bytes,0.1399756261139064,6803227646.800777
+133,Regional External Passthrough Network Load Balancer Inbound Data Processing for Frankfurt (europe-west3),bytes,0.13296883610873989,14677125103.567993
+9,Cloud Run Network Inter Region Data Transfer Out Europe to Europe,bytes,0.1320026135072059,8164689940.979021
+57,Network Inter Region Data Transfer Out from EMEA to Dallas,bytes,0.1295256744538772,2859148097.694355
+14,Cloud SQL for PostgreSQL: Zonal - Serverless Exports in Paris,bytes,0.1218401112593976,3551234089.8591967
+68,Network Inter Region Data Transfer Out from Finland to Frankfurt,bytes,0.1150587313972164,5826209969.043174
+34,Global External Proxy Network Load Balancer Outbound Data Processing for Paris (europe-west9),bytes,0.1049737307760795,12246749695.959097
+16,Cross Regional Internal Proxy Network Load Balancer Inbound Data Processing for Belgium (europe-west1),bytes,0.0921556945769305,16182371766.114532
+105,Network Internet Data Transfer Out from Warsaw to Americas,bytes,0.09207559773026801,671997414.9027772
+35,Inter-region data delivery from Asia Pacific to EMEA,bytes,0.0885819104275069,1138011548.3540053
+130,Regional External Application Load Balancer Outbound Data Processing for Frankfurt (europe-west3),bytes,0.0884232280704832,10446360334.623755
+8,Cloud Run Functions Network Internet Data Transfer Out Europe to Europe,bytes,0.0815953254394429,574571419.4196393
+61,Network Inter Region Data Transfer Out from EMEA to Netherlands,bytes,0.079554106564869,4303772959.712737
+71,Network Inter Region Data Transfer Out from Hong Kong to Singapore,bytes,0.0779548877941039,1022582023.9141994
+80,Network Inter Region Data Transfer Out from Paris to Sao Paulo,bytes,0.0768303431743736,620378475.9505539
+95,Network Internet Data Transfer Out from Hong Kong to Apac(Excluding Korea and Indonesia),bytes,0.074952184584907,1047059390.9274876
+65,Network Inter Region Data Transfer Out from EMEA to Sydney,bytes,0.0743661856146528,713138344.9015313
+36,Inter-region data delivery from Australia to EMEA,bytes,0.0728185949180568,693585697.5054059
+3,Archive Data Retrieval,bytes,0.0633129560908834,584574245.1152468
+138,Regional External Passthrough Network Load Balancer Outbound Data Processing for Warsaw (europe-central2),bytes,0.059029698773378,6066251438.726784
+109,Network Vpn Inter Region Data Transfer Out from Jakarta to Singapore,bytes,0.0584648589504626,380278662.25314295
+106,Network Internet Data Transfer Out from Warsaw to Apac(Excluding Korea and Indonesia),bytes,0.055677160643865395,462714261.67254895
+75,Network Inter Region Data Transfer Out from Paris to Finland,bytes,0.054397767976460704,2595573795.5086517
+56,Network Inter Region Data Transfer Out from EMEA to Columbus,bytes,0.0376241172081341,906959536.0514991
+119,Networking Cloud CDN Traffic Cache Data Transfer to China,bytes,0.0331515483294009,261695515.0084601
+27,Global External Application Load Balancer Inbound Data Processing for Warsaw (europe-central2),bytes,0.0265644425478788,2055132030.80724
+48,Network CDN Cache Fill from Europe to North America,bytes,0.0259899218611003,654876806.5688107
+136,Regional External Passthrough Network Load Balancer Outbound Data Processing for Frankfurt (europe-west3),bytes,0.025591279629231002,2645229544.8589745
+5,Cloud CDN Europe Intra-Region Cache Fill,bytes,0.0242755939560754,2329663815.356718
+79,Network Inter Region Data Transfer Out from Paris to Netherlands,bytes,0.0181415535815984,675803587.6212467
+77,Network Inter Region Data Transfer Out from Paris to Las Vegas,bytes,0.0158125046009345,217459069.885996
+91,Network Internet Data Transfer Out from Frankfurt to Americas,bytes,0.0154680404171513,101401651.45822091
+81,Network Inter Region Data Transfer Out from Paris to Singapore,bytes,0.0114243639820554,239717468.04762492
+87,Network Internet Data Transfer Out from EMEA to China,bytes,0.0104705321288935,31196060.16365162
+92,Network Internet Data Transfer Out from Frankfurt to Apac(Excluding Korea and Indonesia),bytes,0.0102205738588072,83765874.67443272
+69,Network Inter Region Data Transfer Out from Frankfurt to Americas,bytes,0.0101537370139374,183823460.0931631
